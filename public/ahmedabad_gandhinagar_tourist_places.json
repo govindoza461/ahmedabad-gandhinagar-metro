@@ -39,103 +39,204 @@
     "last_verified_on": null
   },
   "places": [
-    {
-      "id": 1,
-      "slug": "sabarmati-ashram",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Ashram Road",
-      "category": "heritage",
-      "tags": [
-        "gandhi",
-        "history",
-        "museum"
+   {
+  "id": 1,
+  "slug": "sabarmati-ashram",
+  "city": "Ahmedabad",
+  "district": "Ahmedabad",
+  "state": "Gujarat",
+  "country": "India",
+  "area": "Ashram Road",
+  "category": "heritage",
+  "tags": [
+    "gandhi",
+    "history",
+    "museum",
+    "heritage",
+    "freedom-movement",
+    "riverfront",
+    "family-friendly",
+    "educational",
+    "free-entry",
+    "peaceful-place"
+  ],
+  "translations": {
+    "en": {
+      "name": "Sabarmati Gandhi Ashram",
+      "description": "Sabarmati Gandhi Ashram is a historic memorial situated on the banks of the Sabarmati River in Ahmedabad. Visitors can learn about Mahatma Gandhi's life, philosophy of non-violence, Indian independence movement and simple lifestyle through museums, historical buildings, photographs and personal belongings.",
+      "history": "The original Satyagraha Ashram was established at Kochrab in 1915 and relocated to Sabarmati on 17 June 1917. Mahatma Gandhi lived here with Kasturba Gandhi until 1930. On 12 March 1930, Gandhi started the historic Dandi March from this Ashram. The Gandhi Memorial Museum, designed by architect Charles Correa, was inaugurated on 10 May 1963.",
+      "highlights": [
+        "Hriday Kunj - Residence of Mahatma Gandhi",
+        "Gandhi Memorial Museum",
+        "Magan Niwas",
+        "Vinoba-Mira Kutir",
+        "Upasana Mandir - Prayer Ground",
+        "Udyog Mandir",
+        "Gandhi in Ahmedabad Gallery",
+        "My Life is My Message Gallery",
+        "Painting Gallery",
+        "Historical photographs and documents",
+        "Traditional spinning wheels",
+        "Sabarmati River views",
+        "Khadi and souvenir shops"
       ],
-      "translations": {
-        "en": {
-          "name": "Sabarmati Gandhi Ashram",
-          "description": "A peaceful riverside memorial where visitors can explore Mahatma Gandhi’s life, ideas and the freedom movement.",
-          "history": "Mahatma Gandhi lived and worked here with Kasturba Gandhi. The ashram was closely associated with the 1930 Dandi March.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "સાબરમતી ગાંધી આશ્રમ",
-          "description": "સાબરમતી નદીકાંઠે આવેલું શાંત સ્મારક, જ્યાં ગાંધીજીનું જીવન, વિચારો અને સ્વાતંત્ર્ય ચળવળ વિશે જાણી શકાય છે.",
-          "history": "મહાત્મા ગાંધી કસ્તૂરબા ગાંધી સાથે અહીં રહ્યા અને કાર્ય કર્યું. આ આશ્રમ 1930ની દાંડી કૂચ સાથે જોડાયેલો છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "साबरमती गांधी आश्रम",
-          "description": "साबरमती नदी के किनारे स्थित शांत स्मारक, जहाँ गांधीजी के जीवन, विचारों और स्वतंत्रता आंदोलन की जानकारी मिलती है।",
-          "history": "महात्मा गांधी यहाँ कस्तूरबा गांधी के साथ रहे और कार्य किया। यह आश्रम 1930 के दांडी मार्च से जुड़ा है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Sabarmati Gandhi Ashram, Ashram Road, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sabarmati%20Gandhi%20Ashram%2C%20Ashram%20Road%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad/sabarmati-ashram.html"
-      ],
-      "is_active": true,
-      "is_featured": true,
-      "sort_order": 1
+      "how_to_reach": "The Ashram is located on Ashram Road in Old Vadaj, Ahmedabad. Visitors can take the Ahmedabad Metro to Ranip, Sabarmati Railway Station or Vadaj Metro Station and continue by auto-rickshaw. AMTS buses serve the Gandhi Ashram area. Auto-rickshaws and taxis are available from Ahmedabad Junction and Sardar Vallabhbhai Patel International Airport. Check current road diversions and public transport routes before visiting.",
+      "best_time_to_visit": "October to March is the best season because of the cooler weather. Visit between 10:00 AM and 12:00 PM or 4:00 PM and 5:30 PM for a comfortable experience. Weekdays are generally preferable for avoiding crowds. Avoid afternoon visits during the summer months.",
+      "visitor_tips": "Wear modest clothing and comfortable footwear. Maintain silence and respect the historical premises. Carry drinking water. Do not touch museum exhibits or historical objects. Personal photography without flash is permitted, but publication and professional photography require prior permission. Contact the Ashram in advance for school or large-group guided tours. Allow approximately 1.5 to 3 hours to explore the premises. Hriday Kunj currently has temporary entry restrictions due to conservation work. Check the official website for updates and accessibility information."
     },
+    "gu": {
+      "name": "સાબરમતી ગાંધી આશ્રમ",
+      "description": "સાબરમતી ગાંધી આશ્રમ અમદાવાદમાં સાબરમતી નદીના કિનારે આવેલું ઐતિહાસિક સ્મારક છે. અહીં સંગ્રહાલય, ઐતિહાસિક ઇમારતો, ફોટોગ્રાફ્સ અને ગાંધીજીની વ્યક્તિગત વસ્તુઓ દ્વારા મહાત્મા ગાંધીનું જીવન, અહિંસાના વિચારો, ભારતીય સ્વાતંત્ર્ય ચળવળ અને સાદગીભર્યા જીવન વિશે જાણી શકાય છે.",
+      "history": "મૂળ સત્યાગ્રહ આશ્રમની સ્થાપના 1915માં કોચરબ ખાતે થઈ હતી. 17 જૂન 1917ના રોજ આશ્રમ સાબરમતી ખાતે ખસેડવામાં આવ્યો હતો. મહાત્મા ગાંધી કસ્તૂરબા ગાંધી સાથે 1930 સુધી અહીં રહ્યા હતા. 12 માર્ચ 1930ના રોજ ગાંધીજીએ અહીંથી ઐતિહાસિક દાંડી કૂચ શરૂ કરી હતી. ચાર્લ્સ કોરિયા દ્વારા ડિઝાઇન કરાયેલા ગાંધી સ્મારક સંગ્રહાલયનું ઉદ્ઘાટન 10 મે 1963ના રોજ કરવામાં આવ્યું હતું.",
+      "highlights": [
+        "હૃદયકુંજ - મહાત્મા ગાંધીનું નિવાસસ્થાન",
+        "ગાંધી સ્મારક સંગ્રહાલય",
+        "મગન નિવાસ",
+        "વિનોબા-મીરા કુટિર",
+        "ઉપાસના મંદિર - પ્રાર્થના સ્થળ",
+        "ઉદ્યોગ મંદિર",
+        "અમદાવાદમાં ગાંધીજીની ગેલેરી",
+        "મારું જીવન એ જ મારો સંદેશ ગેલેરી",
+        "ચિત્ર ગેલેરી",
+        "ઐતિહાસિક ફોટોગ્રાફ્સ અને દસ્તાવેજો",
+        "પરંપરાગત ચરખા",
+        "સાબરમતી નદીનું સુંદર દૃશ્ય",
+        "ખાદી અને સ્મૃતિચિહ્નોની દુકાનો"
+      ],
+      "how_to_reach": "આ આશ્રમ અમદાવાદના જૂના વાડજ વિસ્તારમાં આશ્રમ રોડ પર આવેલો છે. અમદાવાદ મેટ્રો દ્વારા રાણીપ, સાબરમતી રેલવે સ્ટેશન અથવા વાડજ મેટ્રો સ્ટેશન સુધી જઈ ત્યાંથી ઓટોરિક્ષા દ્વારા પહોંચી શકાય છે. ગાંધી આશ્રમ વિસ્તાર માટે AMTS બસ સેવા ઉપલબ્ધ છે. અમદાવાદ જંક્શન અને સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટથી ટેક્સી તથા ઓટોરિક્ષા મળી શકે છે. મુલાકાત પહેલાં રસ્તાના ડાયવર્ઝન અને જાહેર પરિવહનની હાલની માહિતી તપાસો.",
+      "best_time_to_visit": "ઓક્ટોબરથી માર્ચ સુધીનું ઠંડુ અને ખુશનુમા વાતાવરણ મુલાકાત માટે શ્રેષ્ઠ છે. સવારે 10:00થી બપોરે 12:00 અથવા સાંજે 4:00થી 5:30 દરમિયાન મુલાકાત લેવી વધુ અનુકૂળ છે. ભીડ ટાળવા માટે અઠવાડિયાના કામકાજના દિવસોમાં મુલાકાત લેવી. ઉનાળામાં બપોરના સમયે મુલાકાત ટાળવી.",
+      "visitor_tips": "મર્યાદિત વસ્ત્રો અને આરામદાયક પગરખાં પહેરો. આશ્રમમાં શાંતિ જાળવો અને ઐતિહાસિક સ્થળનો આદર કરો. પીવાનું પાણી સાથે રાખો. સંગ્રહાલયની વસ્તુઓને સ્પર્શ કરશો નહીં. ફ્લેશ વગર વ્યક્તિગત ફોટોગ્રાફી કરી શકાય છે, પરંતુ પ્રકાશન અને વ્યાવસાયિક ફોટોગ્રાફી માટે પૂર્વ પરવાનગી જરૂરી છે. શાળા અથવા મોટા સમૂહની માર્ગદર્શિત મુલાકાત માટે અગાઉથી આશ્રમનો સંપર્ક કરો. આશ્રમ જોવા માટે લગભગ દોઢથી ત્રણ કલાકનો સમય રાખો. સંરક્ષણ કાર્યને કારણે હાલમાં હૃદયકુંજની અંદર પ્રવેશ પર અસ્થાયી પ્રતિબંધ છે. નવી માહિતી અને સુલભતા માટે સત્તાવાર વેબસાઇટ તપાસો."
+    },
+    "hi": {
+      "name": "साबरमती गांधी आश्रम",
+      "description": "साबरमती गांधी आश्रम अहमदाबाद में साबरमती नदी के किनारे स्थित एक ऐतिहासिक स्मारक है। यहाँ संग्रहालय, ऐतिहासिक भवनों, तस्वीरों और व्यक्तिगत वस्तुओं के माध्यम से महात्मा गांधी के जीवन, अहिंसा के विचारों, भारतीय स्वतंत्रता आंदोलन और सादगीपूर्ण जीवनशैली के बारे में जानकारी प्राप्त की जा सकती है।",
+      "history": "मूल सत्याग्रह आश्रम की स्थापना 1915 में कोचरब में हुई थी। 17 जून 1917 को इसे साबरमती में स्थानांतरित किया गया। महात्मा गांधी यहाँ कस्तूरबा गांधी के साथ 1930 तक रहे। 12 मार्च 1930 को गांधीजी ने इसी आश्रम से ऐतिहासिक दांडी मार्च शुरू किया था। वास्तुकार चार्ल्स कोरिया द्वारा डिजाइन किए गए गांधी स्मारक संग्रहालय का उद्घाटन 10 मई 1963 को हुआ था।",
+      "highlights": [
+        "हृदय कुंज - महात्मा गांधी का निवास स्थान",
+        "गांधी स्मारक संग्रहालय",
+        "मगन निवास",
+        "विनोबा-मीरा कुटीर",
+        "उपासना मंदिर - प्रार्थना स्थल",
+        "उद्योग मंदिर",
+        "अहमदाबाद में गांधी गैलरी",
+        "मेरा जीवन ही मेरा संदेश गैलरी",
+        "चित्रकला गैलरी",
+        "ऐतिहासिक तस्वीरें और दस्तावेज",
+        "पारंपरिक चरखे",
+        "साबरमती नदी का सुंदर दृश्य",
+        "खादी और स्मृति चिन्हों की दुकानें"
+      ],
+      "how_to_reach": "आश्रम अहमदाबाद के पुराने वाडज क्षेत्र में आश्रम रोड पर स्थित है। अहमदाबाद मेट्रो से राणीप, साबरमती रेलवे स्टेशन या वाडज मेट्रो स्टेशन पहुँचकर ऑटो रिक्शा ले सकते हैं। गांधी आश्रम क्षेत्र के लिए AMTS बस सेवा उपलब्ध है। अहमदाबाद जंक्शन और सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डे से टैक्सी और ऑटो रिक्शा उपलब्ध हैं। यात्रा से पहले वर्तमान सड़क डायवर्जन और सार्वजनिक परिवहन मार्गों की जानकारी जाँचें।",
+      "best_time_to_visit": "अक्टूबर से मार्च तक का ठंडा और सुहावना मौसम यात्रा के लिए सबसे अच्छा है। सुबह 10:00 से दोपहर 12:00 बजे या शाम 4:00 से 5:30 बजे तक जाना अधिक आरामदायक है। भीड़ से बचने के लिए कार्यदिवसों में जाएँ। गर्मियों में दोपहर के समय यात्रा करने से बचें।",
+      "visitor_tips": "शालीन कपड़े और आरामदायक जूते पहनें। आश्रम में शांति बनाए रखें और ऐतिहासिक परिसर का सम्मान करें। पीने का पानी साथ रखें। संग्रहालय की वस्तुओं को न छुएँ। बिना फ्लैश के व्यक्तिगत फोटोग्राफी की अनुमति है, लेकिन प्रकाशन और व्यावसायिक फोटोग्राफी के लिए पूर्व अनुमति आवश्यक है। स्कूल या बड़े समूह के निर्देशित भ्रमण के लिए पहले आश्रम से संपर्क करें। आश्रम देखने के लिए लगभग डेढ़ से तीन घंटे का समय रखें। संरक्षण कार्य के कारण वर्तमान में हृदय कुंज के अंदर प्रवेश अस्थायी रूप से प्रतिबंधित है। नवीनतम जानकारी और सुगम्यता के लिए आधिकारिक वेबसाइट देखें।"
+    }
+  },
+  "location": {
+    "address": "Sabarmati Gandhi Ashram, Ashram Road, Old Vadaj, Ahmedabad, Gujarat 380027, India",
+    "latitude": 23.060000,
+    "longitude": 72.580833,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.060000,72.580833",
+    "coordinates_verified": true
+  },
+  "photos": {
+    "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram1.jpg",
+    "gallery": [
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram1.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram2.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram3.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram4.jpg"
+    ],
+    "image_credit": ""
+  },
+  "visitor_info": {
+    "opening_time": "10:00",
+    "closing_time": "18:00",
+    "weekly_closed_days": [],
+    "entry_fee": {
+      "currency": "INR",
+      "adult": 0,
+      "child": 0,
+      "is_free": true
+    },
+    "approx_visit_duration_minutes": 120,
+    "contact_phone": "+91-79-27557277",
+    "official_website": "https://gandhiashramsabarmati.org/",
+    "ticket_booking_url": null,
+    "last_verified_on": "2026-12-03"
+  },
+  "facilities": {
+    "parking": true,
+    "toilet": true,
+    "drinking_water": true,
+    "wheelchair_accessible": null,
+    "food_available": null
+  },
+  "nearby": {
+    "metro": [
+      "Ranip Metro Station",
+      "Sabarmati Railway Station Metro Station",
+      "Vadaj Metro Station",
+      "Vijay Nagar Metro Station"
+    ],
+    "brts": [
+      "Juna Vadaj BRTS Station"
+    ],
+    "bus": [
+      "Gandhi Ashram AMTS Bus Stop",
+      "Gandhi Ashram Crossroad Bus Stop",
+      "RTO Circle Bus Stop"
+    ],
+    "railway": [
+      "Sabarmati Junction Railway Station",
+      "Sabarmati BG Railway Station",
+      "Ahmedabad Junction Railway Station (Kalupur)"
+    ],
+    "airport": [
+      "Sardar Vallabhbhai Patel International Airport"
+    ],
+    "hotel": [
+      "SilverCloud Hotel & Banquets",
+      "Toran Hotel",
+      "Hotel Ashray Inn",
+      "Hotel Earth Inn"
+    ],
+    "restaurant": [
+      "Ashray The Restaurant",
+      "Toran Hotel Restaurant"
+    ],
+    "atm": [
+      "State Bank ATM, Sabarmati"
+    ],
+    "shops": [
+      "Khadi Shop Sabarmati Ashram",
+      "Gandhi Ashram Museum Shop"
+    ],
+    "hospital": [
+      "Panchshil Hospital, Sabarmati",
+      "Medilink Hospital & Research Center, Sabarmati"
+    ]
+  },
+  "source_urls": [
+    "https://gujarattourism.com/central-zone/ahmedabad/sabarmati-ashram.html",
+    "https://gandhiashramsabarmati.org/",
+    "https://gandhiashramsabarmati.org/en/visitor-information",
+    "https://gandhiashramsabarmati.org/en/contact-us",
+    "https://ahmedabad.nic.in/tourist-place/ashram-sabarmati-gandhi/",
+    "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/sabarmati-gandhi-ashram",
+    "https://heritage.ahmedabadcity.gov.in/details/94/heritage_site/tourism-details/en",
+    "https://mahatmagandhimemorialtrust.org/contact-us/",
+    "https://www.gujaratmetrorail.com/ahmedabad/",
+    "https://mapcarta.com/W776683602",
+    "https://yometro.com/travel-guide/attraction-sabarmati-ashram-ahmedabad",
+    "https://moovitapp.com/index/en/public_transit-Sabarmati_Ashram-Ahmedabad-site_27266026-4504",
+    "https://shop.museumsofindia.org/node/232",
+    "https://commons.wikimedia.org/wiki/File:Hriday_Kunj_at_Sabarmati_Ashram_(38430).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hriday_Kunj_at_Sabarmati_Ashram_(50542).jpg"
+  ],
+  "is_active": true,
+  "is_featured": true,
+  "sort_order": 1
+},
     {
       "id": 2,
       "slug": "kankaria-lake",
