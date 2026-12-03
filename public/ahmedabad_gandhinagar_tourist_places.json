@@ -39,7 +39,7 @@
     "last_verified_on": null
   },
   "places": [
-   {
+    {
   "id": 1,
   "slug": "sabarmati-ashram",
   "city": "Ahmedabad",
@@ -55,107 +55,101 @@
     "heritage",
     "freedom-movement",
     "riverfront",
-    "family-friendly",
-    "educational",
-    "free-entry",
-    "peaceful-place"
+    "family",
+    "free-entry"
   ],
   "translations": {
     "en": {
       "name": "Sabarmati Gandhi Ashram",
-      "description": "Sabarmati Gandhi Ashram is a historic memorial situated on the banks of the Sabarmati River in Ahmedabad. Visitors can learn about Mahatma Gandhi's life, philosophy of non-violence, Indian independence movement and simple lifestyle through museums, historical buildings, photographs and personal belongings.",
-      "history": "The original Satyagraha Ashram was established at Kochrab in 1915 and relocated to Sabarmati on 17 June 1917. Mahatma Gandhi lived here with Kasturba Gandhi until 1930. On 12 March 1930, Gandhi started the historic Dandi March from this Ashram. The Gandhi Memorial Museum, designed by architect Charles Correa, was inaugurated on 10 May 1963.",
+      "description": "A historic riverside ashram and museum in Ahmedabad dedicated to Mahatma Gandhi’s life, non-violence, simple living and India’s freedom movement.",
+      "history": "Founded at Kochrab in 1915, the ashram moved to Sabarmati in 1917. Gandhi lived here with Kasturba until 1930. He began the Dandi March from here on 12 March 1930. The Gandhi Memorial Museum, designed by Charles Correa, opened on 10 May 1963.",
       "highlights": [
-        "Hriday Kunj - Residence of Mahatma Gandhi",
+        "Hriday Kunj – Gandhi’s residence",
         "Gandhi Memorial Museum",
         "Magan Niwas",
         "Vinoba-Mira Kutir",
-        "Upasana Mandir - Prayer Ground",
-        "Udyog Mandir",
+        "Upasana Mandir (prayer ground)",
         "Gandhi in Ahmedabad Gallery",
         "My Life is My Message Gallery",
         "Painting Gallery",
-        "Historical photographs and documents",
-        "Traditional spinning wheels",
-        "Sabarmati River views",
-        "Khadi and souvenir shops"
+        "Historical photographs, documents and spinning wheels",
+        "Sabarmati River views"
       ],
-      "how_to_reach": "The Ashram is located on Ashram Road in Old Vadaj, Ahmedabad. Visitors can take the Ahmedabad Metro to Ranip, Sabarmati Railway Station or Vadaj Metro Station and continue by auto-rickshaw. AMTS buses serve the Gandhi Ashram area. Auto-rickshaws and taxis are available from Ahmedabad Junction and Sardar Vallabhbhai Patel International Airport. Check current road diversions and public transport routes before visiting.",
-      "best_time_to_visit": "October to March is the best season because of the cooler weather. Visit between 10:00 AM and 12:00 PM or 4:00 PM and 5:30 PM for a comfortable experience. Weekdays are generally preferable for avoiding crowds. Avoid afternoon visits during the summer months.",
-      "visitor_tips": "Wear modest clothing and comfortable footwear. Maintain silence and respect the historical premises. Carry drinking water. Do not touch museum exhibits or historical objects. Personal photography without flash is permitted, but publication and professional photography require prior permission. Contact the Ashram in advance for school or large-group guided tours. Allow approximately 1.5 to 3 hours to explore the premises. Hriday Kunj currently has temporary entry restrictions due to conservation work. Check the official website for updates and accessibility information."
+      "how_to_reach": "Take the metro to Ranip or Vadaj and continue by auto-rickshaw or on foot using current map directions. AMTS buses serve Gandhi Ashram bus stop. Taxis and auto-rickshaws are available from railway stations and the airport. Follow current access and parking instructions via RTO Circle.",
+      "best_time_to_visit": "October to March is recommended for pleasant weather. Visit from 10:00 AM to noon or 4:00 PM to 5:30 PM. Weekdays are generally quieter. Avoid hot summer afternoons.",
+      "visitor_tips": "Allow about two hours. Dress appropriately, keep noise low, wear comfortable footwear and carry water. Do not touch exhibits. Personal photography is allowed without flash; publication or commercial photography requires prior written permission. Contact the Ashram for large-group guided visits. Hriday Kunj interior entry is temporarily restricted for conservation; check the official website before visiting."
     },
     "gu": {
       "name": "સાબરમતી ગાંધી આશ્રમ",
-      "description": "સાબરમતી ગાંધી આશ્રમ અમદાવાદમાં સાબરમતી નદીના કિનારે આવેલું ઐતિહાસિક સ્મારક છે. અહીં સંગ્રહાલય, ઐતિહાસિક ઇમારતો, ફોટોગ્રાફ્સ અને ગાંધીજીની વ્યક્તિગત વસ્તુઓ દ્વારા મહાત્મા ગાંધીનું જીવન, અહિંસાના વિચારો, ભારતીય સ્વાતંત્ર્ય ચળવળ અને સાદગીભર્યા જીવન વિશે જાણી શકાય છે.",
-      "history": "મૂળ સત્યાગ્રહ આશ્રમની સ્થાપના 1915માં કોચરબ ખાતે થઈ હતી. 17 જૂન 1917ના રોજ આશ્રમ સાબરમતી ખાતે ખસેડવામાં આવ્યો હતો. મહાત્મા ગાંધી કસ્તૂરબા ગાંધી સાથે 1930 સુધી અહીં રહ્યા હતા. 12 માર્ચ 1930ના રોજ ગાંધીજીએ અહીંથી ઐતિહાસિક દાંડી કૂચ શરૂ કરી હતી. ચાર્લ્સ કોરિયા દ્વારા ડિઝાઇન કરાયેલા ગાંધી સ્મારક સંગ્રહાલયનું ઉદ્ઘાટન 10 મે 1963ના રોજ કરવામાં આવ્યું હતું.",
+      "description": "અમદાવાદમાં સાબરમતી નદીના કિનારે આવેલો ઐતિહાસિક આશ્રમ અને સંગ્રહાલય, જ્યાં મહાત્મા ગાંધીનું જીવન, અહિંસા, સાદગી અને ભારતની સ્વાતંત્ર્ય ચળવળ વિશે જાણી શકાય છે.",
+      "history": "1915માં કોચરબ ખાતે સ્થાપિત આશ્રમ 1917માં સાબરમતી ખાતે ખસેડવામાં આવ્યો હતો. ગાંધીજી કસ્તૂરબા સાથે 1930 સુધી અહીં રહ્યા હતા. 12 માર્ચ 1930ના રોજ અહીંથી દાંડી કૂચ શરૂ થઈ હતી. ચાર્લ્સ કોરિયાએ ડિઝાઇન કરેલા ગાંધી સ્મારક સંગ્રહાલયનું ઉદ્ઘાટન 10 મે 1963ના રોજ થયું હતું.",
       "highlights": [
-        "હૃદયકુંજ - મહાત્મા ગાંધીનું નિવાસસ્થાન",
+        "હૃદયકુંજ – ગાંધીજીનું નિવાસસ્થાન",
         "ગાંધી સ્મારક સંગ્રહાલય",
         "મગન નિવાસ",
         "વિનોબા-મીરા કુટિર",
-        "ઉપાસના મંદિર - પ્રાર્થના સ્થળ",
-        "ઉદ્યોગ મંદિર",
+        "ઉપાસના મંદિર (પ્રાર્થના સ્થળ)",
         "અમદાવાદમાં ગાંધીજીની ગેલેરી",
         "મારું જીવન એ જ મારો સંદેશ ગેલેરી",
         "ચિત્ર ગેલેરી",
-        "ઐતિહાસિક ફોટોગ્રાફ્સ અને દસ્તાવેજો",
-        "પરંપરાગત ચરખા",
-        "સાબરમતી નદીનું સુંદર દૃશ્ય",
-        "ખાદી અને સ્મૃતિચિહ્નોની દુકાનો"
+        "ઐતિહાસિક ફોટોગ્રાફ્સ, દસ્તાવેજો અને ચરખા",
+        "સાબરમતી નદીનું દૃશ્ય"
       ],
-      "how_to_reach": "આ આશ્રમ અમદાવાદના જૂના વાડજ વિસ્તારમાં આશ્રમ રોડ પર આવેલો છે. અમદાવાદ મેટ્રો દ્વારા રાણીપ, સાબરમતી રેલવે સ્ટેશન અથવા વાડજ મેટ્રો સ્ટેશન સુધી જઈ ત્યાંથી ઓટોરિક્ષા દ્વારા પહોંચી શકાય છે. ગાંધી આશ્રમ વિસ્તાર માટે AMTS બસ સેવા ઉપલબ્ધ છે. અમદાવાદ જંક્શન અને સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટથી ટેક્સી તથા ઓટોરિક્ષા મળી શકે છે. મુલાકાત પહેલાં રસ્તાના ડાયવર્ઝન અને જાહેર પરિવહનની હાલની માહિતી તપાસો.",
-      "best_time_to_visit": "ઓક્ટોબરથી માર્ચ સુધીનું ઠંડુ અને ખુશનુમા વાતાવરણ મુલાકાત માટે શ્રેષ્ઠ છે. સવારે 10:00થી બપોરે 12:00 અથવા સાંજે 4:00થી 5:30 દરમિયાન મુલાકાત લેવી વધુ અનુકૂળ છે. ભીડ ટાળવા માટે અઠવાડિયાના કામકાજના દિવસોમાં મુલાકાત લેવી. ઉનાળામાં બપોરના સમયે મુલાકાત ટાળવી.",
-      "visitor_tips": "મર્યાદિત વસ્ત્રો અને આરામદાયક પગરખાં પહેરો. આશ્રમમાં શાંતિ જાળવો અને ઐતિહાસિક સ્થળનો આદર કરો. પીવાનું પાણી સાથે રાખો. સંગ્રહાલયની વસ્તુઓને સ્પર્શ કરશો નહીં. ફ્લેશ વગર વ્યક્તિગત ફોટોગ્રાફી કરી શકાય છે, પરંતુ પ્રકાશન અને વ્યાવસાયિક ફોટોગ્રાફી માટે પૂર્વ પરવાનગી જરૂરી છે. શાળા અથવા મોટા સમૂહની માર્ગદર્શિત મુલાકાત માટે અગાઉથી આશ્રમનો સંપર્ક કરો. આશ્રમ જોવા માટે લગભગ દોઢથી ત્રણ કલાકનો સમય રાખો. સંરક્ષણ કાર્યને કારણે હાલમાં હૃદયકુંજની અંદર પ્રવેશ પર અસ્થાયી પ્રતિબંધ છે. નવી માહિતી અને સુલભતા માટે સત્તાવાર વેબસાઇટ તપાસો."
+      "how_to_reach": "મેટ્રોથી રાણીપ અથવા વાડજ સ્ટેશન જઈ ત્યાંથી હાલના નકશાના માર્ગ મુજબ ચાલીને અથવા ઓટોરિક્ષાથી પહોંચી શકાય છે. ગાંધી આશ્રમ બસ સ્ટોપ પર AMTS બસ મળે છે. રેલવે સ્ટેશન અને એરપોર્ટથી ટેક્સી તથા ઓટોરિક્ષા ઉપલબ્ધ છે. RTO સર્કલ તરફથી પ્રવેશ અને પાર્કિંગની હાલની સૂચનાઓ અનુસરો.",
+      "best_time_to_visit": "ઓક્ટોબરથી માર્ચ સુધીનું વાતાવરણ મુલાકાત માટે અનુકૂળ છે. સવારે 10:00થી બપોરે 12:00 અથવા સાંજે 4:00થી 5:30 દરમિયાન મુલાકાત લો. કામકાજના દિવસોમાં સામાન્ય રીતે ઓછી ભીડ હોય છે. ઉનાળાની ગરમ બપોર ટાળો.",
+      "visitor_tips": "લગભગ બે કલાકનો સમય રાખો. યોગ્ય વસ્ત્રો અને આરામદાયક પગરખાં પહેરો, શાંતિ જાળવો અને પાણી સાથે રાખો. પ્રદર્શિત વસ્તુઓને સ્પર્શ ન કરો. ફ્લેશ વગર વ્યક્તિગત ફોટોગ્રાફી કરી શકાય છે; પ્રકાશન અથવા વ્યાવસાયિક ફોટોગ્રાફી માટે અગાઉથી લેખિત પરવાનગી જરૂરી છે. મોટા સમૂહની માર્ગદર્શિત મુલાકાત માટે આશ્રમનો સંપર્ક કરો. સંરક્ષણ કાર્યને કારણે હૃદયકુંજની અંદર પ્રવેશ પર અસ્થાયી પ્રતિબંધ છે; મુલાકાત પહેલાં સત્તાવાર વેબસાઇટ તપાસો."
     },
     "hi": {
       "name": "साबरमती गांधी आश्रम",
-      "description": "साबरमती गांधी आश्रम अहमदाबाद में साबरमती नदी के किनारे स्थित एक ऐतिहासिक स्मारक है। यहाँ संग्रहालय, ऐतिहासिक भवनों, तस्वीरों और व्यक्तिगत वस्तुओं के माध्यम से महात्मा गांधी के जीवन, अहिंसा के विचारों, भारतीय स्वतंत्रता आंदोलन और सादगीपूर्ण जीवनशैली के बारे में जानकारी प्राप्त की जा सकती है।",
-      "history": "मूल सत्याग्रह आश्रम की स्थापना 1915 में कोचरब में हुई थी। 17 जून 1917 को इसे साबरमती में स्थानांतरित किया गया। महात्मा गांधी यहाँ कस्तूरबा गांधी के साथ 1930 तक रहे। 12 मार्च 1930 को गांधीजी ने इसी आश्रम से ऐतिहासिक दांडी मार्च शुरू किया था। वास्तुकार चार्ल्स कोरिया द्वारा डिजाइन किए गए गांधी स्मारक संग्रहालय का उद्घाटन 10 मई 1963 को हुआ था।",
+      "description": "अहमदाबाद में साबरमती नदी के किनारे स्थित ऐतिहासिक आश्रम और संग्रहालय, जहाँ महात्मा गांधी के जीवन, अहिंसा, सादगी और भारत के स्वतंत्रता आंदोलन के बारे में जाना जा सकता है।",
+      "history": "1915 में कोचरब में स्थापित आश्रम को 1917 में साबरमती स्थानांतरित किया गया। गांधीजी कस्तूरबा के साथ 1930 तक यहाँ रहे। 12 मार्च 1930 को उन्होंने यहीं से दांडी मार्च शुरू किया। चार्ल्स कोरिया द्वारा डिजाइन किए गए गांधी स्मारक संग्रहालय का उद्घाटन 10 मई 1963 को हुआ।",
       "highlights": [
-        "हृदय कुंज - महात्मा गांधी का निवास स्थान",
+        "हृदय कुंज – गांधीजी का निवास",
         "गांधी स्मारक संग्रहालय",
         "मगन निवास",
         "विनोबा-मीरा कुटीर",
-        "उपासना मंदिर - प्रार्थना स्थल",
-        "उद्योग मंदिर",
+        "उपासना मंदिर (प्रार्थना स्थल)",
         "अहमदाबाद में गांधी गैलरी",
         "मेरा जीवन ही मेरा संदेश गैलरी",
         "चित्रकला गैलरी",
-        "ऐतिहासिक तस्वीरें और दस्तावेज",
-        "पारंपरिक चरखे",
-        "साबरमती नदी का सुंदर दृश्य",
-        "खादी और स्मृति चिन्हों की दुकानें"
+        "ऐतिहासिक तस्वीरें, दस्तावेज और चरखे",
+        "साबरमती नदी का दृश्य"
       ],
-      "how_to_reach": "आश्रम अहमदाबाद के पुराने वाडज क्षेत्र में आश्रम रोड पर स्थित है। अहमदाबाद मेट्रो से राणीप, साबरमती रेलवे स्टेशन या वाडज मेट्रो स्टेशन पहुँचकर ऑटो रिक्शा ले सकते हैं। गांधी आश्रम क्षेत्र के लिए AMTS बस सेवा उपलब्ध है। अहमदाबाद जंक्शन और सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डे से टैक्सी और ऑटो रिक्शा उपलब्ध हैं। यात्रा से पहले वर्तमान सड़क डायवर्जन और सार्वजनिक परिवहन मार्गों की जानकारी जाँचें।",
-      "best_time_to_visit": "अक्टूबर से मार्च तक का ठंडा और सुहावना मौसम यात्रा के लिए सबसे अच्छा है। सुबह 10:00 से दोपहर 12:00 बजे या शाम 4:00 से 5:30 बजे तक जाना अधिक आरामदायक है। भीड़ से बचने के लिए कार्यदिवसों में जाएँ। गर्मियों में दोपहर के समय यात्रा करने से बचें।",
-      "visitor_tips": "शालीन कपड़े और आरामदायक जूते पहनें। आश्रम में शांति बनाए रखें और ऐतिहासिक परिसर का सम्मान करें। पीने का पानी साथ रखें। संग्रहालय की वस्तुओं को न छुएँ। बिना फ्लैश के व्यक्तिगत फोटोग्राफी की अनुमति है, लेकिन प्रकाशन और व्यावसायिक फोटोग्राफी के लिए पूर्व अनुमति आवश्यक है। स्कूल या बड़े समूह के निर्देशित भ्रमण के लिए पहले आश्रम से संपर्क करें। आश्रम देखने के लिए लगभग डेढ़ से तीन घंटे का समय रखें। संरक्षण कार्य के कारण वर्तमान में हृदय कुंज के अंदर प्रवेश अस्थायी रूप से प्रतिबंधित है। नवीनतम जानकारी और सुगम्यता के लिए आधिकारिक वेबसाइट देखें।"
+      "how_to_reach": "मेट्रो से राणीप या वाडज स्टेशन जाएँ और वर्तमान नक्शे के अनुसार पैदल या ऑटो रिक्शा से पहुँचें। गांधी आश्रम बस स्टॉप पर AMTS बसें मिलती हैं। रेलवे स्टेशनों और हवाई अड्डे से टैक्सी और ऑटो उपलब्ध हैं। RTO सर्कल से प्रवेश और पार्किंग के वर्तमान निर्देशों का पालन करें।",
+      "best_time_to_visit": "अक्टूबर से मार्च तक का मौसम यात्रा के लिए अनुकूल है। सुबह 10:00 से दोपहर 12:00 या शाम 4:00 से 5:30 बजे के बीच जाएँ। कार्यदिवसों में सामान्यतः कम भीड़ रहती है। गर्मियों की दोपहर से बचें।",
+      "visitor_tips": "लगभग दो घंटे का समय रखें। उचित कपड़े और आरामदायक जूते पहनें, शांति बनाए रखें और पानी साथ रखें। प्रदर्शित वस्तुओं को न छुएँ। बिना फ्लैश के व्यक्तिगत फोटोग्राफी की अनुमति है; प्रकाशन या व्यावसायिक फोटोग्राफी के लिए पूर्व लिखित अनुमति आवश्यक है। बड़े समूह के निर्देशित भ्रमण के लिए आश्रम से संपर्क करें। संरक्षण कार्य के कारण हृदय कुंज के अंदर प्रवेश अस्थायी रूप से प्रतिबंधित है; जाने से पहले आधिकारिक वेबसाइट देखें।"
     }
   },
   "location": {
     "address": "Sabarmati Gandhi Ashram, Ashram Road, Old Vadaj, Ahmedabad, Gujarat 380027, India",
-    "latitude": 23.060000,
+    "latitude": 23.06,
     "longitude": 72.580833,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.060000,72.580833",
-    "coordinates_verified": true
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.060000%2C72.580833",
+    "coordinates_verified": true,
+    "address_translations": {
+      "en": "Sabarmati Gandhi Ashram, Ashram Road, Old Vadaj, Ahmedabad, Gujarat 380027, India",
+      "gu": "સાબરમતી ગાંધી આશ્રમ, આશ્રમ રોડ, જૂના વાડજ, અમદાવાદ, ગુજરાત 380027, ભારત",
+      "hi": "साबरमती गांधी आश्रम, आश्रम रोड, पुराना वाडज, अहमदाबाद, गुजरात 380027, भारत"
+    }
   },
   "photos": {
-    "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram1.jpg",
+     "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram1.jpg",
     "gallery": [
       "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram1.jpg",
       "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram2.jpg",
       "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram3.jpg",
       "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sabarmati-ashram4.jpg"
     ],
-    "image_credit": ""
+    "image_credit": "Nizil Shah / Wikimedia Commons / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) / Images unmodified except resizing; source file pages in source_urls."
   },
   "visitor_info": {
-    "opening_time": "10:00",
-    "closing_time": "18:00",
+    "opening_time": "10:00 AM",
+    "closing_time": "6:00 PM",
     "weekly_closed_days": [],
     "entry_fee": {
       "currency": "INR",
-      "adult": 0,
-      "child": 0,
+      "adult": "₹0",
+      "child": "₹0",
       "is_free": true
     },
     "approx_visit_duration_minutes": 120,
@@ -165,370 +159,890 @@
     "last_verified_on": "2026-12-03"
   },
   "facilities": {
-    "parking": true,
-    "toilet": true,
-    "drinking_water": true,
+    "parking": "Yes",
+    "toilet": null,
+    "drinking_water": null,
     "wheelchair_accessible": null,
     "food_available": null
   },
   "nearby": {
     "metro": [
-      "Ranip Metro Station",
-      "Sabarmati Railway Station Metro Station",
-      "Vadaj Metro Station",
-      "Vijay Nagar Metro Station"
+      "Ranip Metro Station - ~1.1 km",
+      "Vadaj Metro Station - ~1.8 km"
     ],
     "brts": [
-      "Juna Vadaj BRTS Station"
+      "Vadaj BRTS Station (check current service and distance)"
     ],
     "bus": [
-      "Gandhi Ashram AMTS Bus Stop",
-      "Gandhi Ashram Crossroad Bus Stop",
-      "RTO Circle Bus Stop"
+      "Gandhi Ashram AMTS Bus Stop - ~0.03 km"
     ],
     "railway": [
-      "Sabarmati Junction Railway Station",
-      "Sabarmati BG Railway Station",
-      "Ahmedabad Junction Railway Station (Kalupur)"
+      "Sabarmati Junction Railway Station - ~1.4 km"
     ],
     "airport": [
-      "Sardar Vallabhbhai Patel International Airport"
+      "Sardar Vallabhbhai Patel International Airport (AMD) - ~5.8 km"
     ],
     "hotel": [
-      "SilverCloud Hotel & Banquets",
-      "Toran Hotel",
-      "Hotel Ashray Inn",
-      "Hotel Earth Inn"
+      "SilverCloud Hotel & Banquets - ~0.34 km",
+      "Hotel Ashray Inn - ~0.41 km"
     ],
     "restaurant": [
-      "Ashray The Restaurant",
-      "Toran Hotel Restaurant"
+      "Ashray The Restaurant (near RTO Circle)",
+      "Handi Restaurant (Subhash Bridge)"
     ],
     "atm": [
-      "State Bank ATM, Sabarmati"
+      "SBI ATM (Subhash Bridge Circle; check availability)"
     ],
     "shops": [
-      "Khadi Shop Sabarmati Ashram",
-      "Gandhi Ashram Museum Shop"
+      "Khadi Shop (within Ashram premises)",
+      "Book Shop (within Ashram premises)"
     ],
     "hospital": [
-      "Panchshil Hospital, Sabarmati",
-      "Medilink Hospital & Research Center, Sabarmati"
+      "Sanjeevani Medical Hospital (Nava Vadaj)",
+      "Devasya ICU Trauma Centre (Nava Vadaj)"
+    ]
+  },
+  "source_urls": [],
+  "is_active": true,
+  "is_featured": true,
+  "sort_order": 1,
+  "nearby_translations": {
+    "gu": {
+      "metro": [
+        "રાણીપ મેટ્રો સ્ટેશન - ~1.1 km",
+        "વાડજ મેટ્રો સ્ટેશન - ~1.8 km"
+      ],
+      "brts": [
+        "વાડજ BRTS સ્ટેશન (હાલની સેવા અને અંતર તપાસો)"
+      ],
+      "bus": [
+        "ગાંધી આશ્રમ AMTS બસ સ્ટોપ - ~0.03 km"
+      ],
+      "railway": [
+        "સાબરમતી જંક્શન રેલવે સ્ટેશન - ~1.4 km"
+      ],
+      "airport": [
+        "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD) - ~5.8 km"
+      ],
+      "hotel": [
+        "સિલ્વરક્લાઉડ હોટેલ એન્ડ બેન્ક્વેટ્સ - ~0.34 km",
+        "હોટેલ આશ્રય ઇન - ~0.41 km"
+      ],
+      "restaurant": [
+        "આશ્રય ધ રેસ્ટોરન્ટ (RTO સર્કલ પાસે)",
+        "હાંડી રેસ્ટોરન્ટ (સુભાષ બ્રિજ)"
+      ],
+      "atm": [
+        "SBI ATM (સુભાષ બ્રિજ સર્કલ; ઉપલબ્ધતા તપાસો)"
+      ],
+      "shops": [
+        "ખાદીની દુકાન (આશ્રમ પરિસરમાં)",
+        "પુસ્તકની દુકાન (આશ્રમ પરિસરમાં)"
+      ],
+      "hospital": [
+        "સંજીવની મેડિકલ હોસ્પિટલ (નવા વાડજ)",
+        "દેવસ્ય ICU ટ્રોમા સેન્ટર (નવા વાડજ)"
+      ]
+    },
+    "hi": {
+      "metro": [
+        "राणीप मेट्रो स्टेशन - ~1.1 km",
+        "वाडज मेट्रो स्टेशन - ~1.8 km"
+      ],
+      "brts": [
+        "वाडज BRTS स्टेशन (वर्तमान सेवा और दूरी जाँचें)"
+      ],
+      "bus": [
+        "गांधी आश्रम AMTS बस स्टॉप - ~0.03 km"
+      ],
+      "railway": [
+        "साबरमती जंक्शन रेलवे स्टेशन - ~1.4 km"
+      ],
+      "airport": [
+        "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD) - ~5.8 km"
+      ],
+      "hotel": [
+        "सिल्वरक्लाउड होटल एंड बैंक्वेट्स - ~0.34 km",
+        "होटल आश्रय इन - ~0.41 km"
+      ],
+      "restaurant": [
+        "आश्रय द रेस्टोरेंट (RTO सर्कल के पास)",
+        "हांडी रेस्टोरेंट (सुभाष ब्रिज)"
+      ],
+      "atm": [
+        "SBI ATM (सुभाष ब्रिज सर्कल; उपलब्धता जाँचें)"
+      ],
+      "shops": [
+        "खादी की दुकान (आश्रम परिसर में)",
+        "पुस्तक की दुकान (आश्रम परिसर में)"
+      ],
+      "hospital": [
+        "संजीवनी मेडिकल हॉस्पिटल (नवा वाडज)",
+        "देवस्य ICU ट्रॉमा सेंटर (नवा वाडज)"
+      ]
+    }
+  }
+},
+
+    {
+  "id": 2,
+  "slug": "kankaria-lake",
+  "city": "Ahmedabad",
+  "district": "Ahmedabad",
+  "state": "Gujarat",
+  "country": "India",
+  "area": "Maninagar / Kankaria",
+  "category": "lake",
+  "tags": [
+    "family",
+    "kids",
+    "lake",
+    "heritage",
+    "garden",
+    "zoo",
+    "recreation",
+    "photography",
+    "evening-walk"
+  ],
+  "translations": {
+    "en": {
+      "name": "Kankaria Lake",
+      "description": "A historic man-made lake in Maninagar with a pedestrian promenade, island garden, zoo, children’s attractions and food stalls. It is a popular destination for family outings and evening walks.",
+      "history": "The lake was completed in 1451 during the reign of Sultan Qutb-ud-Din Ahmad Shah II. Historically known as Hauz-e-Qutb, it served as a water reservoir. The lakefront was redeveloped in 2008 as a public recreation area.",
+      "highlights": [
+        "Nagina Wadi island garden",
+        "Kamla Nehru Zoological Garden",
+        "Atal Express and Swarnim Express toy trains",
+        "Balvatika children’s park",
+        "Kids City",
+        "Lakeside promenade",
+        "Gardens and fountains",
+        "Food stalls",
+        "Kankaria Carnival (usually in late December; check dates)"
+      ],
+      "how_to_reach": "Take the Blue Line metro to Kankaria East and walk or take an auto-rickshaw to the appropriate entrance. Kankariya Lake BRTS and nearby AMTS stops serve the area. Maninagar railway station is also nearby. Taxis and autos are available from Ahmedabad Junction and the airport.",
+      "best_time_to_visit": "October to March is ideal. Visit on a weekday from 10:00 AM to noon for quieter sightseeing, or from 4:00 PM to 8:00 PM for cooler weather and evening views. Visit the zoo earlier because it closes before the lakefront. Closed on Mondays.",
+      "visitor_tips": "Allow about 4 hours. Wear comfortable shoes, carry water and check the opening hours of individual attractions. AMC lists both 9:00 AM and 10:00 AM as opening times; plan to arrive after 10:00 AM unless earlier entry is confirmed. Lakefront admission does not include all attractions. Check ticket prices and availability before visiting. Keep children supervised near the water and follow posted safety rules. Do not feed zoo animals or litter. Parking, toilets, drinking water and wheelchair assistance are documented facilities; confirm current availability. The map pin marks the lake centre, not an entrance. Distances depend on the selected gate. For enquiries email kankarialake.amc@gmail.com."
+    },
+    "gu": {
+      "name": "કાંકરિયા તળાવ",
+      "description": "મણિનગરમાં આવેલું ઐતિહાસિક કૃત્રિમ તળાવ, જ્યાં પગપાળા ફરવાનો માર્ગ, ટાપુ પરનો બગીચો, પ્રાણી સંગ્રહાલય, બાળકો માટેના આકર્ષણો અને ખાણીપીણીના સ્ટોલ છે. પરિવાર સાથે ફરવા અને સાંજની સેર માટે લોકપ્રિય સ્થળ છે.",
+      "history": "સુલતાન કુતુબુદ્દીન અહમદશાહ બીજાના શાસન દરમિયાન 1451માં તળાવનું નિર્માણ પૂર્ણ થયું હતું. હૌઝ-એ-કુતુબ તરીકે ઓળખાતું આ તળાવ પાણીના સંગ્રહ માટે ઉપયોગમાં લેવાતું હતું. 2008માં તળાવકાંઠાનો મનોરંજન સ્થળ તરીકે પુનર્વિકાસ કરવામાં આવ્યો.",
+      "highlights": [
+        "નગીના વાડી ટાપુ બગીચો",
+        "કમલા નેહરુ પ્રાણી સંગ્રહાલય",
+        "અટલ એક્સપ્રેસ અને સ્વર્ણિમ એક્સપ્રેસ ટોય ટ્રેન",
+        "બાલવાટિકા",
+        "કિડ્સ સિટી",
+        "તળાવકાંઠાનો પગપાળા માર્ગ",
+        "બગીચા અને ફુવારા",
+        "ખાણીપીણીના સ્ટોલ",
+        "કાંકરિયા કાર્નિવલ (સામાન્ય રીતે ડિસેમ્બરના અંતમાં; તારીખો તપાસો)"
+      ],
+      "how_to_reach": "બ્લૂ લાઇન મેટ્રોથી કાંકરિયા પૂર્વ સ્ટેશન સુધી જઈ યોગ્ય પ્રવેશદ્વાર સુધી ચાલીને અથવા ઓટોરિક્ષાથી પહોંચી શકાય છે. કાંકરિયા તળાવ BRTS અને નજીકના AMTS બસ સ્ટોપ ઉપલબ્ધ છે. મણિનગર રેલવે સ્ટેશન પણ નજીક છે. અમદાવાદ જંક્શન અને એરપોર્ટથી ટેક્સી તથા રિક્ષા મળે છે.",
+      "best_time_to_visit": "ઓક્ટોબરથી માર્ચ શ્રેષ્ઠ સમય છે. ઓછી ભીડ માટે કામકાજના દિવસે સવારે 10:00થી બપોરે 12:00 અથવા ઠંડક અને સાંજના દૃશ્યો માટે સાંજે 4:00થી 8:00 દરમિયાન મુલાકાત લો. પ્રાણી સંગ્રહાલય તળાવ કરતાં વહેલું બંધ થાય છે, તેથી પહેલાં ત્યાં જાઓ. સોમવારે બંધ રહે છે.",
+      "visitor_tips": "લગભગ 4 કલાકનો સમય રાખો. આરામદાયક પગરખાં પહેરો, પાણી સાથે રાખો અને દરેક આકર્ષણનો સમય તપાસો. AMCની વેબસાઇટ પર સવારે 9:00 અને 10:00 એમ બંને ખુલવાના સમય દર્શાવ્યા છે; વહેલા પ્રવેશની પુષ્ટિ ન હોય તો સવારે 10:00 પછી જાઓ. તળાવની પ્રવેશ ટિકિટમાં બધા આકર્ષણો સામેલ નથી. મુલાકાત પહેલાં ટિકિટના દર અને ઉપલબ્ધતા તપાસો. પાણી પાસે બાળકોની દેખરેખ રાખો અને સુરક્ષાના નિયમો પાળો. પ્રાણીઓને ખવડાવશો નહીં અને કચરો ન ફેંકો. પાર્કિંગ, શૌચાલય, પીવાનું પાણી અને વ્હીલચેર સહાયની સુવિધાઓ નોંધાયેલી છે; હાલની ઉપલબ્ધતા તપાસો. નકશાનો પિન તળાવના મધ્યનો છે, પ્રવેશદ્વારનો નથી. અંતર પસંદ કરેલા ગેટ પ્રમાણે બદલાય છે. પૂછપરછ: kankarialake.amc@gmail.com."
+    },
+    "hi": {
+      "name": "कांकरिया झील",
+      "description": "मणिनगर में स्थित ऐतिहासिक कृत्रिम झील, जिसके किनारे पैदल मार्ग, द्वीप उद्यान, चिड़ियाघर, बच्चों के आकर्षण और खाने-पीने के स्टॉल हैं। यह परिवार के साथ घूमने और शाम की सैर के लिए लोकप्रिय स्थान है।",
+      "history": "सुल्तान कुतुबुद्दीन अहमद शाह द्वितीय के शासन में 1451 में झील का निर्माण पूरा हुआ। हौज-ए-कुतुब के नाम से प्रसिद्ध यह झील जलाशय के रूप में इस्तेमाल होती थी। 2008 में झील के किनारे का मनोरंजन स्थल के रूप में पुनर्विकास किया गया।",
+      "highlights": [
+        "नगीना वाड़ी द्वीप उद्यान",
+        "कमला नेहरू चिड़ियाघर",
+        "अटल एक्सप्रेस और स्वर्णिम एक्सप्रेस टॉय ट्रेन",
+        "बालवाटिका",
+        "किड्स सिटी",
+        "झील के किनारे पैदल मार्ग",
+        "उद्यान और फव्वारे",
+        "खाने-पीने के स्टॉल",
+        "कांकरिया कार्निवल (आमतौर पर दिसंबर के अंत में; तारीखें जाँचें)"
+      ],
+      "how_to_reach": "ब्लू लाइन मेट्रो से कांकरिया ईस्ट स्टेशन पहुँचें और उचित प्रवेश द्वार तक पैदल या ऑटो रिक्शा से जाएँ। कांकरिया झील BRTS और आसपास के AMTS बस स्टॉप उपलब्ध हैं। मणिनगर रेलवे स्टेशन भी पास है। अहमदाबाद जंक्शन और हवाई अड्डे से टैक्सी और ऑटो मिलते हैं।",
+      "best_time_to_visit": "अक्टूबर से मार्च सबसे अच्छा समय है। कम भीड़ के लिए कार्यदिवस पर सुबह 10:00 से दोपहर 12:00 या ठंडे मौसम और शाम के दृश्यों के लिए शाम 4:00 से 8:00 बजे तक जाएँ। चिड़ियाघर झील परिसर से पहले बंद होता है, इसलिए वहाँ पहले जाएँ। सोमवार को बंद रहता है।",
+      "visitor_tips": "लगभग 4 घंटे रखें। आरामदायक जूते पहनें, पानी साथ रखें और प्रत्येक आकर्षण का समय जाँचें। AMC की वेबसाइट पर सुबह 9:00 और 10:00 दोनों खुलने के समय दिए गए हैं; पहले प्रवेश की पुष्टि न होने पर सुबह 10:00 के बाद जाएँ। झील का प्रवेश टिकट सभी आकर्षणों के लिए मान्य नहीं है। टिकट की कीमत और उपलब्धता जाँचें। पानी के पास बच्चों की निगरानी करें और सुरक्षा नियमों का पालन करें। जानवरों को खाना न खिलाएँ और कचरा न फैलाएँ। पार्किंग, शौचालय, पेयजल और व्हीलचेयर सहायता की सुविधाएँ दर्ज हैं; वर्तमान उपलब्धता जाँचें। नक्शे का पिन झील के केंद्र का है, प्रवेश द्वार का नहीं। दूरी चुने गए गेट के अनुसार बदलती है। पूछताछ: kankarialake.amc@gmail.com."
+    }
+  },
+  "location": {
+    "address": "Kankaria Lake, Maninagar, Ahmedabad, Gujarat 380008, India",
+    "latitude": 23.00627,
+    "longitude": 72.60121,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kankaria+Lake+Ahmedabad",
+    "coordinates_verified": true,
+    "address_translations": {
+      "en": "Kankaria Lake, Maninagar, Ahmedabad, Gujarat 380008, India",
+      "gu": "કાંકરિયા તળાવ, મણિનગર, અમદાવાદ, ગુજરાત 380008, ભારત",
+      "hi": "कांकरिया झील, मणिनगर, अहमदाबाद, गुजरात 380008, भारत"
+    }
+  },
+  "photos": {
+    "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/kankaria-lake1.jpg",
+    "gallery": [
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/kankaria-lake1.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/kankaria-lake2.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/kankaria-lake3.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/kankaria-lake4.jpg"
+    ],
+    "image_credit": null
+  },
+  "visitor_info": {
+    "opening_time": "10:00 AM",
+    "closing_time": "10:00 PM",
+    "weekly_closed_days": [
+      "Mondays/सोमवार/સોમવારે"
+    ],
+    "entry_fee": {
+      "currency": "INR",
+      "adult": "₹10",
+      "child": "₹5",
+      "is_free": false
+    },
+    "approx_visit_duration_minutes": 240,
+    "contact_phone": null,
+    "official_website": "https://heritage.ahmedabadcity.gov.in/details/137/heritage_site/all_heritages/en",
+    "ticket_booking_url": "https://www.kankarialaketickets.com/",
+    "last_verified_on": "2026-12-03"
+  },
+  "facilities": {
+    "parking": "Yes",
+    "toilet": "Yes",
+    "drinking_water": "Yes",
+    "wheelchair_accessible": "Yes",
+    "food_available": "Yes"
+  },
+  "nearby": {
+    "metro": [
+      "Kankaria East Metro Station (Blue Line) - ~1.2 km straight-line",
+      "Apparel Park Metro Station (Blue Line) - ~1.8 km straight-line",
+      "Kalupur Metro Station (Blue Line) - ~2.1 km straight-line"
+    ],
+    "brts": [
+      "Kankariya Lake BRTS Station",
+      "Maninagar Railway Station BRTS"
+    ],
+    "bus": [
+      "Vyayam Shala Bus Stop",
+      "The Arena (Abad Dairy) Bus Stop",
+      "Pushpkunj Chowk Bus Stop"
+    ],
+    "railway": [
+      "Maninagar Railway Station (MAN) - ~2 km (approx.)",
+      "Ahmedabad Junction (Kalupur - ADI) - ~3 km (approx.)"
+    ],
+    "airport": [
+      "Sardar Vallabhbhai Patel International Airport (AMD) - ~11 km (approx.)"
+    ],
+    "hotel": [
+      "Hotel Pleasant Lake (near Gate 1)",
+      "Hotel Lake Point (near Gate 5)",
+      "Hotel G Express (near Gate 5)"
+    ],
+    "restaurant": [
+      "Purohit Restaurant and Banquet (Pushpkunj Road)",
+      "Ashish Restaurant (opposite Apsara Cinema)",
+      "Hariom BhajiPav (Balvatika Food Court)"
+    ],
+    "atm": [
+      "ICICI Bank ATM (Gate 2, directory listing)",
+      "Union Bank of India ATM (Jagabhai Park, LG Hospital Road)"
+    ],
+    "shops": [
+      "10 Acres Shopping Mall (Dayanand Road, Kankaria)"
+    ],
+    "hospital": [
+      "Siddhi Vinayak Hospital (near Balvatika)",
+      "Dhabkar Superspeciality Hospital (Kankaria Road)",
+      "Kankaria Multispeciality Hospital (Gordhanwadi Cross Road)"
     ]
   },
   "source_urls": [
-    "https://gujarattourism.com/central-zone/ahmedabad/sabarmati-ashram.html",
-    "https://gandhiashramsabarmati.org/",
-    "https://gandhiashramsabarmati.org/en/visitor-information",
-    "https://gandhiashramsabarmati.org/en/contact-us",
-    "https://ahmedabad.nic.in/tourist-place/ashram-sabarmati-gandhi/",
-    "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/sabarmati-gandhi-ashram",
-    "https://heritage.ahmedabadcity.gov.in/details/94/heritage_site/tourism-details/en",
-    "https://mahatmagandhimemorialtrust.org/contact-us/",
-    "https://www.gujaratmetrorail.com/ahmedabad/",
-    "https://mapcarta.com/W776683602",
-    "https://yometro.com/travel-guide/attraction-sabarmati-ashram-ahmedabad",
-    "https://moovitapp.com/index/en/public_transit-Sabarmati_Ashram-Ahmedabad-site_27266026-4504",
-    "https://shop.museumsofindia.org/node/232",
-    "https://commons.wikimedia.org/wiki/File:Hriday_Kunj_at_Sabarmati_Ashram_(38430).jpg",
-    "https://commons.wikimedia.org/wiki/File:Hriday_Kunj_at_Sabarmati_Ashram_(50542).jpg"
+   
   ],
   "is_active": true,
   "is_featured": true,
-  "sort_order": 1
-},
-    {
-      "id": 2,
-      "slug": "kankaria-lake",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Maninagar / Kankaria",
-      "category": "lake",
-      "tags": [
-        "family",
-        "kids",
-        "lake"
+  "sort_order": 2,
+  "nearby_translations": {
+    "gu": {
+      "metro": [
+        "કાંકરિયા પૂર્વ મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - સીધું અંતર ~1.2 km",
+        "એપરલ પાર્ક મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - સીધું અંતર ~1.8 km",
+        "કાલુપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - સીધું અંતર ~2.1 km"
       ],
-      "translations": {
-        "en": {
-          "name": "Kankaria Lake",
-          "description": "Popular circular lakefront with family recreation, gardens and attractions around the water.",
-          "history": "The historic lake dates to the Gujarat Sultanate period and has long been an important recreation landmark for Ahmedabad.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "કાંકરિયા તળાવ",
-          "description": "પરિવાર સાથે ફરવા માટે લોકપ્રિય ગોળાકાર તળાવ, જ્યાં બગીચા અને મનોરંજનની સુવિધાઓ છે.",
-          "history": "આ ઐતિહાસિક તળાવ ગુજરાત સલ્તનતના સમયનું છે અને લાંબા સમયથી અમદાવાદનું મહત્વપૂર્ણ ફરવાનું સ્થળ છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "कांकरिया झील",
-          "description": "परिवार के साथ घूमने के लिए लोकप्रिय गोलाकार झील, जिसके चारों ओर बगीचे और मनोरंजन सुविधाएँ हैं।",
-          "history": "इस ऐतिहासिक झील का संबंध गुजरात सल्तनत काल से है और यह लंबे समय से अहमदाबाद का प्रमुख मनोरंजन स्थल है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Kankaria Lake, Maninagar / Kankaria, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kankaria%20Lake%2C%20Maninagar%20/%20Kankaria%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad/kankaria-lake.html",
-        "https://ahmedabad.nic.in/gu/tourist-place/%E0%AA%95%E0%AA%BE%E0%AA%82%E0%AA%95%E0%AA%B0%E0%AA%BF%E0%AA%AF%E0%AA%BE-%E0%AA%A4%E0%AA%B3%E0%AA%BE%E0%AA%B5/"
+      "brts": [
+        "કાંકરિયા તળાવ BRTS સ્ટેશન",
+        "મણિનગર રેલવે સ્ટેશન BRTS"
       ],
-      "is_active": true,
-      "is_featured": true,
-      "sort_order": 2
+      "bus": [
+        "વ્યાયામશાળા બસ સ્ટોપ",
+        "ધ એરેના (આબાદ ડેરી) બસ સ્ટોપ",
+        "પુષ્પકુંજ ચોક બસ સ્ટોપ"
+      ],
+      "railway": [
+        "મણિનગર રેલવે સ્ટેશન (MAN) - અંદાજે ~2 km",
+        "અમદાવાદ જંક્શન (કાલુપુર - ADI) - અંદાજે ~3 km"
+      ],
+      "airport": [
+        "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD) - અંદાજે ~11 km"
+      ],
+      "hotel": [
+        "હોટેલ પ્લેઝન્ટ લેક (ગેટ 1 પાસે)",
+        "હોટેલ લેક પોઇન્ટ (ગેટ 5 પાસે)",
+        "હોટેલ જી એક્સપ્રેસ (ગેટ 5 પાસે)"
+      ],
+      "restaurant": [
+        "પુરોહિત રેસ્ટોરન્ટ એન્ડ બેન્ક્વેટ (પુષ્પકુંજ રોડ)",
+        "આશિષ રેસ્ટોરન્ટ (અપ્સરા સિનેમા સામે)",
+        "હરિઓમ ભાજીપાવ (બાલવાટિકા ફૂડ કોર્ટ)"
+      ],
+      "atm": [
+        "ICICI બેંક ATM (ગેટ 2, ડિરેક્ટરી મુજબ)",
+        "યુનિયન બેંક ઓફ ઇન્ડિયા ATM (જગાભાઈ પાર્ક, LG હોસ્પિટલ રોડ)"
+      ],
+      "shops": [
+        "10 એકર્સ શોપિંગ મોલ (દયાનંદ રોડ, કાંકરિયા)"
+      ],
+      "hospital": [
+        "સિદ્ધિ વિનાયક હોસ્પિટલ (બાલવાટિકા પાસે)",
+        "ધબકાર સુપરસ્પેશિયાલિટી હોસ્પિટલ (કાંકરિયા રોડ)",
+        "કાંકરિયા મલ્ટિસ્પેશિયાલિટી હોસ્પિટલ (ગોરધનવાડી ચાર રસ્તા)"
+      ]
     },
-    {
-      "id": 3,
-      "slug": "atal-bridge",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Sabarmati Riverfront",
-      "category": "bridge",
-      "tags": [
-        "architecture",
-        "riverfront",
-        "photography"
+    "hi": {
+      "metro": [
+        "कांकरिया ईस्ट मेट्रो स्टेशन (ब्लू लाइन) - सीधी दूरी ~1.2 km",
+        "अपैरल पार्क मेट्रो स्टेशन (ब्लू लाइन) - सीधी दूरी ~1.8 km",
+        "कालूपुर मेट्रो स्टेशन (ब्लू लाइन) - सीधी दूरी ~2.1 km"
       ],
-      "translations": {
-        "en": {
-          "name": "Atal Pedestrian Bridge",
-          "description": "A striking pedestrian bridge over the Sabarmati River, admired for its colorful design and river views.",
-          "history": "The modern footbridge opened in 2022 as part of Ahmedabad’s riverfront attractions.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "અટલ પદયાત્રી બ્રિજ",
-          "description": "સાબરમતી નદી પરનો આકર્ષક પદયાત્રી પુલ, જેની રંગબેરંગી રચના અને નદીના દૃશ્યો લોકપ્રિય છે.",
-          "history": "આ આધુનિક પદયાત્રી પુલ 2022માં અમદાવાદના રિવરફ્રન્ટ આકર્ષણ તરીકે ખુલ્લો મૂકાયો હતો.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "अटल पैदल पुल",
-          "description": "साबरमती नदी पर बना आकर्षक पैदल पुल, जो अपने रंगीन डिजाइन और नदी के दृश्यों के लिए प्रसिद्ध है।",
-          "history": "यह आधुनिक पैदल पुल 2022 में अहमदाबाद के रिवरफ्रंट आकर्षण के रूप में खोला गया था।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Atal Pedestrian Bridge, Sabarmati Riverfront, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Atal%20Pedestrian%20Bridge%2C%20Sabarmati%20Riverfront%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad.html"
+      "brts": [
+        "कांकरिया झील BRTS स्टेशन",
+        "मणिनगर रेलवे स्टेशन BRTS"
       ],
-      "is_active": true,
-      "is_featured": true,
-      "sort_order": 3
+      "bus": [
+        "व्यायामशाला बस स्टॉप",
+        "द एरेना (आबाद डेयरी) बस स्टॉप",
+        "पुष्पकुंज चौक बस स्टॉप"
+      ],
+      "railway": [
+        "मणिनगर रेलवे स्टेशन (MAN) - लगभग ~2 km",
+        "अहमदाबाद जंक्शन (कालूपुर - ADI) - लगभग ~3 km"
+      ],
+      "airport": [
+        "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD) - लगभग ~11 km"
+      ],
+      "hotel": [
+        "होटल प्लेजेंट लेक (गेट 1 के पास)",
+        "होटल लेक पॉइंट (गेट 5 के पास)",
+        "होटल जी एक्सप्रेस (गेट 5 के पास)"
+      ],
+      "restaurant": [
+        "पुरोहित रेस्टोरेंट एंड बैंक्वेट (पुष्पकुंज रोड)",
+        "आशीष रेस्टोरेंट (अप्सरा सिनेमा के सामने)",
+        "हरिओम भाजीपाव (बालवाटिका फूड कोर्ट)"
+      ],
+      "atm": [
+        "ICICI बैंक ATM (गेट 2, निर्देशिका के अनुसार)",
+        "यूनियन बैंक ऑफ इंडिया ATM (जगाभाई पार्क, LG अस्पताल रोड)"
+      ],
+      "shops": [
+        "10 एकर्स शॉपिंग मॉल (दयानंद रोड, कांकरिया)"
+      ],
+      "hospital": [
+        "सिद्धि विनायक अस्पताल (बालवाटिका के पास)",
+        "धबकार सुपरस्पेशियलिटी अस्पताल (कांकरिया रोड)",
+        "कांकरिया मल्टीस्पेशियलिटी अस्पताल (गोरधनवाड़ी चौराहा)"
+      ]
+    }
+  }
+}
+,
+  {
+    "id": 3,
+    "slug": "atal-bridge",
+    "city": "Ahmedabad",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "area": "Sabarmati Riverfront",
+    "category": "bridge",
+    "tags": [
+      "architecture",
+      "riverfront",
+      "photography",
+      "pedestrian",
+      "sunset",
+      "family"
+    ],
+    "translations": {
+      "en": {
+        "name": "Atal Pedestrian Bridge",
+        "description": "A 300-metre pedestrian bridge across the Sabarmati, featuring a kite-inspired steel structure, colorful canopies, seating and illuminated river views.",
+        "history": "Inaugurated on 27 August 2022, the bridge was developed under the Sabarmati Riverfront project to connect the east and west banks between Ellis Bridge and Sardar Bridge. Its design celebrates Gujarat’s Uttarayan kite festival.",
+        "highlights": [
+          "Kite-inspired architecture",
+          "Color-changing LED lighting",
+          "Glass viewing sections",
+          "River and skyline views",
+          "Seating and planted areas",
+          "Access to the adjacent Flower Park"
+        ],
+        "how_to_reach": "Use Paldi or Gandhigram metro station on the north-south corridor and continue by auto-rickshaw or on foot to the west-bank entrance. AMTS stops include Hariharanand Ashram and Town Hall. M J Library BRTS is another option; check current service and walking directions. Paid multi-level parking is available near Flower Park.",
+        "best_time_to_visit": "October to March; 4:30 PM to 8:00 PM for sunset and evening lights, or 9:00 AM to 11:00 AM for cooler mornings. Weekdays are usually quieter.",
+        "visitor_tips": "Allow about 30 minutes on the bridge; follow the ticket time limit. Use pedestrian entrances and follow staff instructions. Do not climb railings. Carry water and supervise children. Reported revised normal tickets: adult ₹50, child aged 3–12 ₹30, combo with Flower Park ₹70/₹40. Confirm age eligibility, concessions, prices and last admission on the booking portal. Published regular hours are 9 AM–9 PM; seasonal or event hours can differ. Parking and toilets are available in the surrounding riverfront precinct; confirm accessible entry and kiosk operation before arrival."
+      },
+      "gu": {
+        "name": "અટલ પદયાત્રી બ્રિજ",
+        "description": "સાબરમતી નદી પરનો 300 મીટર લાંબો પદયાત્રી પુલ, જેમાં પતંગથી પ્રેરિત સ્ટીલની રચના, રંગબેરંગી છત, બેઠક અને રાત્રિના સુંદર નદીના દૃશ્યો છે.",
+        "history": "27 ઓગસ્ટ 2022ના રોજ ખુલ્લો મૂકાયેલો આ પુલ સાબરમતી રિવરફ્રન્ટ યોજનાનો ભાગ છે. એલિસ બ્રિજ અને સરદાર બ્રિજ વચ્ચે તે પૂર્વ અને પશ્ચિમ કિનારાને જોડે છે. તેની રચના ઉત્તરાયણના પતંગોત્સવથી પ્રેરિત છે.",
+        "highlights": [
+          "પતંગથી પ્રેરિત સ્થાપત્ય",
+          "રંગ બદલતી LED લાઇટો",
+          "કાચના દર્શન વિભાગો",
+          "નદી અને શહેરના દૃશ્યો",
+          "બેઠક અને હરિયાળી",
+          "નજીકના ફ્લાવર પાર્કનો પ્રવેશ"
+        ],
+        "how_to_reach": "ઉત્તર-દક્ષિણ કોરિડોર પર પાલડી અથવા ગાંધીગ્રામ મેટ્રો સ્ટેશનથી પશ્ચિમ કિનારાના પ્રવેશદ્વાર સુધી રિક્ષા અથવા પગપાળા જાઓ. હરિહરાનંદ આશ્રમ અને ટાઉન હોલ AMTS બસ સ્ટોપ છે. એમ. જે. લાઇબ્રેરી BRTS પણ વિકલ્પ છે; હાલની સેવા અને ચાલવાનો માર્ગ તપાસો. ફ્લાવર પાર્ક પાસે સશુલ્ક મલ્ટીલેવલ પાર્કિંગ છે.",
+        "best_time_to_visit": "ઓક્ટોબરથી માર્ચ; સૂર્યાસ્ત અને રાત્રિની લાઇટો માટે સાંજે 4:30થી 8:00 અથવા ઠંડક માટે સવારે 9:00થી 11:00. કામકાજના દિવસોમાં સામાન્ય રીતે ઓછી ભીડ હોય છે.",
+        "visitor_tips": "બ્રિજ માટે લગભગ 30 મિનિટ રાખો અને ટિકિટની સમયમર્યાદા પાળો. કર્મચારીઓની સૂચનાઓ પાળો અને રેલિંગ પર ચઢશો નહીં. પાણી સાથે રાખો અને બાળકોનું ધ્યાન રાખો. જાહેર થયેલા સુધારેલા સામાન્ય દર: પુખ્ત ₹50, 3–12 વર્ષના બાળક ₹30, ફ્લાવર પાર્ક સાથે કોમ્બો ₹70/₹40. ઉંમરની શરતો, છૂટ, દર અને છેલ્લો પ્રવેશ બુકિંગ પોર્ટલ પર તપાસો. સામાન્ય પ્રકાશિત સમય સવારે 9થી રાત્રે 9 છે; ઋતુ અને કાર્યક્રમ મુજબ બદલાઈ શકે છે. રિવરફ્રન્ટ વિસ્તારમાં પાર્કિંગ અને શૌચાલય છે; સુલભ પ્રવેશ અને ખાણીપીણીના સ્ટોલની સ્થિતિ તપાસો."
+      },
+      "hi": {
+        "name": "अटल पैदल पुल",
+        "description": "साबरमती नदी पर 300 मीटर लंबा पैदल पुल, जिसमें पतंग से प्रेरित स्टील संरचना, रंगीन छत, बैठने की व्यवस्था और रोशनी में नदी के दृश्य हैं।",
+        "history": "27 अगस्त 2022 को उद्घाटित यह पुल साबरमती रिवरफ्रंट परियोजना के तहत एलिस ब्रिज और सरदार ब्रिज के बीच पूर्वी और पश्चिमी तटों को जोड़ता है। इसका डिजाइन उत्तरायण पतंग उत्सव से प्रेरित है।",
+        "highlights": [
+          "पतंग से प्रेरित वास्तुकला",
+          "रंग बदलती LED रोशनी",
+          "काँच के दृश्य वाले हिस्से",
+          "नदी और शहर के दृश्य",
+          "बैठने की जगह और हरियाली",
+          "पास के फ्लावर पार्क तक पहुँच"
+        ],
+        "how_to_reach": "उत्तर-दक्षिण कॉरिडोर पर पालडी या गांधीग्राम मेट्रो स्टेशन से पश्चिमी तट के प्रवेश द्वार तक ऑटो या पैदल जाएँ। हरिहरानंद आश्रम और टाउन हॉल AMTS बस स्टॉप हैं। एम. जे. लाइब्रेरी BRTS भी एक विकल्प है; वर्तमान सेवा और पैदल मार्ग जाँचें। फ्लावर पार्क के पास सशुल्क बहुमंजिला पार्किंग है.",
+        "best_time_to_visit": "अक्टूबर से मार्च; सूर्यास्त और रोशनी के लिए शाम 4:30 से 8:00 बजे या ठंडे मौसम के लिए सुबह 9:00 से 11:00 बजे। कार्यदिवसों में भीड़ सामान्यतः कम होती है।",
+        "visitor_tips": "पुल पर लगभग 30 मिनट रखें और टिकट की समय सीमा का पालन करें। कर्मचारियों के निर्देश मानें और रेलिंग पर न चढ़ें। पानी साथ रखें और बच्चों पर ध्यान दें। प्रकाशित संशोधित सामान्य शुल्क: वयस्क ₹50, 3–12 वर्ष के बच्चे ₹30, फ्लावर पार्क सहित कॉम्बो ₹70/₹40। उम्र संबंधी शर्तें, रियायतें, दरें और अंतिम प्रवेश बुकिंग पोर्टल पर जाँचें। सामान्य प्रकाशित समय सुबह 9 से रात 9 बजे है; मौसम और कार्यक्रम के अनुसार बदल सकता है। आसपास पार्किंग और शौचालय हैं; सुगम प्रवेश और खाद्य स्टॉल की स्थिति जाँचें।"
+      }
     },
-    {
-      "id": 4,
-      "slug": "riverfront-flower-park",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Ellisbridge / Sabarmati Riverfront",
-      "category": "garden",
-      "tags": [
-        "flowers",
-        "garden",
-        "riverfront"
-      ],
-      "translations": {
-        "en": {
-          "name": "Sabarmati Riverfront Flower Park",
-          "description": "Landscaped flower gardens and walking spaces along the Sabarmati Riverfront.",
-          "history": "The park was developed as part of the city’s riverfront public-space project.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "સાબરમતી રિવરફ્રન્ટ ફ્લાવર પાર્ક",
-          "description": "સાબરમતી રિવરફ્રન્ટ પર ફૂલોના બગીચા અને ફરવા માટેના સુંદર રસ્તાઓ ધરાવતું સ્થળ.",
-          "history": "આ પાર્ક શહેરના રિવરફ્રન્ટ જાહેર સ્થળોના વિકાસના ભાગરૂપે બનાવવામાં આવ્યો છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "साबरमती रिवरफ्रंट फ्लावर पार्क",
-          "description": "साबरमती रिवरफ्रंट पर फूलों के बगीचों और घूमने के सुंदर रास्तों वाला स्थान।",
-          "history": "इस पार्क को शहर की रिवरफ्रंट सार्वजनिक स्थल विकास परियोजना के अंतर्गत बनाया गया है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Sabarmati Riverfront Flower Park, Ellisbridge / Sabarmati Riverfront, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sabarmati%20Riverfront%20Flower%20Park%2C%20Ellisbridge%20/%20Sabarmati%20Riverfront%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://heritage.ahmedabadcity.gov.in/details/99/heritage_site/en"
-      ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 4
+    "location": {
+      "address": "Atal Pedestrian Bridge, Sabarmati Riverfront, Ahmedabad, Gujarat, India",
+      "latitude": 23.01647035,
+      "longitude": 72.57544637,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Atal%20Pedestrian%20Bridge%2C%20Sabarmati%20Riverfront%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+      "coordinates_verified": true,
+      "address_translations": {
+        "en": "Atal Pedestrian Bridge, Sabarmati Riverfront, Ahmedabad, Gujarat, India",
+        "gu": "અટલ પદયાત્રી બ્રિજ, સાબરમતી રિવરફ્રન્ટ, અમદાવાદ, ગુજરાત, ભારત",
+        "hi": "अटल पैदल पुल, साबरमती रिवरफ्रंट, अहमदाबाद, गुजरात, भारत"
+      }
     },
+    "photos": {
+      "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/atal-bridge1.jpg",
+      "gallery": [
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/atal-bridge1.jpg",
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/atal-bridge2.jpg",
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/atal-bridge3.jpg",
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/atal-bridge4.jpg"
+      ],
+      "image_credit": ""
+    },
+    "visitor_info": {
+      "opening_time": "9:00 AM",
+      "closing_time": "9:00 PM",
+      "weekly_closed_days": [],
+      "entry_fee": {
+        "currency": "INR",
+        "adult": "₹50",
+        "child": "₹30",
+        "is_free": false
+      },
+      "approx_visit_duration_minutes": 30,
+      "contact_phone": "+91-79-26580430",
+      "official_website": "https://sabarmatiriverfront.com/atal-bridge.html",
+      "ticket_booking_url": "https://ticketsriverfront.com/",
+      "last_verified_on": "2026-12-03"
+    },
+    "facilities": {
+      "parking": "Yes",
+      "toilet": "Yes",
+      "drinking_water": null,
+      "wheelchair_accessible": null,
+      "food_available": null
+    },
+    "nearby": {
+      "metro": [
+        "Paldi Metro Station (North-South corridor)",
+        "Gandhigram Metro Station (North-South corridor)"
+      ],
+      "brts": [
+        "M J Library BRTS stop (Ashram Road)"
+      ],
+      "bus": [
+        "Hariharanand Ashram bus stop",
+        "Town Hall bus stop",
+        "V S Hospital bus stop"
+      ],
+      "railway": [
+        "Ahmedabad Junction (Kalupur - ADI) - ~5.5 km"
+      ],
+      "airport": [
+        "Sardar Vallabhbhai Patel International Airport (AMD) - ~11.9 km"
+      ],
+      "hotel": [
+        "Artilla Inn (opposite Town Hall)",
+        "Four Points by Sheraton (opposite Gujarat College)",
+        "Fortune Park (Ellisbridge)"
+      ],
+      "restaurant": [
+        "Udupi Shree Darshini (opposite Town Hall)",
+        "Treasure Dine (near M J Library)",
+        "Swati Snacks (Law Garden)"
+      ],
+      "atm": [
+        "SBI ATM (near M J Library, Ashram Road)",
+        "Bank of Maharashtra ATM (Gujarat College Circle)"
+      ],
+      "shops": [
+        "Law Garden Fashion Street (Ellisbridge)"
+      ],
+      "hospital": [
+        "Sardar Vallabhbhai Patel Institute of Medical Sciences and Research (SVP Hospital, Ellisbridge)"
+      ]
+    },
+    "source_urls": [
+      
+    ],
+    "is_active": true,
+    "is_featured": true,
+    "sort_order": 3,
+    "nearby_translations": {
+      "gu": {
+        "metro": [
+          "પાલડી મેટ્રો સ્ટેશન (ઉત્તર-દક્ષિણ કોરિડોર)",
+          "ગાંધીગ્રામ મેટ્રો સ્ટેશન (ઉત્તર-દક્ષિણ કોરિડોર)"
+        ],
+        "brts": [
+          "એમ. જે. લાઇબ્રેરી BRTS સ્ટોપ (આશ્રમ રોડ)"
+        ],
+        "bus": [
+          "હરિહરાનંદ આશ્રમ બસ સ્ટોપ",
+          "ટાઉન હોલ બસ સ્ટોપ",
+          "વી. એસ. હોસ્પિટલ બસ સ્ટોપ"
+        ],
+        "railway": [
+          "અમદાવાદ જંક્શન (કાલુપુર - ADI) - ~5.5 km"
+        ],
+        "airport": [
+          "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD) - ~11.9 km"
+        ],
+        "hotel": [
+          "આર્ટિલા ઇન (ટાઉન હોલ સામે)",
+          "ફોર પોઇન્ટ્સ બાય શેરેટન (ગુજરાત કોલેજ સામે)",
+          "ફોર્ચ્યુન પાર્ક (એલિસબ્રિજ)"
+        ],
+        "restaurant": [
+          "ઉડુપી શ્રી દર્શિની (ટાઉન હોલ સામે)",
+          "ટ્રેઝર ડાઇન (એમ. જે. લાઇબ્રેરી પાસે)",
+          "સ્વાતિ સ્નેક્સ (લો ગાર્ડન)"
+        ],
+        "atm": [
+          "SBI ATM (એમ. જે. લાઇબ્રેરી પાસે, આશ્રમ રોડ)",
+          "બેંક ઓફ મહારાષ્ટ્ર ATM (ગુજરાત કોલેજ સર્કલ)"
+        ],
+        "shops": [
+          "લો ગાર્ડન ફેશન સ્ટ્રીટ (એલિસબ્રિજ)"
+        ],
+        "hospital": [
+          "સરદાર વલ્લભભાઈ પટેલ ઇન્સ્ટિટ્યૂટ ઓફ મેડિકલ સાયન્સિસ એન્ડ રિસર્ચ (SVP હોસ્પિટલ, એલિસબ્રિજ)"
+        ]
+      },
+      "hi": {
+        "metro": [
+          "पालडी मेट्रो स्टेशन (उत्तर-दक्षिण कॉरिडोर)",
+          "गांधीग्राम मेट्रो स्टेशन (उत्तर-दक्षिण कॉरिडोर)"
+        ],
+        "brts": [
+          "एम. जे. लाइब्रेरी BRTS स्टॉप (आश्रम रोड)"
+        ],
+        "bus": [
+          "हरिहरानंद आश्रम बस स्टॉप",
+          "टाउन हॉल बस स्टॉप",
+          "वी. एस. अस्पताल बस स्टॉप"
+        ],
+        "railway": [
+          "अहमदाबाद जंक्शन (कालूपुर - ADI) - ~5.5 km"
+        ],
+        "airport": [
+          "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD) - ~11.9 km"
+        ],
+        "hotel": [
+          "आर्टिला इन (टाउन हॉल के सामने)",
+          "फोर पॉइंट्स बाय शेरेटन (गुजरात कॉलेज के सामने)",
+          "फॉर्च्यून पार्क (एलिसब्रिज)"
+        ],
+        "restaurant": [
+          "उडुपी श्री दर्शिनी (टाउन हॉल के सामने)",
+          "ट्रेजर डाइन (एम. जे. लाइब्रेरी के पास)",
+          "स्वाति स्नैक्स (लॉ गार्डन)"
+        ],
+        "atm": [
+          "SBI ATM (एम. जे. लाइब्रेरी के पास, आश्रम रोड)",
+          "बैंक ऑफ महाराष्ट्र ATM (गुजरात कॉलेज सर्कल)"
+        ],
+        "shops": [
+          "लॉ गार्डन फैशन स्ट्रीट (एलिसब्रिज)"
+        ],
+        "hospital": [
+          "सरदार वल्लभभाई पटेल इंस्टीट्यूट ऑफ मेडिकल साइंसेज एंड रिसर्च (SVP अस्पताल, एलिसब्रिज)"
+        ]
+      }
+    }
+  },
+  {
+    "id": 4,
+    "slug": "riverfront-flower-park",
+    "city": "Ahmedabad",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "area": "Ellisbridge / Sabarmati Riverfront",
+    "category": "garden",
+    "tags": [
+      "flowers",
+      "garden",
+      "riverfront",
+      "nature",
+      "family",
+      "photography"
+    ],
+    "translations": {
+      "en": {
+        "name": "Sabarmati Riverfront Flower Park",
+        "description": "A landscaped 3.85-hectare garden on the west bank of the Sabarmati near Ellisbridge. It features colorful flower beds, themed planting and riverside walking paths.",
+        "history": "Created as part of Ahmedabad’s Sabarmati Riverfront development, the garden adds green public space to the central city. The operator describes more than 72 varieties of plants and flowers in the park.",
+        "highlights": [
+          "Seasonal flower beds",
+          "Valley of flowers",
+          "Fragrant and themed gardens",
+          "Landscaped pathways",
+          "Riverfront views",
+          "Nearby Atal Bridge",
+          "Seasonal Ahmedabad International Flower Show in the riverfront precinct"
+        ],
+        "how_to_reach": "Use Paldi or Gandhigram metro station on the north-south corridor and continue by auto-rickshaw or on foot to the west-bank entrance. AMTS stops include Hariharanand Ashram and Town Hall. M J Library BRTS is another option; check current service and walking directions. Paid multi-level parking is available near Flower Park.",
+        "best_time_to_visit": "November to February for cooler temperatures and winter flowers; 9:00 AM to 11:00 AM or 4:00 PM to 7:00 PM. Flower Show dates and arrangements vary each year.",
+        "visitor_tips": "Plan 60–90 minutes, longer if combining with Atal Bridge. Wear comfortable shoes, carry water and use marked paths. Do not pick flowers or step into flower beds. Reported revised ordinary tickets: adult ₹40, child aged 3–12 ₹20, bridge combo ₹70/₹40. Special Flower Show tickets are separate and may cost more. Confirm rates, concessions and opening hours before visiting. Published regular hours are 9 AM–9 PM; seasonal extensions may apply. Toilets and paid parking are available in the riverfront precinct; confirm drinking water, step-free access and food availability."
+      },
+      "gu": {
+        "name": "સાબરમતી રિવરફ્રન્ટ ફ્લાવર પાર્ક",
+        "description": "એલિસબ્રિજ પાસે સાબરમતીના પશ્ચિમ કિનારે આવેલો 3.85 હેક્ટરનો સુંદર બગીચો, જેમાં રંગીન ફૂલોના ક્યારા, વિષય આધારિત વાવેતર અને નદીકાંઠાના ફરવાના રસ્તા છે.",
+        "history": "અમદાવાદના સાબરમતી રિવરફ્રન્ટ વિકાસના ભાગરૂપે આ બગીચો બનાવવામાં આવ્યો હતો. તે શહેરના મધ્યમાં હરિયાળું જાહેર સ્થળ પૂરું પાડે છે. સંચાલકના જણાવ્યા મુજબ અહીં 72થી વધુ પ્રકારનાં છોડ અને ફૂલો છે.",
+        "highlights": [
+          "ઋતુ પ્રમાણે ફૂલોના ક્યારા",
+          "ફૂલોની ખીણ",
+          "સુગંધિત અને વિષય આધારિત બગીચા",
+          "સુંદર ફરવાના માર્ગો",
+          "નદીકાંઠાનાં દૃશ્યો",
+          "નજીકનો અટલ બ્રિજ",
+          "રિવરફ્રન્ટ વિસ્તારમાં ઋતુગત અમદાવાદ આંતરરાષ્ટ્રીય ફ્લાવર શો"
+        ],
+        "how_to_reach": "ઉત્તર-દક્ષિણ કોરિડોર પર પાલડી અથવા ગાંધીગ્રામ મેટ્રો સ્ટેશનથી પશ્ચિમ કિનારાના પ્રવેશદ્વાર સુધી રિક્ષા અથવા પગપાળા જાઓ. હરિહરાનંદ આશ્રમ અને ટાઉન હોલ AMTS બસ સ્ટોપ છે. એમ. જે. લાઇબ્રેરી BRTS પણ વિકલ્પ છે; હાલની સેવા અને ચાલવાનો માર્ગ તપાસો. ફ્લાવર પાર્ક પાસે સશુલ્ક મલ્ટીલેવલ પાર્કિંગ છે.",
+        "best_time_to_visit": "ઠંડા વાતાવરણ અને શિયાળાનાં ફૂલો માટે નવેમ્બરથી ફેબ્રુઆરી; સવારે 9:00થી 11:00 અથવા સાંજે 4:00થી 7:00. ફ્લાવર શોની તારીખો અને વ્યવસ્થા દર વર્ષે બદલાય છે.",
+        "visitor_tips": "60–90 મિનિટ રાખો; અટલ બ્રિજ સાથે મુલાકાત હોય તો વધુ સમય રાખો. આરામદાયક પગરખાં પહેરો, પાણી સાથે રાખો અને નિર્ધારિત માર્ગે ચાલો. ફૂલો તોડશો નહીં અને ક્યારામાં પગ મૂકશો નહીં. જાહેર થયેલા સુધારેલા સામાન્ય દર: પુખ્ત ₹40, 3–12 વર્ષના બાળક ₹20, બ્રિજ સાથે કોમ્બો ₹70/₹40. ખાસ ફ્લાવર શોની ટિકિટ અલગ અને વધુ કિંમતી હોઈ શકે છે. મુલાકાત પહેલાં દર, છૂટ અને સમય તપાસો. સામાન્ય પ્રકાશિત સમય સવારે 9થી રાત્રે 9 છે; ઋતુગત ફેરફાર શક્ય છે. રિવરફ્રન્ટ વિસ્તારમાં શૌચાલય અને સશુલ્ક પાર્કિંગ છે; પીવાનું પાણી, અવરોધરહિત પ્રવેશ અને ખાણીપીણીની ઉપલબ્ધતા તપાસો."
+      },
+      "hi": {
+        "name": "साबरमती रिवरफ्रंट फ्लावर पार्क",
+        "description": "एलिसब्रिज के पास साबरमती के पश्चिमी तट पर 3.85 हेक्टेयर का सुंदर उद्यान, जहाँ रंगीन फूलों की क्यारियाँ, विषय आधारित रोपण और नदी किनारे पैदल मार्ग हैं।",
+        "history": "अहमदाबाद की साबरमती रिवरफ्रंट विकास परियोजना के अंतर्गत बनाया गया यह उद्यान शहर के मध्य हरित सार्वजनिक स्थान उपलब्ध कराता है। संचालक के अनुसार यहाँ 72 से अधिक प्रकार के पौधे और फूल हैं।",
+        "highlights": [
+          "मौसमी फूलों की क्यारियाँ",
+          "फूलों की घाटी",
+          "सुगंधित और विषय आधारित उद्यान",
+          "सुंदर पैदल मार्ग",
+          "नदी किनारे के दृश्य",
+          "पास का अटल पुल",
+          "रिवरफ्रंट क्षेत्र में मौसमी अहमदाबाद अंतरराष्ट्रीय फ्लावर शो"
+        ],
+        "how_to_reach": "उत्तर-दक्षिण कॉरिडोर पर पालडी या गांधीग्राम मेट्रो स्टेशन से पश्चिमी तट के प्रवेश द्वार तक ऑटो या पैदल जाएँ। हरिहरानंद आश्रम और टाउन हॉल AMTS बस स्टॉप हैं। एम. जे. लाइब्रेरी BRTS भी एक विकल्प है; वर्तमान सेवा और पैदल मार्ग जाँचें। फ्लावर पार्क के पास सशुल्क बहुमंजिला पार्किंग है.",
+        "best_time_to_visit": "ठंडे मौसम और सर्दियों के फूलों के लिए नवंबर से फरवरी; सुबह 9:00 से 11:00 बजे या शाम 4:00 से 7:00 बजे। फ्लावर शो की तारीखें और व्यवस्थाएँ हर साल बदलती हैं।",
+        "visitor_tips": "60–90 मिनट रखें; अटल पुल के साथ घूमने पर अधिक समय रखें। आरामदायक जूते पहनें, पानी साथ रखें और निर्धारित रास्तों पर चलें। फूल न तोड़ें और क्यारियों में न जाएँ। प्रकाशित संशोधित सामान्य शुल्क: वयस्क ₹40, 3–12 वर्ष के बच्चे ₹20, पुल सहित कॉम्बो ₹70/₹40। विशेष फ्लावर शो के टिकट अलग और महंगे हो सकते हैं। दरें, रियायतें और समय पहले जाँचें। सामान्य प्रकाशित समय सुबह 9 से रात 9 बजे है; मौसमी बदलाव संभव हैं। रिवरफ्रंट क्षेत्र में शौचालय और सशुल्क पार्किंग हैं; पेयजल, बाधारहित प्रवेश और भोजन की उपलब्धता जाँचें।"
+      }
+    },
+    "location": {
+      "address": "Sabarmati Riverfront Flower Park, Sabarmati Riverfront, Ahmedabad, Gujarat, India",
+      "latitude": 23.016462,
+      "longitude": 72.573358,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sabarmati%20Riverfront%20Flower%20Park%2C%20Sabarmati%20Riverfront%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+      "coordinates_verified": true,
+      "address_translations": {
+        "en": "Sabarmati Riverfront Flower Park, Sabarmati Riverfront, Ahmedabad, Gujarat, India",
+        "gu": "સાબરમતી રિવરફ્રન્ટ ફ્લાવર પાર્ક, સાબરમતી રિવરફ્રન્ટ, અમદાવાદ, ગુજરાત, ભારત",
+        "hi": "साबरमती रिवरफ्रंट फ्लावर पार्क, साबरमती रिवरफ्रंट, अहमदाबाद, गुजरात, भारत"
+      }
+    },
+    "photos": {
+      "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/riverfront-flower-park1.jpg",
+      "gallery": [
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/riverfront-flower-park1.jpg",
+         "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/riverfront-flower-park2.jpg",
+          "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/riverfront-flower-park3.jpg",
+           "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/riverfront-flower-park4.jpg",
+            "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/riverfront-flower-park5.jpg"
+        
+      ],
+      "image_credit": "Nizil Shah (both photographs); CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); unmodified Wikimedia Commons photographs; individual file pages in source_urls."
+    },
+    "visitor_info": {
+      "opening_time": "9:00 AM",
+      "closing_time": "9:00 PM",
+      "weekly_closed_days": [],
+      "entry_fee": {
+        "currency": "INR",
+        "adult": "₹40",
+        "child": "₹20",
+        "is_free": false
+      },
+      "approx_visit_duration_minutes": 90,
+      "contact_phone": "+91-79-26580430",
+      "official_website": "https://www.sabarmatiriverfront.com/parks.html",
+      "ticket_booking_url": "https://ticketsriverfront.com/",
+      "last_verified_on": "2026-12-03"
+    },
+    "facilities": {
+      "parking": "Yes",
+      "toilet": "Yes",
+      "drinking_water": null,
+      "wheelchair_accessible": null,
+      "food_available": null
+    },
+    "nearby": {
+      "metro": [
+        "Paldi Metro Station (North-South corridor)",
+        "Gandhigram Metro Station (North-South corridor)"
+      ],
+      "brts": [
+        "M J Library BRTS stop (Ashram Road)"
+      ],
+      "bus": [
+        "Hariharanand Ashram bus stop",
+        "Town Hall bus stop",
+        "V S Hospital bus stop"
+      ],
+      "railway": [
+        "Ahmedabad Junction (Kalupur - ADI)"
+      ],
+      "airport": [
+        "Sardar Vallabhbhai Patel International Airport (AMD)"
+      ],
+      "hotel": [
+        "Artilla Inn (opposite Town Hall)",
+        "Four Points by Sheraton (opposite Gujarat College)",
+        "Fortune Park (Ellisbridge)"
+      ],
+      "restaurant": [
+        "Udupi Shree Darshini (opposite Town Hall)",
+        "Treasure Dine (near M J Library)",
+        "Swati Snacks (Law Garden)"
+      ],
+      "atm": [
+        "SBI ATM (near M J Library, Ashram Road)",
+        "Bank of Maharashtra ATM (Gujarat College Circle)"
+      ],
+      "shops": [
+        "Law Garden Fashion Street (Ellisbridge)"
+      ],
+      "hospital": [
+        "Sardar Vallabhbhai Patel Institute of Medical Sciences and Research (SVP Hospital, Ellisbridge)"
+      ]
+    },
+    "source_urls": [
+    ],
+    "is_active": true,
+    "is_featured": false,
+    "sort_order": 4,
+    "nearby_translations": {
+      "gu": {
+        "metro": [
+          "પાલડી મેટ્રો સ્ટેશન (ઉત્તર-દક્ષિણ કોરિડોર)",
+          "ગાંધીગ્રામ મેટ્રો સ્ટેશન (ઉત્તર-દક્ષિણ કોરિડોર)"
+        ],
+        "brts": [
+          "એમ. જે. લાઇબ્રેરી BRTS સ્ટોપ (આશ્રમ રોડ)"
+        ],
+        "bus": [
+          "હરિહરાનંદ આશ્રમ બસ સ્ટોપ",
+          "ટાઉન હોલ બસ સ્ટોપ",
+          "વી. એસ. હોસ્પિટલ બસ સ્ટોપ"
+        ],
+        "railway": [
+          "અમદાવાદ જંક્શન (કાલુપુર - ADI)"
+        ],
+        "airport": [
+          "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD)"
+        ],
+        "hotel": [
+          "આર્ટિલા ઇન (ટાઉન હોલ સામે)",
+          "ફોર પોઇન્ટ્સ બાય શેરેટન (ગુજરાત કોલેજ સામે)",
+          "ફોર્ચ્યુન પાર્ક (એલિસબ્રિજ)"
+        ],
+        "restaurant": [
+          "ઉડુપી શ્રી દર્શિની (ટાઉન હોલ સામે)",
+          "ટ્રેઝર ડાઇન (એમ. જે. લાઇબ્રેરી પાસે)",
+          "સ્વાતિ સ્નેક્સ (લો ગાર્ડન)"
+        ],
+        "atm": [
+          "SBI ATM (એમ. જે. લાઇબ્રેરી પાસે, આશ્રમ રોડ)",
+          "બેંક ઓફ મહારાષ્ટ્ર ATM (ગુજરાત કોલેજ સર્કલ)"
+        ],
+        "shops": [
+          "લો ગાર્ડન ફેશન સ્ટ્રીટ (એલિસબ્રિજ)"
+        ],
+        "hospital": [
+          "સરદાર વલ્લભભાઈ પટેલ ઇન્સ્ટિટ્યૂટ ઓફ મેડિકલ સાયન્સિસ એન્ડ રિસર્ચ (SVP હોસ્પિટલ, એલિસબ્રિજ)"
+        ]
+      },
+      "hi": {
+        "metro": [
+          "पालडी मेट्रो स्टेशन (उत्तर-दक्षिण कॉरिडोर)",
+          "गांधीग्राम मेट्रो स्टेशन (उत्तर-दक्षिण कॉरिडोर)"
+        ],
+        "brts": [
+          "एम. जे. लाइब्रेरी BRTS स्टॉप (आश्रम रोड)"
+        ],
+        "bus": [
+          "हरिहरानंद आश्रम बस स्टॉप",
+          "टाउन हॉल बस स्टॉप",
+          "वी. एस. अस्पताल बस स्टॉप"
+        ],
+        "railway": [
+          "अहमदाबाद जंक्शन (कालूपुर - ADI)"
+        ],
+        "airport": [
+          "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD)"
+        ],
+        "hotel": [
+          "आर्टिला इन (टाउन हॉल के सामने)",
+          "फोर पॉइंट्स बाय शेरेटन (गुजरात कॉलेज के सामने)",
+          "फॉर्च्यून पार्क (एलिसब्रिज)"
+        ],
+        "restaurant": [
+          "उडुपी श्री दर्शिनी (टाउन हॉल के सामने)",
+          "ट्रेजर डाइन (एम. जे. लाइब्रेरी के पास)",
+          "स्वाति स्नैक्स (लॉ गार्डन)"
+        ],
+        "atm": [
+          "SBI ATM (एम. जे. लाइब्रेरी के पास, आश्रम रोड)",
+          "बैंक ऑफ महाराष्ट्र ATM (गुजरात कॉलेज सर्कल)"
+        ],
+        "shops": [
+          "लॉ गार्डन फैशन स्ट्रीट (एलिसब्रिज)"
+        ],
+        "hospital": [
+          "सरदार वल्लभभाई पटेल इंस्टीट्यूट ऑफ मेडिकल साइंसेज एंड रिसर्च (SVP अस्पताल, एलिसब्रिज)"
+        ]
+      }
+    }
+  }
+,
+
     {
       "id": 5,
       "slug": "gujarat-science-city",
