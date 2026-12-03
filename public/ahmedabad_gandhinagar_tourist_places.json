@@ -1043,1073 +1043,2676 @@
   }
 ,
 
-    {
-      "id": 5,
-      "slug": "gujarat-science-city",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Science City Road / Sola",
-      "category": "science",
-      "tags": [
-        "education",
-        "science",
-        "family"
+   {
+  "id": 5,
+  "slug": "gujarat-science-city",
+  "city": "Ahmedabad",
+  "district": "Ahmedabad",
+  "state": "Gujarat",
+  "country": "India",
+  "area": "Science City Road / Sola",
+  "category": "science",
+  "tags": [
+    "education",
+    "science",
+    "family",
+    "aquarium",
+    "robotics",
+    "astronomy",
+    "planetarium",
+    "museum",
+    "nature",
+    "technology",
+    "interactive-exhibits"
+  ],
+  "translations": {
+    "en": {
+      "name": "Gujarat Science City",
+      "description": "An extensive science education campus in Hebatpur, Ahmedabad, with hands-on exhibits, marine life displays, robotics, astronomy and landscaped parks. It brings scientific concepts to life through interactive models and demonstrations for students, families and visitors of all ages.",
+      "history": "The Government of Gujarat developed Science City to encourage scientific curiosity. It opened in 2002; the Aquatic Gallery, Robotics Gallery and Nature Park were added in 2021. The Astronomy and Space Science Gallery opened to visitors in May 2025. The Gujarat Council of Science City operates under the state Department of Science and Technology.",
+      "highlights": [
+        "Aquatic Gallery and underwater viewing tunnel",
+        "Robotics Gallery and interactive robot exhibits",
+        "Astronomy and Space Science Gallery",
+        "Planetarium and mechanical solar system model",
+        "Nature Park and Butterfly Garden",
+        "Energy Education Park",
+        "Life Science Park",
+        "Hall of Science and Hall of Space",
+        "Climate Change Learning Lab",
+        "IMAX 3D Theatre (subject to operation)",
+        "Multimedia laser and fountain show (subject to schedule)"
       ],
-      "translations": {
-        "en": {
-          "name": "Gujarat Science City",
-          "description": "Interactive science destination with educational exhibits and immersive learning experiences.",
-          "history": "Developed by the Government of Gujarat to build public interest in science and technology.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "ગુજરાત સાયન્સ સિટી",
-          "description": "શૈક્ષણિક પ્રદર્શનો અને અનુભવ આધારિત વિજ્ઞાન શીખવાની સુવિધાઓ ધરાવતું સ્થળ.",
-          "history": "વિજ્ઞાન અને ટેક્નોલોજીમાં લોકોની રુચિ વધારવા ગુજરાત સરકારે આ કેન્દ્ર વિકસાવ્યું છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "गुजरात साइंस सिटी",
-          "description": "शैक्षणिक प्रदर्शनियों और अनुभव आधारित विज्ञान सीखने की सुविधाओं वाला स्थान।",
-          "history": "विज्ञान और तकनीक में लोगों की रुचि बढ़ाने के लिए गुजरात सरकार ने इस केंद्र का विकास किया।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Gujarat Science City, Science City Road / Sola, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gujarat%20Science%20City%2C%20Science%20City%20Road%20/%20Sola%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad/science-city.html"
-      ],
-      "is_active": true,
-      "is_featured": true,
-      "sort_order": 5
+      "how_to_reach": "Reach the campus via Science City Road from SG Highway or SP Ring Road. Take the Blue Line metro to Thaltej Gam or Thaltej and use an auto-rickshaw or taxi for the final leg. AMTS buses serve Science City; Science City Approach BRTS is a separate stop near SG Highway, requiring onward transport. From Ahmedabad Junction or the airport, take a taxi or connect via local transport. Check the campus gate and current routes using Directions.",
+      "best_time_to_visit": "October to March offers comfortable weather for outdoor exhibits. Tuesday to Friday, arriving around 10 AM, is generally quieter than weekends. Allow 5–7 hours for the major galleries and parks; stay until evening if attending the fountain show. Closed Mondays.",
+      "visitor_tips": "Book campus entry and desired gallery slots in advance. Published general rates: campus ₹50; Aquatic, Robotics and Astronomy galleries ₹200 each; planetarium ₹150; IMAX ₹150; 5D theatre ₹150; fountain show ₹90 standard; 4D theatre ₹70. The Astronomy booking screen showed ₹0 while the fee schedule lists ₹200, so confirm the actual charge before paying. Children below 3 need no ticket; the standard rate applies to other children, with separate eligible school-group rates. Campus entry is required in addition to paid galleries unless a package includes it. Gujarat Tourism lists 10 AM–8 PM; the official counter sells ordinary entry tickets until 6:30 PM and major galleries list last admission at 7 PM. Check show schedules and temporary closures. Wear comfortable shoes; take breaks and use designated water and food points. Food and water bottles are not permitted inside pavilions. Follow exhibit rules and supervise children. Paid parking: two/three-wheelers ₹20, cars ₹50, buses ₹100. Ask staff about step-free access to individual galleries."
     },
-    {
-      "id": 6,
-      "slug": "sidi-saiyyed-mosque",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Lal Darwaja",
-      "category": "heritage",
-      "tags": [
-        "architecture",
-        "history",
-        "heritage"
+    "gu": {
+      "name": "ગુજરાત સાયન્સ સિટી",
+      "description": "અમદાવાદના હેબતપુર વિસ્તારમાં આવેલું વિશાળ વિજ્ઞાન શિક્ષણ કેન્દ્ર, જ્યાં પ્રયોગાત્મક પ્રદર્શનો, જળચર જીવો, રોબોટિક્સ, ખગોળવિજ્ઞાન અને સુંદર બગીચાઓ છે. વિદ્યાર્થીઓ અને પરિવારો અહીં મોડેલ તથા નિદર્શન દ્વારા વિજ્ઞાનને સરળતાથી સમજી શકે છે.",
+      "history": "વિજ્ઞાન પ્રત્યે જિજ્ઞાસા વધારવા ગુજરાત સરકારે સાયન્સ સિટી વિકસાવી. તે 2002માં શરૂ થઈ હતી. 2021માં એક્વાટિક ગેલેરી, રોબોટિક્સ ગેલેરી અને નેચર પાર્ક ઉમેરાયા. મે 2025માં ખગોળવિજ્ઞાન અને અવકાશ વિજ્ઞાન ગેલેરી મુલાકાતીઓ માટે ખુલ્લી મૂકાઈ. તેનું સંચાલન રાજ્યના વિજ્ઞાન અને ટેક્નોલોજી વિભાગ હેઠળ ગુજરાત કાઉન્સિલ ઓફ સાયન્સ સિટી કરે છે.",
+      "highlights": [
+        "એક્વાટિક ગેલેરી અને પાણીની અંદરનો દર્શન માર્ગ",
+        "રોબોટિક્સ ગેલેરી અને રોબોટ પ્રદર્શનો",
+        "ખગોળવિજ્ઞાન અને અવકાશ વિજ્ઞાન ગેલેરી",
+        "પ્લેનેટોરિયમ અને સૂર્યમંડળનું યાંત્રિક મોડેલ",
+        "નેચર પાર્ક અને પતંગિયા બગીચો",
+        "ઊર્જા શિક્ષણ પાર્ક",
+        "લાઇફ સાયન્સ પાર્ક",
+        "વિજ્ઞાન અને અવકાશના પ્રદર્શન હોલ",
+        "જળવાયુ પરિવર્તન શિક્ષણ પ્રયોગશાળા",
+        "IMAX 3D થિયેટર (ચાલુ હોય ત્યારે)",
+        "મલ્ટિમીડિયા લેઝર અને ફુવારા શો (સમયપત્રક મુજબ)"
       ],
-      "translations": {
-        "en": {
-          "name": "Sidi Saiyyed Mosque",
-          "description": "Historic mosque famous for delicate stone lattice windows, especially the tree-of-life motif.",
-          "history": "Built in the late 16th century, it is an iconic example of Ahmedabad’s carved stone architecture.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "સીદી સૈયદ મસ્જિદ",
-          "description": "ઝીણી પથ્થરની જાળીઓ અને ખાસ કરીને જીવનવૃક્ષની કોતરણી માટે પ્રસિદ્ધ ઐતિહાસિક મસ્જિદ.",
-          "history": "16મી સદીના અંતમાં બનેલી આ મસ્જિદ અમદાવાદની પથ્થર કોતરણીનું જાણીતું ઉદાહરણ છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "सीदी सैयद मस्जिद",
-          "description": "बारीक पत्थर की जालियों और विशेष रूप से जीवन-वृक्ष की नक्काशी के लिए प्रसिद्ध ऐतिहासिक मस्जिद।",
-          "history": "16वीं शताब्दी के अंत में बनी यह मस्जिद अहमदाबाद की पत्थर नक्काशी का प्रसिद्ध उदाहरण है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Sidi Saiyyed Mosque, Lal Darwaja, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sidi%20Saiyyed%20Mosque%2C%20Lal%20Darwaja%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/tours/suggested-tours/ahmedabad-one-day-tour.html"
-      ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 6
+      "how_to_reach": "એસજી હાઇવે અથવા એસપી રિંગ રોડથી સાયન્સ સિટી રોડ દ્વારા પહોંચી શકાય છે. બ્લૂ લાઇન મેટ્રોમાં થલતેજ ગામ અથવા થલતેજ સ્ટેશન સુધી જઈ પછી ઓટોરિક્ષા કે ટેક્સી લો. AMTS બસ સાયન્સ સિટી સુધી જાય છે. સાયન્સ સિટી એપ્રોચ BRTS સ્ટોપ એસજી હાઇવે પાસે અલગ છે; ત્યાંથી આગળ વાહન લેવું પડે. અમદાવાદ જંક્શન અથવા એરપોર્ટથી ટેક્સી કે સ્થાનિક પરિવહનનો ઉપયોગ કરો. Directions દ્વારા પ્રવેશદ્વાર અને હાલનો માર્ગ તપાસો.",
+      "best_time_to_visit": "ઓક્ટોબરથી માર્ચનું વાતાવરણ બહારનાં પ્રદર્શનો માટે અનુકૂળ છે. મંગળવારથી શુક્રવાર સવારે 10 વાગ્યે પહોંચવાથી સામાન્ય રીતે ઓછી ભીડ મળે છે. મુખ્ય ગેલેરી અને બગીચા માટે 5થી 7 કલાક રાખો. ફુવારા શો જોવો હોય તો સાંજ સુધી રોકાઓ. સોમવારે બંધ રહે છે.",
+      "visitor_tips": "પ્રવેશ અને પસંદગીની ગેલેરીની ટિકિટ અગાઉથી બુક કરો. જાહેર દર: કેમ્પસ ₹50; એક્વાટિક, રોબોટિક્સ અને ખગોળવિજ્ઞાન ગેલેરી પ્રત્યેક ₹200; પ્લેનેટોરિયમ ₹150; IMAX ₹150; 5D થિયેટર ₹150; સામાન્ય ફુવારા શો ₹90; 4D થિયેટર ₹70. ખગોળવિજ્ઞાનની બુકિંગ સ્ક્રીન પર ₹0 અને ફી યાદીમાં ₹200 દર્શાવાય છે, તેથી ચુકવણી પહેલાં દર તપાસો. 3 વર્ષથી નાના બાળકોને ટિકિટ જરૂરી નથી; અન્ય બાળકો માટે સામાન્ય દર લાગુ પડે છે. લાયક શાળાના જૂથના અલગ દર છે. પેકેજમાં સમાવેશ ન હોય તો ગેલેરી ઉપરાંત કેમ્પસ ટિકિટ લેવી જરૂરી છે. ગુજરાત ટુરિઝમ મુજબ સમય સવારે 10થી રાત્રે 8 છે; સામાન્ય પ્રવેશની કાઉન્ટર ટિકિટ સાંજે 6:30 સુધી અને મુખ્ય ગેલેરીમાં છેલ્લો પ્રવેશ સાંજે 7 સુધી દર્શાવાયો છે. શોના સમય અને અસ્થાયી બંધની માહિતી તપાસો. આરામદાયક પગરખાં પહેરો અને નિર્ધારિત સ્થળે પાણી તથા નાસ્તો લો. પ્રદર્શન હોલમાં ખાદ્યપદાર્થ અને પાણીની બોટલ લઈ જવાની મનાઈ છે. બાળકોની દેખરેખ રાખો. પાર્કિંગ: ટુ/થ્રી વ્હીલર ₹20, કાર ₹50, બસ ₹100. વ્હીલચેર માટે ગેલેરીની સુલભતા સ્ટાફ પાસે તપાસો."
     },
-    {
-      "id": 7,
-      "slug": "jama-masjid-ahmedabad",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Manek Chowk / Old City",
-      "category": "heritage",
-      "tags": [
-        "heritage",
-        "history",
-        "architecture"
+    "hi": {
+      "name": "गुजरात साइंस सिटी",
+      "description": "अहमदाबाद के हेबतपुर में स्थित विशाल विज्ञान शिक्षा परिसर, जिसमें प्रयोगात्मक प्रदर्शनियाँ, जलीय जीव, रोबोटिक्स, खगोल विज्ञान और उद्यान हैं। विद्यार्थी और परिवार यहाँ मॉडलों और प्रदर्शनों के माध्यम से विज्ञान को समझ सकते हैं।",
+      "history": "गुजरात सरकार ने विज्ञान के प्रति जिज्ञासा बढ़ाने के लिए साइंस सिटी विकसित की। यह 2002 में खुली; 2021 में जलीय गैलरी, रोबोटिक्स गैलरी और नेचर पार्क जोड़े गए। मई 2025 में खगोल एवं अंतरिक्ष विज्ञान गैलरी आगंतुकों के लिए खोली गई। इसका संचालन राज्य के विज्ञान एवं प्रौद्योगिकी विभाग के अंतर्गत गुजरात काउंसिल ऑफ साइंस सिटी करती है।",
+      "highlights": [
+        "जलीय गैलरी और पानी के नीचे का दर्शनीय मार्ग",
+        "रोबोटिक्स गैलरी और इंटरैक्टिव रोबोट प्रदर्शन",
+        "खगोल एवं अंतरिक्ष विज्ञान गैलरी",
+        "तारामंडल और सौरमंडल का यांत्रिक मॉडल",
+        "नेचर पार्क और तितली उद्यान",
+        "ऊर्जा शिक्षा पार्क",
+        "जीवन विज्ञान पार्क",
+        "विज्ञान और अंतरिक्ष प्रदर्शनी हॉल",
+        "जलवायु परिवर्तन शिक्षण प्रयोगशाला",
+        "IMAX 3D थिएटर (संचालन के अनुसार)",
+        "मल्टीमीडिया लेजर और फव्वारा शो (समय के अनुसार)"
       ],
-      "translations": {
-        "en": {
-          "name": "Jama Masjid Ahmedabad",
-          "description": "Grand historic mosque with a spacious courtyard and beautifully carved pillars.",
-          "history": "Constructed during Sultan Ahmad Shah’s rule in the 15th century, it is a major old-city monument.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "જામા મસ્જિદ અમદાવાદ",
-          "description": "વિશાળ આંગણું અને સુંદર કોતરણીવાળા સ્તંભો ધરાવતી ભવ્ય ઐતિહાસિક મસ્જિદ.",
-          "history": "15મી સદીમાં સુલતાન અહમદશાહના શાસનકાળમાં બનેલી આ મસ્જિદ જૂના શહેરનું મુખ્ય સ્મારક છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "जामा मस्जिद अहमदाबाद",
-          "description": "विशाल प्रांगण और सुंदर नक्काशीदार स्तंभों वाली भव्य ऐतिहासिक मस्जिद।",
-          "history": "15वीं शताब्दी में सुल्तान अहमद शाह के शासनकाल में बनी यह मस्जिद पुराने शहर का प्रमुख स्मारक है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Jama Masjid Ahmedabad, Manek Chowk / Old City, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jama%20Masjid%20Ahmedabad%2C%20Manek%20Chowk%20/%20Old%20City%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://ahmedabad.nic.in/history/"
-      ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 7
+      "how_to_reach": "एसजी हाईवे या एसपी रिंग रोड से साइंस सिटी रोड द्वारा पहुँचें। ब्लू लाइन मेट्रो से थलतेज गांव या थलतेज स्टेशन जाकर ऑटो रिक्शा या टैक्सी लें। AMTS बसें साइंस सिटी तक जाती हैं। साइंस सिटी अप्रोच BRTS स्टॉप एसजी हाईवे के पास अलग है, जहाँ से आगे वाहन लेना होगा। अहमदाबाद जंक्शन या हवाई अड्डे से टैक्सी अथवा स्थानीय परिवहन लें। Directions से प्रवेश द्वार और वर्तमान मार्ग जाँचें।",
+      "best_time_to_visit": "अक्टूबर से मार्च का मौसम बाहरी प्रदर्शनियों के लिए अनुकूल है। मंगलवार से शुक्रवार सुबह 10 बजे पहुँचने पर आमतौर पर कम भीड़ मिलती है। प्रमुख गैलरियों और उद्यानों के लिए 5–7 घंटे रखें। फव्वारा शो के लिए शाम तक रुकें। सोमवार को बंद रहता है।",
+      "visitor_tips": "प्रवेश और पसंदीदा गैलरियों के टिकट पहले बुक करें। प्रकाशित सामान्य शुल्क: परिसर ₹50; जलीय, रोबोटिक्स और खगोल गैलरी प्रत्येक ₹200; तारामंडल ₹150; IMAX ₹150; 5D थिएटर ₹150; सामान्य फव्वारा शो ₹90; 4D थिएटर ₹70। खगोल गैलरी की बुकिंग स्क्रीन ₹0 और शुल्क सूची ₹200 दिखाती है, इसलिए भुगतान से पहले दर जाँचें। 3 वर्ष से छोटे बच्चों के लिए टिकट आवश्यक नहीं; अन्य बच्चों पर सामान्य दर लागू है। पात्र स्कूल समूहों के लिए अलग दरें हैं। पैकेज में शामिल न होने पर सशुल्क गैलरियों के अतिरिक्त परिसर टिकट आवश्यक है। गुजरात पर्यटन के अनुसार समय सुबह 10 से रात 8 बजे है; सामान्य काउंटर टिकट शाम 6:30 बजे तक और प्रमुख गैलरियों में अंतिम प्रवेश शाम 7 बजे तक बताया गया है। शो का समय और अस्थायी बंद की सूचना जाँचें। आरामदायक जूते पहनें, निर्धारित स्थानों पर पानी और भोजन लें। प्रदर्शनी हॉल में खाद्य सामग्री और पानी की बोतलें प्रतिबंधित हैं। बच्चों की देखरेख करें। पार्किंग: दो/तीन पहिया ₹20, कार ₹50, बस ₹100। अलग-अलग गैलरियों में व्हीलचेयर की सुविधा कर्मचारियों से पूछें।"
+    }
+  },
+  "location": {
+    "address": "Gujarat Science City, Science City Road, Hebatpur / Sola, Ahmedabad, Gujarat 380060, India",
+    "latitude": 23.0796349,
+    "longitude": 72.4947632,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gujarat+Science+City+Ahmedabad",
+    "coordinates_verified": true,
+    "address_translations": {
+      "en": "Gujarat Science City, Science City Road, Hebatpur / Sola, Ahmedabad, Gujarat 380060, India",
+      "gu": "ગુજરાત સાયન્સ સિટી, સાયન્સ સિટી રોડ, હેબતપુર / સોલા, અમદાવાદ, ગુજરાત 380060, ભારત",
+      "hi": "गुजरात साइंस सिटी, साइंस सिटी रोड, हेबतपुर / सोला, अहमदाबाद, गुजरात 380060, भारत"
+    }
+  },
+  "photos": {
+    "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/gujarat-science-city2.jpg",
+    "gallery": [
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/gujarat-science-city2.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/gujarat-science-city1.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/gujarat-science-city3.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/gujarat-science-city4.jpg",
+    ],
+    "image_credit": ""
+  },
+  "visitor_info": {
+    "opening_time": "10:00 AM",
+    "closing_time": "8:00 PM",
+    "weekly_closed_days": [
+      "Mondays/सोमवार/સોમવારે"
+    ],
+    "entry_fee": {
+      "currency": "INR",
+      "adult": "₹50",
+      "child": "₹50",
+      "is_free": false
     },
-    {
-      "id": 8,
-      "slug": "hutheesing-jain-temple",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Shahibaug Road",
-      "category": "temple",
-      "tags": [
-        "jain",
-        "architecture",
-        "heritage"
+    "approx_visit_duration_minutes": 360,
+    "contact_phone": "079-29703122, +91-9909991361",
+    "official_website": "https://sciencecity.gujarat.gov.in/",
+    "ticket_booking_url": "https://sciencecity.gujarat.gov.in/book-programme",
+    "last_verified_on": "2026-12-03"
+  },
+  "facilities": {
+    "parking": "Yes",
+    "toilet": "Yes",
+    "drinking_water": "Yes",
+    "wheelchair_accessible": "Yes",
+    "food_available": "Yes"
+  },
+  "nearby": {
+    "metro": [
+      "Thaltej Gam Metro Station (Blue Line) - ~4.1 km",
+      "Thaltej Metro Station (Blue Line) - ~4.2 km",
+      "Doordarshan Kendra Metro Station (Blue Line) - ~4.8 km"
+    ],
+    "brts": [
+      "Science City Approach BRTS (SG Highway; onward transport required)"
+    ],
+    "bus": [
+      "Science City Bus Stop (AMTS)",
+      "Bhadaj Circle Bus Stop (SP Ring Road)",
+      "Sola Police Chowky Bus Stop (Sola)"
+    ],
+    "railway": [
+      "Sabarmati Railway Station - ~12 km",
+      "Ahmedabad Junction (Kalupur, ADI) - ~15 km"
+    ],
+    "airport": [
+      "Sardar Vallabhbhai Patel International Airport (AMD) - ~24 km"
+    ],
+    "hotel": [
+      "Treebo Terrazzo Suites (Sola) - ~1.0 km",
+      "Hotel Purple Icon - ~1.4 km",
+      "Hotel Pelican Lake - ~1.6 km"
+    ],
+    "restaurant": [
+      "Amul Restaurant (inside Science City)",
+      "Havmor Restaurant (inside Science City)",
+      "Robo Cafe (inside Science City)"
+    ],
+    "atm": [
+      "ICICI Bank Science City Branch & ATM (Science City Road)",
+      "SBI ATM (Sola; directory listing)"
+    ],
+    "shops": [
+      "Shukan Mall (Science City Road, Sola)",
+      "Himalaya Mall (Drive-In Road) - ~5.3 km"
+    ],
+    "hospital": [
+      "Marengo CIMS Hospital (Science City Road, Sola)",
+      "Zydus Hospital (Thaltej, SG Highway area)",
+      "SAL Hospital (Drive-In Road area) - ~4.5 km"
+    ]
+  },
+  "source_urls": [
+  ],
+  "is_active": true,
+  "is_featured": true,
+  "sort_order": 5,
+  "nearby_translations": {
+    "gu": {
+      "metro": [
+        "થલતેજ ગામ મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - ~4.1 km",
+        "થલતેજ મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - ~4.2 km",
+        "દૂરદર્શન કેન્દ્ર મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - ~4.8 km"
       ],
-      "translations": {
-        "en": {
-          "name": "Hutheesing Jain Temple",
-          "description": "Ornate Jain temple known for elegant marble and stone carving.",
-          "history": "Built in 1848 and dedicated to the Jain Tirthankara Dharmanatha.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "હઠીસિંહ જૈન મંદિર",
-          "description": "સુંદર આરસપહાણ અને પથ્થરની કોતરણી માટે જાણીતું જૈન મંદિર.",
-          "history": "1848માં નિર્માણ પામેલું આ મંદિર જૈન તીર્થંકર ધર્મનાથને સમર્પિત છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "हठीसिंह जैन मंदिर",
-          "description": "सुंदर संगमरमर और पत्थर की नक्काशी के लिए प्रसिद्ध जैन मंदिर।",
-          "history": "1848 में निर्मित यह मंदिर जैन तीर्थंकर धर्मनाथ को समर्पित है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Hutheesing Jain Temple, Shahibaug Road, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hutheesing%20Jain%20Temple%2C%20Shahibaug%20Road%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad/hutheesing-jain-temple.html"
+      "brts": [
+        "સાયન્સ સિટી એપ્રોચ BRTS (એસજી હાઇવે; આગળ વાહન જરૂરી)"
       ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 8
+      "bus": [
+        "સાયન્સ સિટી બસ સ્ટોપ (AMTS)",
+        "ભાડજ સર્કલ બસ સ્ટોપ (એસપી રિંગ રોડ)",
+        "સોલા પોલીસ ચોકી બસ સ્ટોપ (સોલા)"
+      ],
+      "railway": [
+        "સાબરમતી રેલવે સ્ટેશન - ~12 km",
+        "અમદાવાદ જંક્શન (કાલુપુર, ADI) - ~15 km"
+      ],
+      "airport": [
+        "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD) - ~24 km"
+      ],
+      "hotel": [
+        "ટ્રીબો ટેરાઝો સ્યુટ્સ (સોલા) - ~1.0 km",
+        "હોટેલ પર્પલ આઇકન - ~1.4 km",
+        "હોટેલ પેલિકન લેક - ~1.6 km"
+      ],
+      "restaurant": [
+        "અમૂલ રેસ્ટોરન્ટ (સાયન્સ સિટીની અંદર)",
+        "હેવમોર રેસ્ટોરન્ટ (સાયન્સ સિટીની અંદર)",
+        "રોબો કેફે (સાયન્સ સિટીની અંદર)"
+      ],
+      "atm": [
+        "ICICI બેંક સાયન્સ સિટી શાખા અને ATM (સાયન્સ સિટી રોડ)",
+        "SBI ATM (સોલા; ડિરેક્ટરી મુજબ)"
+      ],
+      "shops": [
+        "શુકન મોલ (સાયન્સ સિટી રોડ, સોલા)",
+        "હિમાલયા મોલ (ડ્રાઇવ-ઇન રોડ) - ~5.3 km"
+      ],
+      "hospital": [
+        "મારેન્ગો CIMS હોસ્પિટલ (સાયન્સ સિટી રોડ, સોલા)",
+        "ઝાયડસ હોસ્પિટલ (થલતેજ, એસજી હાઇવે વિસ્તાર)",
+        "SAL હોસ્પિટલ (ડ્રાઇવ-ઇન રોડ વિસ્તાર) - ~4.5 km"
+      ]
     },
+    "hi": {
+      "metro": [
+        "थलतेज गांव मेट्रो स्टेशन (ब्लू लाइन) - ~4.1 km",
+        "थलतेज मेट्रो स्टेशन (ब्लू लाइन) - ~4.2 km",
+        "दूरदर्शन केंद्र मेट्रो स्टेशन (ब्लू लाइन) - ~4.8 km"
+      ],
+      "brts": [
+        "साइंस सिटी अप्रोच BRTS (एसजी हाईवे; आगे वाहन आवश्यक)"
+      ],
+      "bus": [
+        "साइंस सिटी बस स्टॉप (AMTS)",
+        "भाडज सर्कल बस स्टॉप (एसपी रिंग रोड)",
+        "सोला पुलिस चौकी बस स्टॉप (सोला)"
+      ],
+      "railway": [
+        "साबरमती रेलवे स्टेशन - ~12 km",
+        "अहमदाबाद जंक्शन (कालूपुर, ADI) - ~15 km"
+      ],
+      "airport": [
+        "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD) - ~24 km"
+      ],
+      "hotel": [
+        "ट्रीबो टेराजो सुइट्स (सोला) - ~1.0 km",
+        "होटल पर्पल आइकन - ~1.4 km",
+        "होटल पेलिकन लेक - ~1.6 km"
+      ],
+      "restaurant": [
+        "अमूल रेस्टोरेंट (साइंस सिटी परिसर)",
+        "हैवमोर रेस्टोरेंट (साइंस सिटी परिसर)",
+        "रोबो कैफे (साइंस सिटी परिसर)"
+      ],
+      "atm": [
+        "ICICI बैंक साइंस सिटी शाखा एवं ATM (साइंस सिटी रोड)",
+        "SBI ATM (सोला; निर्देशिका के अनुसार)"
+      ],
+      "shops": [
+        "शुकन मॉल (साइंस सिटी रोड, सोला)",
+        "हिमालया मॉल (ड्राइव-इन रोड) - ~5.3 km"
+      ],
+      "hospital": [
+        "मारेंगो CIMS अस्पताल (साइंस सिटी रोड, सोला)",
+        "जायडस अस्पताल (थलतेज, एसजी हाईवे क्षेत्र)",
+        "SAL अस्पताल (ड्राइव-इन रोड क्षेत्र) - ~4.5 km"
+      ]
+    }
+  }
+}
+,
     {
-      "id": 9,
-      "slug": "sarkhej-roza",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Makarba / Sarkhej",
-      "category": "heritage",
-      "tags": [
-        "sufi",
-        "heritage",
-        "architecture"
+  "id": 6,
+  "slug": "sidi-saiyyed-mosque",
+  "city": "Ahmedabad",
+  "district": "Ahmedabad",
+  "state": "Gujarat",
+  "country": "India",
+  "area": "Lal Darwaja",
+  "category": "heritage",
+  "tags": [
+    "architecture",
+    "history",
+    "heritage",
+    "stone-carving",
+    "mosque",
+    "photography",
+    "old-city",
+    "free-entry"
+  ],
+  "translations": {
+    "en": {
+      "name": "Sidi Saiyyed Mosque",
+      "description": "A historic mosque in Ahmedabad’s old city, celebrated for its finely carved stone screens, especially the tree-of-life design. Its arched architecture and intricate craftsmanship make it a notable landmark of the Gujarat Sultanate era. It remains an active place of worship.",
+      "history": "Commissioned by Sidi Saiyyed, a noble of African descent associated with the Gujarat Sultanate, the mosque was completed in 1573 as Mughal rule was being established in Gujarat. Its stone latticework is a celebrated example of late Sultanate architecture. The tree-of-life pattern inspired a familiar emblem of Ahmedabad and the historic visual identity of IIM Ahmedabad.",
+      "highlights": [
+        "Tree-of-life stone lattice (Sidi Saiyyed ni Jali)",
+        "Carved geometric and floral stone screens",
+        "Arched sandstone facade",
+        "Historic prayer hall and mihrab (subject to access)",
+        "Late Gujarat Sultanate architecture",
+        "Nearby Bhadra Fort and Teen Darwaza heritage area"
       ],
-      "translations": {
-        "en": {
-          "name": "Sarkhej Roza",
-          "description": "Peaceful historic complex of tombs, mosque and water architecture.",
-          "history": "The complex grew around the shrine of Sufi saint Shaikh Ahmed Khattu Ganj Baksh and was expanded by Gujarat rulers.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "સરખેજ રોજા",
-          "description": "મકબરા, મસ્જિદ અને જળ સ્થાપત્ય ધરાવતું શાંત ઐતિહાસિક સંકુલ.",
-          "history": "સૂફી સંત શેખ અહમદ ખટ્ટુ ગંજ બક્ષની દરગાહની આસપાસ આ સંકુલ વિકસ્યું અને ગુજરાતના શાસકોએ તેનો વિસ્તાર કર્યો.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "सरखेज रोज़ा",
-          "description": "मकबरों, मस्जिद और जल स्थापत्य वाला शांत ऐतिहासिक परिसर।",
-          "history": "सूफी संत शेख अहमद खट्टू गंज बख्श की दरगाह के आसपास यह परिसर विकसित हुआ और गुजरात के शासकों ने इसका विस्तार किया।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Sarkhej Roza, Makarba / Sarkhej, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sarkhej%20Roza%2C%20Makarba%20/%20Sarkhej%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad/sarkhej-roza.html"
-      ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 9
+      "how_to_reach": "Take the Blue Line metro to Gheekanta (~0.7 km) or Shahpur (~1.0 km) and walk or take an auto-rickshaw. AMTS buses serve Lal Darwaja terminus; BRTS services stop at Lokmanya Tilak Bag. From Ahmedabad Junction (Kalupur), take an auto or taxi. The mosque is opposite Electricity House near The House of MG. Check current transit routes and use the map link for directions.",
+      "best_time_to_visit": "October to March is preferable for cooler weather. Visit around 8:00–10:00 AM or 4:00–5:30 PM for comfortable temperatures and daylight on the carvings, subject to prayer times. Avoid Friday midday prayers and hot summer afternoons.",
+      "visitor_tips": "The municipal heritage listing gives daily visiting hours of 6:00 AM–6:30 PM, excluding prayers. Entry is free and no ticket is needed. Allow about 30 minutes. Wear modest clothing covering shoulders and knees; remove footwear where required. Ask the caretaker before entering the prayer hall or taking photographs, and do not photograph worshippers without permission. Follow local access rules, which may vary during prayers, festivals and Ramadan. Do not touch or climb the carved stonework. The surrounding roads are busy; use designated crossings and consider public transport as dedicated parking is unconfirmed. Carry water. On-site toilets, drinking water, wheelchair access and food facilities have not been confirmed. Combine your visit with Bhadra Fort and Teen Darwaza if time permits. Nearby distances are approximate, not verified walking or driving routes."
     },
+    "gu": {
+      "name": "સીદી સૈયદ મસ્જિદ",
+      "description": "જૂના અમદાવાદમાં આવેલી આ ઐતિહાસિક મસ્જિદ પથ્થરની ઝીણી કોતરણી અને ખાસ કરીને જીવનવૃક્ષની જાળી માટે જાણીતી છે. તેની કમાનો અને કારીગરી ગુજરાત સલ્તનતકાળની સ્થાપત્યકળાનું ઉત્તમ ઉદાહરણ છે. આજે પણ અહીં નમાઝ પઢવામાં આવે છે.",
+      "history": "ગુજરાત સલ્તનત સાથે સંકળાયેલા આફ્રિકન મૂળના ઉમરાવ સીદી સૈયદે આ મસ્જિદ બનાવડાવી હતી. ગુજરાતમાં મુઘલ શાસન સ્થપાઈ રહ્યું હતું ત્યારે ઈ.સ. 1573માં તેનું બાંધકામ પૂર્ણ થયું હતું. તેની પથ્થરની જાળીઓ સલ્તનતકાળના અંતિમ તબક્કાની સ્થાપત્યકળાનું જાણીતું ઉદાહરણ છે. જીવનવૃક્ષની રચના અમદાવાદની ઓળખ બની છે અને IIM અમદાવાદના ઐતિહાસિક પ્રતીકને પ્રેરણા આપી છે.",
+      "highlights": [
+        "જીવનવૃક્ષની પથ્થરની જાળી (સીદી સૈયદની જાળી)",
+        "ભૌમિતિક અને ફૂલવેલની કોતરણીવાળી જાળીઓ",
+        "રેતિયા પથ્થરની કમાનોવાળું સ્થાપત્ય",
+        "ઐતિહાસિક નમાઝખંડ અને મિહરાબ (પ્રવેશની પરવાનગી મુજબ)",
+        "ગુજરાત સલ્તનતકાળનું સ્થાપત્ય",
+        "નજીકના ભદ્ર કિલ્લા અને ત્રણ દરવાજાનો વારસા વિસ્તાર"
+      ],
+      "how_to_reach": "બ્લૂ લાઇન મેટ્રો દ્વારા ઘીકાંટા (~0.7 કિમી) અથવા શાહપુર (~1.0 કિમી) સ્ટેશન સુધી જઈ ત્યાંથી ચાલીને અથવા ઓટોરિક્ષાથી પહોંચી શકાય છે. AMTS બસો લાલ દરવાજા ટર્મિનસ સુધી જાય છે. BRTS માટે લોકમાન્ય તિલક બાગ સ્ટોપનો ઉપયોગ કરી શકાય છે. અમદાવાદ જંક્શન (કાલુપુર)થી ઓટોરિક્ષા કે ટેક્સી લો. મસ્જિદ ઇલેક્ટ્રિસિટી હાઉસની સામે, ધ હાઉસ ઓફ MG પાસે છે. હાલના પરિવહન માર્ગ અને દિશા માટે નકશાની લિંક તપાસો.",
+      "best_time_to_visit": "ઓક્ટોબરથી માર્ચનું ઠંડું વાતાવરણ મુલાકાત માટે અનુકૂળ છે. નમાઝના સમયને ધ્યાનમાં રાખીને સવારે 8:00થી 10:00 અથવા સાંજે 4:00થી 5:30 દરમિયાન મુલાકાત લો. શુક્રવારની બપોરની નમાઝ અને ઉનાળાની ગરમ બપોર ટાળો.",
+      "visitor_tips": "મહાનગરપાલિકાની વારસા વેબસાઇટ મુજબ મુલાકાતનો સમય દરરોજ સવારે 6:00થી સાંજે 6:30 છે, નમાઝના સમય સિવાય. પ્રવેશ મફત છે અને ટિકિટની જરૂર નથી. લગભગ 30 મિનિટ રાખો. ખભા અને ઘૂંટણ ઢંકાય તેવાં વસ્ત્રો પહેરો અને જ્યાં જરૂરી હોય ત્યાં પગરખાં ઉતારો. નમાઝખંડમાં પ્રવેશ અને ફોટોગ્રાફી પહેલાં સંચાલકની પરવાનગી લો. નમાઝ પઢતા લોકોના ફોટા પરવાનગી વિના ન લો. તહેવારો, રમઝાન અને નમાઝ દરમિયાન પ્રવેશના નિયમો બદલાઈ શકે છે. પથ્થરની જાળીઓને સ્પર્શ ન કરો કે તેના પર ચઢશો નહીં. આસપાસના રસ્તાઓ પર ટ્રાફિક હોવાથી નિર્ધારિત ક્રોસિંગ વાપરો. અલગ પાર્કિંગની પુષ્ટિ નથી તેથી જાહેર પરિવહન અનુકૂળ છે. પાણી સાથે રાખો. સ્થળ પર શૌચાલય, પીવાનું પાણી, વ્હીલચેર સુવિધા અને ભોજનની પુષ્ટિ નથી. સમય હોય તો ભદ્ર કિલ્લો અને ત્રણ દરવાજા પણ જુઓ. નજીકનાં સ્થળોનાં અંતર અંદાજિત છે, ચકાસેલા માર્ગનાં નથી."
+    },
+    "hi": {
+      "name": "सीदी सैयद मस्जिद",
+      "description": "पुराने अहमदाबाद की ऐतिहासिक मस्जिद अपनी बारीक पत्थर की जालियों और विशेषकर जीवन-वृक्ष की नक्काशी के लिए प्रसिद्ध है। मेहराबों और सूक्ष्म कारीगरी वाला यह भवन गुजरात सल्तनत की वास्तुकला का प्रमुख उदाहरण है। यहाँ आज भी नमाज़ अदा की जाती है।",
+      "history": "गुजरात सल्तनत से जुड़े अफ्रीकी मूल के दरबारी सीदी सैयद ने इस मस्जिद का निर्माण करवाया था। गुजरात में मुगल शासन स्थापित होने के दौर में इसका निर्माण 1573 में पूरा हुआ। इसकी पत्थर की जालियाँ सल्तनत काल के अंतिम चरण की वास्तुकला का प्रसिद्ध उदाहरण हैं। जीवन-वृक्ष का स्वरूप अहमदाबाद की पहचान बना और IIM अहमदाबाद के ऐतिहासिक प्रतीक की प्रेरणा रहा।",
+      "highlights": [
+        "जीवन-वृक्ष की पत्थर की जाली (सीदी सैयद की जाली)",
+        "ज्यामितीय और फूल-पत्तियों की नक्काशी वाली जालियाँ",
+        "बलुआ पत्थर की मेहराबदार वास्तुकला",
+        "ऐतिहासिक नमाज़ कक्ष और मिहराब (प्रवेश अनुमति के अनुसार)",
+        "गुजरात सल्तनत काल की वास्तुकला",
+        "निकटवर्ती भद्र किला और तीन दरवाजा विरासत क्षेत्र"
+      ],
+      "how_to_reach": "ब्लू लाइन मेट्रो से घीकांटा (~0.7 किमी) या शाहपुर (~1.0 किमी) स्टेशन पहुँचें और पैदल या ऑटो रिक्शा से जाएँ। AMTS बसें लाल दरवाजा टर्मिनस तक जाती हैं। BRTS के लिए लोकमान्य तिलक बाग स्टॉप का उपयोग करें। अहमदाबाद जंक्शन (कालूपुर) से ऑटो या टैक्सी लें। मस्जिद इलेक्ट्रिसिटी हाउस के सामने, द हाउस ऑफ एमजी के पास है। वर्तमान मार्गों और दिशाओं के लिए नक्शे की लिंक देखें।",
+      "best_time_to_visit": "अक्टूबर से मार्च का ठंडा मौसम यात्रा के लिए बेहतर है। नमाज़ के समय को ध्यान में रखते हुए सुबह 8:00 से 10:00 या शाम 4:00 से 5:30 बजे जाएँ। शुक्रवार की दोपहर की नमाज़ और गर्मियों की दोपहर से बचें।",
+      "visitor_tips": "नगर निगम की विरासत वेबसाइट के अनुसार नमाज़ के समय को छोड़कर प्रतिदिन सुबह 6:00 से शाम 6:30 बजे तक भ्रमण संभव है। प्रवेश निःशुल्क है और टिकट की आवश्यकता नहीं है। लगभग 30 मिनट रखें। कंधे और घुटने ढकने वाले शालीन कपड़े पहनें और जहाँ आवश्यक हो जूते उतारें। नमाज़ कक्ष में प्रवेश और फोटो लेने से पहले प्रबंधक की अनुमति लें। नमाज़ अदा करने वालों की बिना अनुमति तस्वीरें न लें। त्योहारों, रमज़ान और नमाज़ के दौरान प्रवेश नियम बदल सकते हैं। पत्थर की जालियों को न छुएँ और उन पर न चढ़ें। आसपास यातायात अधिक है, निर्धारित सड़क पार करने के स्थानों का उपयोग करें। समर्पित पार्किंग की पुष्टि नहीं है, इसलिए सार्वजनिक परिवहन बेहतर है। पानी साथ रखें। परिसर में शौचालय, पेयजल, व्हीलचेयर और भोजन सुविधाओं की पुष्टि नहीं हुई है। समय हो तो भद्र किला और तीन दरवाजा भी देखें। आसपास की दूरियाँ अनुमानित हैं, सत्यापित यात्रा मार्ग की दूरियाँ नहीं।"
+    }
+  },
+  "location": {
+    "address": "Sidi Saiyyed Mosque, Bhadra Road, opposite Electricity House, Lal Darwaja, Ahmedabad, Gujarat 380001, India",
+    "latitude": 23.02708,
+    "longitude": 72.58103,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.02708%2C72.58103",
+    "coordinates_verified": true,
+    "address_translations": {
+      "en": "Sidi Saiyyed Mosque, Bhadra Road, opposite Electricity House, Lal Darwaja, Ahmedabad, Gujarat 380001, India",
+      "gu": "સીદી સૈયદ મસ્જિદ, ભદ્ર રોડ, ઇલેક્ટ્રિસિટી હાઉસ સામે, લાલ દરવાજા, અમદાવાદ, ગુજરાત 380001, ભારત",
+      "hi": "सीदी सैयद मस्जिद, भद्र रोड, इलेक्ट्रिसिटी हाउस के सामने, लाल दरवाजा, अहमदाबाद, गुजरात 380001, भारत"
+    }
+  },
+  "photos": {
+    "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sidi-saiyyed-mosque1.jpg",
+    "gallery": [
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sidi-saiyyed-mosque2.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sidi-saiyyed-mosque3.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/sidi-saiyyed-mosque4.png"
+    ],
+    "image_credit": null
+  },
+  "visitor_info": {
+    "opening_time": "6:00 AM",
+    "closing_time": "6:30 PM",
+    "weekly_closed_days": [],
+    "entry_fee": {
+      "currency": "INR",
+      "adult": "₹0",
+      "child": "₹0",
+      "is_free": true
+    },
+    "approx_visit_duration_minutes": 30,
+    "contact_phone": null,
+    "official_website": "https://heritage.ahmedabadcity.gov.in/details/67/heritage_site/evening-walk/en",
+    "ticket_booking_url": null,
+    "last_verified_on": "2026-12-03"
+  },
+  "facilities": {
+    "parking": null,
+    "toilet": null,
+    "drinking_water": null,
+    "wheelchair_accessible": null,
+    "food_available": null
+  },
+  "nearby": {
+    "metro": [
+      "Gheekanta Metro Station (Blue Line) - ~0.7 km",
+      "Shahpur Metro Station (Blue Line) - ~1.0 km"
+    ],
+    "brts": [
+      "Lokmanya Tilak Bag BRTS (near Lal Darwaja)"
+    ],
+    "bus": [
+      "Lal Darwaja AMTS Bus Terminus - ~0.4 km (map distance)",
+      "Lal Darwaja Apna Bazar Bus Stop"
+    ],
+    "railway": [
+      "Gandhigram Railway Station - ~1.0 km (map estimate)",
+      "Ahmedabad Junction (ADI, Kalupur) - ~3 km"
+    ],
+    "airport": [
+      "Sardar Vallabhbhai Patel International Airport (AMD) - ~6.8 km (map estimate)"
+    ],
+    "hotel": [
+      "The House of MG (opposite mosque) - ~0.1 km",
+      "Hotel Good Night (Bhadra Road, opposite mosque)",
+      "Hotel Noble Inn (Hanuman Gali, Relief Road)"
+    ],
+    "restaurant": [
+      "Agashiye (The House of MG, opposite mosque)",
+      "The Green House (The House of MG)",
+      "Lucky Restaurant (Mirzapur Road)"
+    ],
+    "atm": [
+      "Central Bank of India ATM (Central Bank Building, Lal Darwaja)",
+      "Bank of Baroda ATM (Bhadra, opposite Dinbhai Tower)"
+    ],
+    "shops": [
+      "Lal Darwaja Market (Old City)",
+      "Ahmedabad Trunk (The House of MG)"
+    ],
+    "hospital": [
+      "Al-Ameen Charitable Hospital (Mirzapur)"
+    ]
+  },
+  "source_urls": [
+    
+  ],
+  "is_active": true,
+  "is_featured": false,
+  "sort_order": 6,
+  "nearby_translations": {
+    "gu": {
+      "metro": [
+        "ઘીકાંટા મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - ~0.7 km",
+        "શાહપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - ~1.0 km"
+      ],
+      "brts": [
+        "લોકમાન્ય તિલક બાગ BRTS (લાલ દરવાજા પાસે)"
+      ],
+      "bus": [
+        "લાલ દરવાજા AMTS બસ ટર્મિનસ - ~0.4 km (નકશાનું અંતર)",
+        "લાલ દરવાજા અપના બજાર બસ સ્ટોપ"
+      ],
+      "railway": [
+        "ગાંધીગ્રામ રેલવે સ્ટેશન - ~1.0 km (નકશાનો અંદાજ)",
+        "અમદાવાદ જંક્શન (ADI, કાલુપુર) - ~3 km"
+      ],
+      "airport": [
+        "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD) - ~6.8 km (નકશાનો અંદાજ)"
+      ],
+      "hotel": [
+        "ધ હાઉસ ઓફ MG (મસ્જિદ સામે) - ~0.1 km",
+        "હોટેલ ગુડ નાઇટ (ભદ્ર રોડ, મસ્જિદ સામે)",
+        "હોટેલ નોબલ ઇન (હનુમાન ગલી, રિલીફ રોડ)"
+      ],
+      "restaurant": [
+        "અગાશિયે (ધ હાઉસ ઓફ MG, મસ્જિદ સામે)",
+        "ધ ગ્રીન હાઉસ (ધ હાઉસ ઓફ MG)",
+        "લકી રેસ્ટોરન્ટ (મિરઝાપુર રોડ)"
+      ],
+      "atm": [
+        "સેન્ટ્રલ બેંક ઓફ ઇન્ડિયા ATM (સેન્ટ્રલ બેંક બિલ્ડિંગ, લાલ દરવાજા)",
+        "બેંક ઓફ બરોડા ATM (ભદ્ર, દિનભાઈ ટાવર સામે)"
+      ],
+      "shops": [
+        "લાલ દરવાજા બજાર (જૂનું શહેર)",
+        "અમદાવાદ ટ્રંક (ધ હાઉસ ઓફ MG)"
+      ],
+      "hospital": [
+        "અલ-અમીન ચેરિટેબલ હોસ્પિટલ (મિરઝાપુર)"
+      ]
+    },
+    "hi": {
+      "metro": [
+        "घीकांटा मेट्रो स्टेशन (ब्लू लाइन) - ~0.7 km",
+        "शाहपुर मेट्रो स्टेशन (ब्लू लाइन) - ~1.0 km"
+      ],
+      "brts": [
+        "लोकमान्य तिलक बाग BRTS (लाल दरवाजा के पास)"
+      ],
+      "bus": [
+        "लाल दरवाजा AMTS बस टर्मिनस - ~0.4 km (नक्शे की दूरी)",
+        "लाल दरवाजा अपना बाजार बस स्टॉप"
+      ],
+      "railway": [
+        "गांधीग्राम रेलवे स्टेशन - ~1.0 km (नक्शे का अनुमान)",
+        "अहमदाबाद जंक्शन (ADI, कालूपुर) - ~3 km"
+      ],
+      "airport": [
+        "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD) - ~6.8 km (नक्शे का अनुमान)"
+      ],
+      "hotel": [
+        "द हाउस ऑफ एमजी (मस्जिद के सामने) - ~0.1 km",
+        "होटल गुड नाइट (भद्र रोड, मस्जिद के सामने)",
+        "होटल नोबल इन (हनुमान गली, रिलीफ रोड)"
+      ],
+      "restaurant": [
+        "अगाशिये (द हाउस ऑफ एमजी, मस्जिद के सामने)",
+        "द ग्रीन हाउस (द हाउस ऑफ एमजी)",
+        "लकी रेस्टोरेंट (मिर्जापुर रोड)"
+      ],
+      "atm": [
+        "सेंट्रल बैंक ऑफ इंडिया ATM (सेंट्रल बैंक बिल्डिंग, लाल दरवाजा)",
+        "बैंक ऑफ बड़ौदा ATM (भद्र, दिनभाई टावर के सामने)"
+      ],
+      "shops": [
+        "लाल दरवाजा बाजार (पुराना शहर)",
+        "अहमदाबाद ट्रंक (द हाउस ऑफ एमजी)"
+      ],
+      "hospital": [
+        "अल-अमीन चैरिटेबल अस्पताल (मिर्जापुर)"
+      ]
+    }
+  }
+}
+,
     {
-      "id": 10,
-      "slug": "bhadra-fort",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Bhadra / Old City",
-      "category": "fort",
-      "tags": [
-        "fort",
-        "heritage",
-        "old-city"
+  "id": 7,
+  "slug": "jama-masjid-ahmedabad",
+  "city": "Ahmedabad",
+  "district": "Ahmedabad",
+  "state": "Gujarat",
+  "country": "India",
+  "area": "Manek Chowk / Old City",
+  "category": "heritage",
+  "tags": [
+    "heritage",
+    "history",
+    "architecture",
+    "mosque",
+    "sultanate",
+    "old-city",
+    "heritage-walk",
+    "free-entry"
+  ],
+  "translations": {
+    "en": {
+      "name": "Jama Masjid Ahmedabad",
+      "description": "A historic Friday mosque in the walled city, built of yellow sandstone. Its vast courtyard, carved pillars, domes and stone screens illustrate the distinctive architecture of the Gujarat Sultanate. It remains an active place of worship.",
+      "history": "Commissioned by Sultan Ahmad Shah I, the founder of Ahmedabad, construction began in 1423 and was completed in 1424. The mosque formed part of the royal city plan near Bhadra and Teen Darwaza. Its design combines Islamic architectural forms with regional Hindu and Jain carving traditions. The original minarets suffered earthquake damage.",
+      "highlights": [
+        "Large marble-paved courtyard",
+        "Prayer hall with 260 carved columns",
+        "15 principal domes",
+        "Yellow sandstone arches",
+        "Lotus-inspired carvings and pierced stone screens",
+        "Central ablution basin",
+        "Remains of the original minarets",
+        "Nearby Teen Darwaza and Manek Chowk"
       ],
-      "translations": {
-        "en": {
-          "name": "Bhadra Fort",
-          "description": "Historic fort precinct in the heart of old Ahmedabad, close to important gateways and markets.",
-          "history": "Associated with the founding of Ahmedabad under Sultan Ahmad Shah in the early 15th century.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "ભદ્ર કિલ્લો",
-          "description": "જૂના અમદાવાદના મધ્યમાં આવેલું ઐતિહાસિક કિલ્લા ક્ષેત્ર, જે દરવાજા અને બજારોની નજીક છે.",
-          "history": "15મી સદીની શરૂઆતમાં સુલતાન અહમદશાહ દ્વારા અમદાવાદની સ્થાપના સાથે આ કિલ્લાનો સંબંધ છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "भद्र किला",
-          "description": "पुराने अहमदाबाद के बीच स्थित ऐतिहासिक किले का क्षेत्र, जो द्वारों और बाजारों के पास है।",
-          "history": "15वीं शताब्दी की शुरुआत में सुल्तान अहमद शाह द्वारा अहमदाबाद की स्थापना से इस किले का संबंध है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Bhadra Fort, Bhadra / Old City, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bhadra%20Fort%2C%20Bhadra%20/%20Old%20City%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad/dekho-amdavad-hop-on-hop-off-tour.html"
-      ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 10
+      "how_to_reach": "Take the Blue Line metro to Gheekanta (about 1.2 km by a published walking estimate) or Kalupur. AMTS buses serve Lal Darwaja and the municipal corporation area; BRTS serves Astodiya Darwaja and Geeta Mandir. From Ahmedabad Junction or the airport, use a taxi or auto-rickshaw to Gandhi Road and walk to the mosque. Old-city streets can be congested. Use the map link for current routes.",
+      "best_time_to_visit": "October to March is generally pleasant. Prefer 8:00–10:00 AM or 4:00–5:30 PM, outside prayer times, for daylight and comfortable temperatures. Avoid Friday midday prayers and hot summer afternoons. Published visitor hours are 6:00 AM to 9:00 PM; actual access depends on worship and local arrangements.",
+      "visitor_tips": "Entry is free. Allow about 30 minutes. Dress modestly, remove shoes before entering, keep quiet and follow signs or staff instructions. Cover your head during prayer times; AMC notes that women should not enter the main hall during prayers. Avoid photographing worshippers without permission and ask before taking interior photographs. Carry water, keep belongings secure in crowded markets and use public transport when possible. Combine the visit with Teen Darwaza, Bhadra Fort and Manek Chowk. Dedicated visitor facilities and weekly closure have not been independently confirmed. Nearby distances are approximate, not live navigation estimates."
     },
+    "gu": {
+      "name": "જામા મસ્જિદ અમદાવાદ",
+      "description": "જૂના કોટ વિસ્તારમાં પીળા રેતપથ્થરથી બનેલી ઐતિહાસિક જામા મસ્જિદ. તેનું વિશાળ આંગણું, કોતરણીવાળા સ્તંભો, ઘુમ્મટો અને પથ્થરની જાળીઓ ગુજરાત સલ્તનતની વિશિષ્ટ સ્થાપત્યશૈલી દર્શાવે છે. અહીં આજે પણ નમાઝ અદા કરવામાં આવે છે.",
+      "history": "અમદાવાદના સ્થાપક સુલતાન અહમદશાહ પ્રથમના આદેશથી 1423માં નિર્માણ શરૂ થયું અને 1424માં પૂર્ણ થયું. ભદ્ર અને ત્રણ દરવાજા નજીકના શાહી નગર આયોજનનો આ મસ્જિદ ભાગ હતી. તેના સ્થાપત્યમાં ઇસ્લામી રચના સાથે સ્થાનિક હિંદુ અને જૈન કોતરણીની પરંપરાનો સમન્વય જોવા મળે છે. મૂળ મિનારાઓને ભૂકંપથી નુકસાન થયું હતું.",
+      "highlights": [
+        "આરસપહાણથી પાથરેલું વિશાળ આંગણું",
+        "260 કોતરણીવાળા સ્તંભો ધરાવતો નમાઝખંડ",
+        "15 મુખ્ય ઘુમ્મટો",
+        "પીળા રેતપથ્થરની કમાનો",
+        "કમળ જેવી કોતરણી અને પથ્થરની જાળીઓ",
+        "વજુ માટે મધ્યમાં જળકુંડ",
+        "મૂળ મિનારાના અવશેષો",
+        "નજીકના ત્રણ દરવાજા અને માણેકચોક"
+      ],
+      "how_to_reach": "બ્લૂ લાઇન મેટ્રોથી ઘી કાંટા (પ્રકાશિત પગપાળા અંતર અંદાજે 1.2 કિમી) અથવા કાલુપુર પહોંચો. લાલ દરવાજા અને મ્યુનિસિપલ કોર્પોરેશન વિસ્તારમાં AMTS બસ મળે છે. આસ્ટોડિયા દરવાજા અને ગીતા મંદિર ખાતે BRTS છે. અમદાવાદ જંક્શન અથવા એરપોર્ટથી ટેક્સી કે રિક્ષામાં ગાંધી રોડ પહોંચીને ચાલતા જાઓ. જૂના શહેરમાં ટ્રાફિક હોઈ શકે છે. હાલના માર્ગ માટે નકશાની લિંક વાપરો.",
+      "best_time_to_visit": "ઓક્ટોબરથી માર્ચનું વાતાવરણ સામાન્ય રીતે અનુકૂળ છે. નમાઝના સમય સિવાય સવારે 8થી 10 અથવા સાંજે 4થી 5:30 દરમિયાન જવું. શુક્રવારની બપોરની નમાઝ અને ઉનાળાની ગરમ બપોર ટાળો. પ્રકાશિત સમય સવારે 6થી રાત્રે 9 છે; પ્રવેશ નમાઝ અને સ્થાનિક વ્યવસ્થા પર આધારિત છે.",
+      "visitor_tips": "પ્રવેશ મફત છે. લગભગ 30 મિનિટ રાખો. શાલીન વસ્ત્રો પહેરો, પ્રવેશ પહેલાં પગરખાં ઉતારો, શાંતિ રાખો અને સૂચનાઓનું પાલન કરો. નમાઝ દરમિયાન માથું ઢાંકો; AMC મુજબ તે સમયે મહિલાઓએ મુખ્ય નમાઝખંડમાં પ્રવેશ ન કરવો. પરવાનગી વિના નમાઝ અદા કરતા લોકોના ફોટા ન લો અને અંદર ફોટા લેતાં પહેલાં પૂછો. પાણી સાથે રાખો, ભીડમાં સામાન સાચવો અને શક્ય હોય તો જાહેર પરિવહન વાપરો. ત્રણ દરવાજા, ભદ્ર કિલ્લો અને માણેકચોક સાથે મુલાકાત ગોઠવી શકાય છે. સ્થળની પ્રવાસી સુવિધાઓ અને સાપ્તાહિક બંધની સ્વતંત્ર પુષ્ટિ નથી. નજીકનાં અંતર અંદાજિત છે, લાઇવ માર્ગના નથી."
+    },
+    "hi": {
+      "name": "जामा मस्जिद अहमदाबाद",
+      "description": "पुराने परकोटे वाले शहर में पीले बलुआ पत्थर से बनी ऐतिहासिक जामा मस्जिद। इसका विशाल प्रांगण, नक्काशीदार स्तंभ, गुंबद और पत्थर की जालियाँ गुजरात सल्तनत की विशिष्ट स्थापत्य कला दर्शाती हैं। यहाँ आज भी नमाज़ अदा की जाती है।",
+      "history": "अहमदाबाद के संस्थापक सुल्तान अहमद शाह प्रथम के आदेश पर निर्माण 1423 में शुरू हुआ और 1424 में पूरा हुआ। मस्जिद भद्र और तीन दरवाजा के पास शाही नगर योजना का हिस्सा थी। इसके स्थापत्य में इस्लामी शैली के साथ स्थानीय हिंदू और जैन नक्काशी की परंपराएँ दिखाई देती हैं। मूल मीनारों को भूकंप से क्षति पहुँची थी।",
+      "highlights": [
+        "संगमरमर से बना विशाल प्रांगण",
+        "260 नक्काशीदार स्तंभों वाला नमाज़ कक्ष",
+        "15 प्रमुख गुंबद",
+        "पीले बलुआ पत्थर के मेहराब",
+        "कमल जैसी नक्काशी और पत्थर की जालियाँ",
+        "वुज़ू के लिए केंद्रीय जलकुंड",
+        "मूल मीनारों के अवशेष",
+        "निकट स्थित तीन दरवाजा और माणेक चौक"
+      ],
+      "how_to_reach": "ब्लू लाइन मेट्रो से घी कांटा (प्रकाशित पैदल दूरी लगभग 1.2 किमी) या कालूपुर पहुँचें। लाल दरवाजा और नगर निगम क्षेत्र में AMTS बसें मिलती हैं। आस्टोडिया दरवाजा और गीता मंदिर में BRTS उपलब्ध है। अहमदाबाद जंक्शन या हवाई अड्डे से टैक्सी या ऑटो लेकर गांधी रोड पहुँचें और पैदल जाएँ। पुराने शहर में यातायात अधिक हो सकता है। वर्तमान मार्ग के लिए नक्शे का लिंक इस्तेमाल करें।",
+      "best_time_to_visit": "अक्टूबर से मार्च का मौसम सामान्यतः अनुकूल है। नमाज़ के समय से अलग सुबह 8 से 10 या शाम 4 से 5:30 के बीच जाएँ। शुक्रवार की दोपहर की नमाज़ और गर्मियों की तपती दोपहर से बचें। प्रकाशित समय सुबह 6 से रात 9 बजे तक है; वास्तविक प्रवेश नमाज़ और स्थानीय व्यवस्था पर निर्भर है।",
+      "visitor_tips": "प्रवेश निःशुल्क है। लगभग 30 मिनट रखें। शालीन कपड़े पहनें, प्रवेश से पहले जूते उतारें, शांति बनाए रखें और निर्देशों का पालन करें। नमाज़ के दौरान सिर ढकें; AMC के अनुसार उस समय महिलाओं को मुख्य नमाज़ कक्ष में प्रवेश नहीं करना चाहिए। बिना अनुमति नमाज़ पढ़ने वालों की तस्वीर न लें और अंदर फोटो लेने से पहले पूछें। पानी साथ रखें, भीड़ में सामान सुरक्षित रखें और संभव हो तो सार्वजनिक परिवहन लें। तीन दरवाजा, भद्र किला और माणेक चौक को साथ में देख सकते हैं। परिसर की पर्यटक सुविधाओं और साप्ताहिक बंद की स्वतंत्र पुष्टि नहीं हुई है। आसपास की दूरियाँ अनुमानित हैं, लाइव मार्ग की नहीं।"
+    }
+  },
+  "location": {
+    "address": "Jama Masjid, Gandhi Road, Manek Chowk, Danapidth, Khadia, Ahmedabad, Gujarat 380001, India",
+    "latitude": 23.023822,
+    "longitude": 72.587222,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.023822%2C72.587222",
+    "coordinates_verified": true,
+    "address_translations": {
+      "en": "Jama Masjid, Gandhi Road, Manek Chowk, Danapidth, Khadia, Ahmedabad, Gujarat 380001, India",
+      "gu": "જામા મસ્જિદ, ગાંધી રોડ, માણેકચોક, દાણાપીઠ, ખાડિયા, અમદાવાદ, ગુજરાત 380001, ભારત",
+      "hi": "जामा मस्जिद, गांधी रोड, माणेक चौक, दाणापीठ, खाडिया, अहमदाबाद, गुजरात 380001, भारत"
+    }
+  },
+  "photos": {
+    "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/jama-masjid-ahmedabad1.jpg",
+    "gallery": [
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/jama-masjid-ahmedabad1.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/jama-masjid-ahmedabad2.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/jama-masjid-ahmedabad3.jpg"
+    ],
+    "image_credit": ""
+  },
+  "visitor_info": {
+    "opening_time": "6:00 AM",
+    "closing_time": "9:00 PM",
+    "weekly_closed_days": [],
+    "entry_fee": {
+      "currency": "INR",
+      "adult": "₹0",
+      "child": "₹0",
+      "is_free": true
+    },
+    "approx_visit_duration_minutes": 30,
+    "contact_phone": null,
+    "official_website": "https://heritage.ahmedabadcity.gov.in/details/76/heritage_site/evening-walk/en",
+    "ticket_booking_url": null,
+    "last_verified_on": "2026-12-03"
+  },
+  "facilities": {
+    "parking": null,
+    "toilet": null,
+    "drinking_water": null,
+    "wheelchair_accessible": null,
+    "food_available": null
+  },
+  "nearby": {
+    "metro": [
+      "Gheekanta Metro Station (Blue Line) - ~1.2 km (published walking estimate)",
+      "Kalupur Metro Station (Blue Line) - ~2.3 km (published walking estimate)"
+    ],
+    "brts": [
+      "Astodiya Darwaja BRTS",
+      "Geeta Mandir BRTS"
+    ],
+    "bus": [
+      "Lal Darwaja AMTS Bus Stand",
+      "Municipal Corporation Office AMTS Stop (Danapidth)",
+      "GSRTC Central Bus Stand (Geeta Mandir)"
+    ],
+    "railway": [
+      "Ahmedabad Junction (ADI - Kalupur)"
+    ],
+    "airport": [
+      "Sardar Vallabhbhai Patel International Airport (AMD), Ahmedabad"
+    ],
+    "hotel": [
+      "Deewanji ni Haveli (Sankdi Sheri) - ~0.45 km (AMC estimate)",
+      "Mangaldas ni Haveli II (Gangadhiya ni Pol)",
+      "Hotel Noble Inn (Relief Road)"
+    ],
+    "restaurant": [
+      "Manek Chowk Food Market - ~0.27 km (AMC estimate for square)",
+      "Krishna Fastfood Manekchowk (near Jama Masjid)",
+      "Pol Kholi (Gangadhiya ni Pol)"
+    ],
+    "atm": [
+      "Bank of Baroda ATM (Near Khadia Gate, Sarangpur)"
+    ],
+    "shops": [
+      "Fernandes Bridge Book Market - ~0.3 km (AMC estimate)",
+      "Ratanpol Market - ~0.46 km (AMC estimate)"
+    ],
+    "hospital": [
+      "Ankur Hospital (Riverwalk Complex, Raikhad)",
+      "Khadia Urban Health Centre (primary care, Desai ni Pol)"
+    ]
+  },
+  "source_urls": [
+   
+  ],
+  "is_active": true,
+  "is_featured": false,
+  "sort_order": 7,
+  "nearby_translations": {
+    "gu": {
+      "metro": [
+        "ઘી કાંટા મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - ~1.2 km (અંદાજિત પગપાળા અંતર)",
+        "કાલુપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - ~2.3 km (અંદાજિત પગપાળા અંતર)"
+      ],
+      "brts": [
+        "આસ્ટોડિયા દરવાજા BRTS",
+        "ગીતા મંદિર BRTS"
+      ],
+      "bus": [
+        "લાલ દરવાજા AMTS બસ સ્ટેન્ડ",
+        "મ્યુનિસિપલ કોર્પોરેશન ઓફિસ AMTS સ્ટોપ (દાણાપીઠ)",
+        "GSRTC સેન્ટ્રલ બસ સ્ટેન્ડ (ગીતા મંદિર)"
+      ],
+      "railway": [
+        "અમદાવાદ જંક્શન (ADI - કાલુપુર)"
+      ],
+      "airport": [
+        "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD), અમદાવાદ"
+      ],
+      "hotel": [
+        "દીવાનજીની હવેલી (સાંકડી શેરી) - ~0.45 km (AMC અંદાજ)",
+        "મંગળદાસની હવેલી II (ગંગાધિયાની પોળ)",
+        "હોટેલ નોબલ ઇન (રિલીફ રોડ)"
+      ],
+      "restaurant": [
+        "માણેકચોક ફૂડ માર્કેટ - ~0.27 km (ચોક માટે AMC અંદાજ)",
+        "કૃષ્ણા ફાસ્ટફૂડ માણેકચોક (જામા મસ્જિદ નજીક)",
+        "પોળ ખોલી (ગંગાધિયાની પોળ)"
+      ],
+      "atm": [
+        "બેંક ઓફ બરોડા ATM (ખાડિયા દરવાજા પાસે, સારંગપુર)"
+      ],
+      "shops": [
+        "ફર્નાન્ડિઝ બ્રિજ પુસ્તક બજાર - ~0.3 km (AMC અંદાજ)",
+        "રતનપોળ બજાર - ~0.46 km (AMC અંદાજ)"
+      ],
+      "hospital": [
+        "અંકુર હોસ્પિટલ (રિવરવોક કોમ્પ્લેક્સ, રાયખડ)",
+        "ખાડિયા અર્બન હેલ્થ સેન્ટર (પ્રાથમિક સારવાર, દેસાઈની પોળ)"
+      ]
+    },
+    "hi": {
+      "metro": [
+        "घी कांटा मेट्रो स्टेशन (ब्लू लाइन) - ~1.2 km (अनुमानित पैदल दूरी)",
+        "कालूपुर मेट्रो स्टेशन (ब्लू लाइन) - ~2.3 km (अनुमानित पैदल दूरी)"
+      ],
+      "brts": [
+        "आस्टोडिया दरवाजा BRTS",
+        "गीता मंदिर BRTS"
+      ],
+      "bus": [
+        "लाल दरवाजा AMTS बस स्टैंड",
+        "नगर निगम कार्यालय AMTS स्टॉप (दाणापीठ)",
+        "GSRTC केंद्रीय बस स्टैंड (गीता मंदिर)"
+      ],
+      "railway": [
+        "अहमदाबाद जंक्शन (ADI - कालूपुर)"
+      ],
+      "airport": [
+        "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD), अहमदाबाद"
+      ],
+      "hotel": [
+        "दीवानजी नी हवेली (सांकड़ी शेरी) - ~0.45 km (AMC अनुमान)",
+        "मंगलदास नी हवेली II (गंगाधिया नी पोल)",
+        "होटल नोबल इन (रिलीफ रोड)"
+      ],
+      "restaurant": [
+        "माणेक चौक फूड मार्केट - ~0.27 km (चौक के लिए AMC अनुमान)",
+        "कृष्णा फास्टफूड माणेक चौक (जामा मस्जिद के पास)",
+        "पोल खोली (गंगाधिया नी पोल)"
+      ],
+      "atm": [
+        "बैंक ऑफ बड़ौदा ATM (खाडिया गेट के पास, सारंगपुर)"
+      ],
+      "shops": [
+        "फर्नांडिस ब्रिज पुस्तक बाजार - ~0.3 km (AMC अनुमान)",
+        "रतनपोल बाजार - ~0.46 km (AMC अनुमान)"
+      ],
+      "hospital": [
+        "अंकुर अस्पताल (रिवरवॉक कॉम्प्लेक्स, रायखड)",
+        "खाडिया शहरी स्वास्थ्य केंद्र (प्राथमिक देखभाल, देसाई नी पोल)"
+      ]
+    }
+  }
+},
     {
-      "id": 11,
-      "slug": "jhulta-minara",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Sarangpur",
-      "category": "heritage",
-      "tags": [
-        "heritage",
-        "architecture",
-        "photography"
+  "id": 8,
+  "slug": "hutheesing-jain-temple",
+  "city": "Ahmedabad",
+  "district": "Ahmedabad",
+  "state": "Gujarat",
+  "country": "India",
+  "area": "Shahibaug Road",
+  "category": "temple",
+  "tags": [
+    "jain",
+    "architecture",
+    "heritage",
+    "history",
+    "marble-carving",
+    "spiritual",
+    "free-entry"
+  ],
+  "translations": {
+    "en": {
+      "name": "Hutheesing Jain Temple",
+      "description": "A historic Jain place of worship near Delhi Darwaja, celebrated for white marble craftsmanship, sculpted columns, ornate balconies and a courtyard lined with smaller shrines.",
+      "history": "Completed in 1848, the temple honours Dharmanatha, the fifteenth Jain Tirthankara. Merchant Sheth Hathisinh Kesarisinh commissioned the project; his wife Harkunvar oversaw its completion after his death. The design is attributed to Premchand Salat. Construction also provided work for artisans during a famine. The tall Mahavir Stambha was added later.",
+      "highlights": [
+        "Main shrine of Shri Dharmanatha",
+        "52 smaller Tirthankara shrines",
+        "Domed mandapa with 12 decorated pillars",
+        "Carved marble columns and ceilings",
+        "Intricately worked entrance pavilion and balconies",
+        "Mahavir Stambha (approximately 78 feet tall)",
+        "Traditional rainwater harvesting system",
+        "Jain heritage museum (confirm current access)"
       ],
-      "translations": {
-        "en": {
-          "name": "Jhulta Minara (Shaking Minarets)",
-          "description": "Distinctive historic minarets admired for their design and long-standing local stories.",
-          "history": "These minarets are associated with Ahmedabad’s Sultanate-era architecture; physical access may be restricted.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "ઝૂલતા મિનારા",
-          "description": "અનોખી રચના અને લોકવાયકા માટે જાણીતા ઐતિહાસિક મિનારા.",
-          "history": "આ મિનારા અમદાવાદના સલ્તનત યુગના સ્થાપત્ય સાથે જોડાયેલા છે; અંદરનો પ્રવેશ મર્યાદિત હોઈ શકે છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "झूलते मीनार",
-          "description": "अनोखी बनावट और स्थानीय कथाओं के लिए प्रसिद्ध ऐतिहासिक मीनार।",
-          "history": "ये मीनारें अहमदाबाद के सल्तनत कालीन स्थापत्य से जुड़ी हैं; अंदर प्रवेश सीमित हो सकता है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Jhulta Minara (Shaking Minarets), Sarangpur, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jhulta%20Minara%20%28Shaking%20Minarets%29%2C%20Sarangpur%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad/dekho-amdavad-hop-on-hop-off-tour.html"
-      ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 11
+      "how_to_reach": "The temple is on Shahibaug Road near Delhi Darwaja. Take the Blue Line metro to Shahpur or Kalupur and continue on foot or by auto-rickshaw. Hathisingni Wadi AMTS stop and Delhi Darwaja BRTS stop are nearby. Auto-rickshaws and taxis connect the temple with Ahmedabad Junction (Kalupur) and the airport. Check the Directions link for the actual route and entrance.",
+      "best_time_to_visit": "October to March offers cooler weather. For comfortable sightseeing, aim for 8:00–10:00 AM or 4:00–6:00 PM, outside religious ceremonies. Weekdays are generally quieter; verify darshan hours and any festival restrictions before travelling.",
+      "visitor_tips": "This is an active place of worship. Wear clothing covering shoulders and knees, remove shoes before entering and follow the posted rules regarding leather items and food. Keep voices low and do not disturb worshippers or touch sacred objects. Photography is restricted; ask the temple trust for permission before taking pictures. AMC lists temple hours as 5:30 AM–7:00 PM and free entry. The museum has a separately listed ₹20 fee, but its current opening status and charges need confirmation. Call +91-79-22180774 for current access, any midday breaks, accessibility and facilities. Allow around 30 minutes for the temple, or 45–60 minutes if the museum is open. A Jain bhojanshala is listed at the complex; confirm meal availability and rules directly. Nearby distances are approximate and depend on the route; business listings are not live availability guarantees."
     },
-    {
-      "id": 12,
-      "slug": "calico-museum-of-textiles",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Shahibaug",
-      "category": "museum",
-      "tags": [
-        "museum",
-        "textiles",
-        "culture"
+    "gu": {
+      "name": "હઠીસિંહ જૈન મંદિર",
+      "description": "દિલ્હી દરવાજા પાસે આવેલું ઐતિહાસિક જૈન ઉપાસનાસ્થળ, જે સફેદ આરસપહાણની કારીગરી, કોતરણીવાળા સ્તંભો, સુંદર ઝરૂખા અને નાના દેરાંથી ઘેરાયેલા આંગણા માટે જાણીતું છે.",
+      "history": "1848માં પૂર્ણ થયેલું આ મંદિર પંદરમા જૈન તીર્થંકર ધર્મનાથને સમર્પિત છે. વેપારી શેઠ હઠીસિંહ કેસરીસિંહે મંદિરનું નિર્માણ શરૂ કરાવ્યું હતું અને તેમના અવસાન બાદ પત્ની હરકુંવરે તે પૂર્ણ કરાવ્યું. તેની રચનાનો શ્રેય પ્રેમચંદ સલાટને આપવામાં આવે છે. દુષ્કાળ દરમિયાન નિર્માણકાર્યથી કારીગરોને રોજગારી પણ મળી હતી. ઊંચો મહાવીર સ્તંભ પાછળથી ઉમેરવામાં આવ્યો હતો.",
+      "highlights": [
+        "શ્રી ધર્મનાથ ભગવાનનું મુખ્ય ગર્ભગૃહ",
+        "તીર્થંકરોને સમર્પિત 52 નાના દેરાં",
+        "12 સુશોભિત સ્તંભોવાળો ઘુમ્મટયુક્ત મંડપ",
+        "આરસપહાણના કોતરણીવાળા સ્તંભો અને છત",
+        "કલાત્મક પ્રવેશમંડપ અને ઝરૂખા",
+        "મહાવીર સ્તંભ (અંદાજે 78 ફૂટ ઊંચો)",
+        "પરંપરાગત વરસાદી પાણીના સંગ્રહની વ્યવસ્થા",
+        "જૈન વારસા સંગ્રહાલય (હાલનો પ્રવેશ ચકાસો)"
       ],
-      "translations": {
-        "en": {
-          "name": "Calico Museum of Textiles",
-          "description": "Specialist museum presenting historic Indian textiles, weaving and design traditions.",
-          "history": "Established in 1949 and closely linked with Ahmedabad’s renowned textile heritage.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "કેલિકો ટેક્સટાઇલ મ્યુઝિયમ",
-          "description": "ભારતીય ઐતિહાસિક વસ્ત્રો, વણાટ અને ડિઝાઇન પરંપરાઓ દર્શાવતું વિશેષ સંગ્રહાલય.",
-          "history": "1949માં સ્થાપિત આ સંગ્રહાલય અમદાવાદના પ્રસિદ્ધ કાપડ વારસા સાથે જોડાયેલું છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "कैलिको टेक्सटाइल संग्रहालय",
-          "description": "भारतीय ऐतिहासिक वस्त्र, बुनाई और डिजाइन परंपराओं को प्रदर्शित करने वाला विशेष संग्रहालय।",
-          "history": "1949 में स्थापित यह संग्रहालय अहमदाबाद की प्रसिद्ध वस्त्र विरासत से जुड़ा है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Calico Museum of Textiles, Shahibaug, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Calico%20Museum%20of%20Textiles%2C%20Shahibaug%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad/calico-museum-of-textiles.html"
-      ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 12
+      "how_to_reach": "મંદિર દિલ્હી દરવાજા પાસે શાહીબાગ રોડ પર છે. બ્લૂ લાઇન મેટ્રોથી શાહપુર અથવા કાલુપુર સ્ટેશન સુધી જઈ ત્યાંથી પગપાળા કે ઓટોરિક્ષાથી પહોંચી શકાય છે. હઠીસિંહની વાડી AMTS સ્ટોપ અને દિલ્હી દરવાજા BRTS સ્ટોપ નજીક છે. અમદાવાદ જંક્શન (કાલુપુર) અને એરપોર્ટથી ઓટોરિક્ષા તથા ટેક્સી મળી શકે છે. ચોક્કસ માર્ગ અને પ્રવેશદ્વાર માટે Directions લિંક તપાસો.",
+      "best_time_to_visit": "ઓક્ટોબરથી માર્ચનું ઠંડું વાતાવરણ મુલાકાત માટે અનુકૂળ છે. ધાર્મિક વિધિઓ સિવાય સવારે 8:00થી 10:00 અથવા સાંજે 4:00થી 6:00 દરમિયાન મુલાકાત લેવી. કામકાજના દિવસોમાં સામાન્ય રીતે ઓછી ભીડ હોય છે. જતાં પહેલાં દર્શનનો સમય અને તહેવારના નિયમો તપાસો.",
+      "visitor_tips": "આ સક્રિય ઉપાસનાસ્થળ છે. ખભા અને ઘૂંટણ ઢંકાય તેવાં વસ્ત્રો પહેરો, પ્રવેશ પહેલાં પગરખાં ઉતારો અને ચામડાની વસ્તુઓ તથા ખાદ્યપદાર્થો વિશેના સૂચિત નિયમોનું પાલન કરો. શાંતિ જાળવો, ભક્તોને ખલેલ ન પહોંચાડો અને પવિત્ર વસ્તુઓને સ્પર્શ ન કરો. ફોટોગ્રાફી પર નિયંત્રણ છે; ફોટો લેતાં પહેલાં મંદિર ટ્રસ્ટની પરવાનગી લો. AMC મુજબ મંદિર સવારે 5:30થી સાંજે 7:00 સુધી ખુલ્લું રહે છે અને પ્રવેશ મફત છે. સંગ્રહાલય માટે અલગ ₹20 ફી દર્શાવેલી છે, પરંતુ હાલનો પ્રવેશ અને ફી તપાસવી. દર્શન, બપોરના વિરામ, સુલભતા અને સુવિધાઓ માટે +91-79-22180774 પર પૂછો. મંદિર માટે આશરે 30 મિનિટ અને સંગ્રહાલય ખુલ્લું હોય તો 45–60 મિનિટ રાખો. પરિસરમાં જૈન ભોજનશાળાની નોંધ મળે છે; ભોજનનો સમય અને નિયમો સીધા તપાસો. નજીકનાં અંતર અંદાજિત છે અને માર્ગ મુજબ બદલાય છે; દુકાનો તથા સેવાઓની હાલની ઉપલબ્ધતા ચકાસો."
     },
-    {
-      "id": 13,
-      "slug": "sardar-patel-national-memorial",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Shahibaug",
-      "category": "museum",
-      "tags": [
-        "museum",
-        "history",
-        "patel"
+    "hi": {
+      "name": "हठीसिंह जैन मंदिर",
+      "description": "दिल्ली दरवाजा के पास स्थित ऐतिहासिक जैन उपासना स्थल, जो सफेद संगमरमर की कारीगरी, नक्काशीदार स्तंभों, सुंदर झरोखों और छोटे देवालयों से घिरे प्रांगण के लिए प्रसिद्ध है।",
+      "history": "1848 में बनकर तैयार हुआ यह मंदिर पंद्रहवें जैन तीर्थंकर धर्मनाथ को समर्पित है। व्यापारी सेठ हठीसिंह केसरीसिंह ने निर्माण शुरू कराया और उनके निधन के बाद उनकी पत्नी हरकुंवर ने इसे पूरा कराया। इसकी वास्तु रचना का श्रेय प्रेमचंद सलाट को दिया जाता है। अकाल के दौरान निर्माण से कारीगरों को रोजगार भी मिला। ऊँचा महावीर स्तंभ बाद में जोड़ा गया।",
+      "highlights": [
+        "श्री धर्मनाथ भगवान का मुख्य गर्भगृह",
+        "तीर्थंकरों को समर्पित 52 छोटे देवालय",
+        "12 अलंकृत स्तंभों वाला गुंबददार मंडप",
+        "संगमरमर के नक्काशीदार स्तंभ और छत",
+        "कलात्मक प्रवेश मंडप और झरोखे",
+        "महावीर स्तंभ (लगभग 78 फीट ऊँचा)",
+        "वर्षा जल संचयन की पारंपरिक व्यवस्था",
+        "जैन विरासत संग्रहालय (वर्तमान प्रवेश की पुष्टि करें)"
       ],
-      "translations": {
-        "en": {
-          "name": "Sardar Vallabhbhai Patel National Memorial",
-          "description": "Museum and memorial exploring the life and legacy of Sardar Vallabhbhai Patel.",
-          "history": "The memorial is housed at the historic Moti Shahi Mahal in Shahibaug.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "સરદાર વલ્લભભાઈ પટેલ રાષ્ટ્રીય સ્મારક",
-          "description": "સરદાર વલ્લભભાઈ પટેલના જીવન અને વારસા અંગે જાણકારી આપતું સંગ્રહાલય અને સ્મારક.",
-          "history": "આ સ્મારક શાહીબાગના ઐતિહાસિક મોતી શાહી મહેલમાં આવેલું છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "सरदार वल्लभभाई पटेल राष्ट्रीय स्मारक",
-          "description": "सरदार वल्लभभाई पटेल के जीवन और विरासत की जानकारी देने वाला संग्रहालय और स्मारक।",
-          "history": "यह स्मारक शाहिबाग के ऐतिहासिक मोती शाही महल में स्थित है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Sardar Vallabhbhai Patel National Memorial, Shahibaug, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sardar%20Vallabhbhai%20Patel%20National%20Memorial%2C%20Shahibaug%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad.html"
-      ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 13
+      "how_to_reach": "मंदिर दिल्ली दरवाजा के पास शाहिबाग रोड पर है। ब्लू लाइन मेट्रो से शाहपुर या कालूपुर स्टेशन पहुँचकर पैदल या ऑटो रिक्शा से जा सकते हैं। हठीसिंह नी वाडी AMTS स्टॉप और दिल्ली दरवाजा BRTS स्टॉप पास में हैं। अहमदाबाद जंक्शन (कालूपुर) और हवाई अड्डे से ऑटो रिक्शा व टैक्सी उपलब्ध हैं। सही रास्ते और प्रवेश द्वार के लिए Directions लिंक देखें।",
+      "best_time_to_visit": "अक्टूबर से मार्च का ठंडा मौसम यात्रा के लिए अनुकूल है। धार्मिक अनुष्ठानों के समय से अलग सुबह 8:00–10:00 बजे या शाम 4:00–6:00 बजे जाएँ। कार्यदिवसों में सामान्यतः कम भीड़ रहती है। जाने से पहले दर्शन का समय और त्योहार संबंधी नियम जाँचें।",
+      "visitor_tips": "यह सक्रिय उपासना स्थल है। कंधे और घुटने ढकने वाले वस्त्र पहनें, प्रवेश से पहले जूते उतारें और चमड़े की वस्तुओं तथा भोजन संबंधी प्रदर्शित नियमों का पालन करें। शांति बनाए रखें, श्रद्धालुओं को बाधित न करें और पवित्र वस्तुओं को न छुएँ। फोटोग्राफी प्रतिबंधित है; तस्वीर लेने से पहले मंदिर ट्रस्ट की अनुमति लें। AMC के अनुसार मंदिर सुबह 5:30 से शाम 7:00 बजे तक खुला रहता है और प्रवेश निःशुल्क है। संग्रहालय के लिए अलग ₹20 शुल्क सूचीबद्ध है, लेकिन वर्तमान प्रवेश और शुल्क की पुष्टि करें। दर्शन, दोपहर के विराम, सुगम्यता और सुविधाओं के लिए +91-79-22180774 पर पूछें। मंदिर के लिए लगभग 30 मिनट और संग्रहालय खुला होने पर 45–60 मिनट रखें। परिसर में जैन भोजनशाला सूचीबद्ध है; भोजन की उपलब्धता और नियम सीधे पूछें। आसपास की दूरियाँ अनुमानित हैं और मार्ग पर निर्भर करती हैं; दुकानों तथा सेवाओं की वर्तमान उपलब्धता जाँचें।"
+    }
+  },
+  "location": {
+    "address": "Hutheesing Jain Temple, Shahibaug Road, Bardolpura, Madhupura, Ahmedabad, Gujarat 380004, India",
+    "latitude": 23.04109,
+    "longitude": 72.58961,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hutheesing%20Jain%20Temple%2C%20Shahibaug%20Road%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+    "coordinates_verified": true,
+    "address_translations": {
+      "en": "Hutheesing Jain Temple, Shahibaug Road, Bardolpura, Madhupura, Ahmedabad, Gujarat 380004, India",
+      "gu": "હઠીસિંહ જૈન મંદિર, શાહીબાગ રોડ, બારડોલપુરા, માધુપુરા, અમદાવાદ, ગુજરાત 380004, ભારત",
+      "hi": "हठीसिंह जैन मंदिर, शाहिबाग रोड, बारडोलपुरा, माधुपुरा, अहमदाबाद, गुजरात 380004, भारत"
+    }
+  },
+  "photos": {
+    "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/hutheesing-jain-temple1.jpg",
+    "gallery": [
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/hutheesing-jain-temple1.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/hutheesing-jain-temple2.jpg",
+      "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/hutheesing-jain-temple3.jpg"
+    ],
+    "image_credit": null
+  },
+  "visitor_info": {
+    "opening_time": "5:30 AM",
+    "closing_time": "7:00 PM",
+    "weekly_closed_days": [],
+    "entry_fee": {
+      "currency": "INR",
+      "adult": "₹0",
+      "child": "₹0",
+      "is_free": true
     },
-    {
-      "id": 14,
-      "slug": "kamla-nehru-zoological-garden",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Kankaria",
-      "category": "zoo",
-      "tags": [
-        "animals",
-        "family",
-        "kids"
+    "approx_visit_duration_minutes": 30,
+    "contact_phone": "+91-79-22180774",
+    "official_website": "https://heritage.ahmedabadcity.gov.in/details/63/heritage_site/tourism-details/en",
+    "ticket_booking_url": null,
+    "last_verified_on": "2026-12-03"
+  },
+  "facilities": {
+    "parking": null,
+    "toilet": null,
+    "drinking_water": null,
+    "wheelchair_accessible": null,
+    "food_available": "Yes"
+  },
+  "nearby": {
+    "metro": [
+      "Shahpur Metro Station (Blue Line) - ~0.9 km (directory estimate)",
+      "Kalupur Metro Station (Blue Line) - ~1.3 km walking",
+      "Old High Court Metro Station (Blue/Red Line interchange) - ~2.0 km walking"
+    ],
+    "brts": [
+      "Delhi Darwaja BRTS - ~0.54 km walking"
+    ],
+    "bus": [
+      "Hathisingni Wadi AMTS Bus Stop - ~0.11 km walking",
+      "Delhi Darwaja Bus Stop - ~0.58 km walking",
+      "Geeta Mandir GSRTC Bus Station"
+    ],
+    "railway": [
+      "Ahmedabad Junction (Kalupur, ADI) - ~2 km straight-line map estimate"
+    ],
+    "airport": [
+      "Sardar Vallabhbhai Patel International Airport (AMD), Ahmedabad"
+    ],
+    "hotel": [
+      "Hotel Jasraj (opposite Hathisingni Wadi, Shahibaug Road)"
+    ],
+    "restaurant": [
+      "Hutheesing Jain Bhojanshala (temple complex; confirm meal access)",
+      "Lalit Palace Restaurant (Dhanlaxmi Chambers, Shahibaug)",
+      "Premvati Multi Cuisine Restaurant (Jain Colony, Shahibaug)"
+    ],
+    "atm": [
+      "Punjab National Bank ATM (opposite Hathisingni Wadi; confirm service)"
+    ],
+    "shops": [
+      "Madhupura Market (Madhupura)",
+      "Ganj Bazar (Madhupura area)"
+    ],
+    "hospital": [
+      "BAPS Yogiji Maharaj Hospital (Shahibaug Road)",
+      "Rajasthan Hospitals (Shahibaug Road)"
+    ]
+  },
+  "source_urls": [
+    
+  ],
+  "is_active": true,
+  "is_featured": false,
+  "sort_order": 8,
+  "nearby_translations": {
+    "gu": {
+      "metro": [
+        "શાહપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - ~0.9 km (અંદાજિત)",
+        "કાલુપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - ~1.3 km પગપાળા",
+        "ઓલ્ડ હાઇકોર્ટ મેટ્રો સ્ટેશન (બ્લૂ/રેડ લાઇન ઇન્ટરચેન્જ) - ~2.0 km પગપાળા"
       ],
-      "translations": {
-        "en": {
-          "name": "Kamla Nehru Zoological Garden",
-          "description": "Family-friendly zoological garden beside the Kankaria Lake precinct.",
-          "history": "Established as one of Ahmedabad’s long-running urban zoological attractions.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "કમલા નેહરુ પ્રાણીસંગ્રહાલય",
-          "description": "કાંકરિયા તળાવની બાજુમાં આવેલું પરિવાર માટે અનુકૂળ પ્રાણીસંગ્રહાલય.",
-          "history": "અમદાવાદના લાંબા સમયથી ચાલતા શહેરના પ્રાણીસંગ્રહાલયોમાંનું એક છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "कमला नेहरू प्राणी उद्यान",
-          "description": "कांकरिया झील के पास स्थित परिवार के अनुकूल प्राणी उद्यान।",
-          "history": "यह अहमदाबाद के लंबे समय से संचालित शहरी प्राणी उद्यानों में से एक है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Kamla Nehru Zoological Garden, Kankaria, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kamla%20Nehru%20Zoological%20Garden%2C%20Kankaria%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://ahmedabad.nic.in/places-of-interest/"
+      "brts": [
+        "દિલ્હી દરવાજા BRTS - ~0.54 km પગપાળા"
       ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 14
+      "bus": [
+        "હઠીસિંહની વાડી AMTS બસ સ્ટોપ - ~0.11 km પગપાળા",
+        "દિલ્હી દરવાજા બસ સ્ટોપ - ~0.58 km પગપાળા",
+        "ગીતા મંદિર GSRTC બસ સ્ટેશન"
+      ],
+      "railway": [
+        "અમદાવાદ જંક્શન (કાલુપુર, ADI) - ~2 km સીધું નકશા અંતર"
+      ],
+      "airport": [
+        "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD), અમદાવાદ"
+      ],
+      "hotel": [
+        "હોટેલ જસરાજ (હઠીસિંહની વાડી સામે, શાહીબાગ રોડ)"
+      ],
+      "restaurant": [
+        "હઠીસિંહ જૈન ભોજનશાળા (મંદિર પરિસર; ભોજનની ઉપલબ્ધતા તપાસો)",
+        "લલિત પેલેસ રેસ્ટોરન્ટ (ધનલક્ષ્મી ચેમ્બર્સ, શાહીબાગ)",
+        "પ્રેમવતી મલ્ટી ક્વિઝીન રેસ્ટોરન્ટ (જૈન કોલોની, શાહીબાગ)"
+      ],
+      "atm": [
+        "પંજાબ નેશનલ બેંક ATM (હઠીસિંહની વાડી સામે; સેવા તપાસો)"
+      ],
+      "shops": [
+        "માધુપુરા માર્કેટ (માધુપુરા)",
+        "ગંજ બજાર (માધુપુરા વિસ્તાર)"
+      ],
+      "hospital": [
+        "BAPS યોગીજી મહારાજ હોસ્પિટલ (શાહીબાગ રોડ)",
+        "રાજસ્થાન હોસ્પિટલ (શાહીબાગ રોડ)"
+      ]
     },
-    {
-      "id": 15,
-      "slug": "swaminarayan-temple-kalupur",
-      "city": "Ahmedabad",
-      "district": "Ahmedabad",
-      "state": "Gujarat",
-      "country": "India",
-      "area": "Kalupur",
-      "category": "temple",
-      "tags": [
-        "temple",
-        "heritage",
-        "architecture"
+    "hi": {
+      "metro": [
+        "शाहपुर मेट्रो स्टेशन (ब्लू लाइन) - ~0.9 km (अनुमानित)",
+        "कालूपुर मेट्रो स्टेशन (ब्लू लाइन) - ~1.3 km पैदल",
+        "ओल्ड हाई कोर्ट मेट्रो स्टेशन (ब्लू/रेड लाइन इंटरचेंज) - ~2.0 km पैदल"
       ],
-      "translations": {
-        "en": {
-          "name": "Shree Swaminarayan Mandir Kalupur",
-          "description": "Historic temple in Ahmedabad’s old city, known for colorful woodwork and devotional spaces.",
-          "history": "The temple was established in 1822 and has an important place in the Swaminarayan tradition.",
-          "highlights": [],
-          "how_to_reach": "Use the Directions link to check current road and public transport routes.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "gu": {
-          "name": "શ્રી સ્વામિનારાયણ મંદિર કાલુપુર",
-          "description": "જૂના અમદાવાદનું ઐતિહાસિક મંદિર, રંગીન કાષ્ઠકલા અને ભક્તિપૂર્ણ વાતાવરણ માટે જાણીતું.",
-          "history": "આ મંદિરની સ્થાપના 1822માં થઈ હતી અને સ્વામિનારાયણ પરંપરામાં તેનું વિશેષ સ્થાન છે.",
-          "highlights": [],
-          "how_to_reach": "હાલનો રોડ અને જાહેર પરિવહન માર્ગ જોવા Directions લિંક વાપરો.",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        },
-        "hi": {
-          "name": "श्री स्वामीनारायण मंदिर कालूपुर",
-          "description": "पुराने अहमदाबाद का ऐतिहासिक मंदिर, रंगीन लकड़ी की कारीगरी और भक्तिमय वातावरण के लिए प्रसिद्ध।",
-          "history": "यह मंदिर 1822 में स्थापित हुआ था और स्वामीनारायण परंपरा में इसका महत्वपूर्ण स्थान है।",
-          "highlights": [],
-          "how_to_reach": "वर्तमान सड़क और सार्वजनिक परिवहन मार्ग देखने के लिए Directions लिंक उपयोग करें।",
-          "best_time_to_visit": null,
-          "visitor_tips": null
-        }
-      },
-      "location": {
-        "address": "Shree Swaminarayan Mandir Kalupur, Kalupur, Ahmedabad, Gujarat, India",
-        "latitude": null,
-        "longitude": null,
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Shree%20Swaminarayan%20Mandir%20Kalupur%2C%20Kalupur%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
-        "coordinates_verified": false
-      },
-      "photos": {
-        "cover_photo_url": null,
-        "gallery": [],
-        "image_credit": null
-      },
-      "visitor_info": {
-        "opening_time": null,
-        "closing_time": null,
-        "weekly_closed_days": [],
-        "entry_fee": {
-          "currency": "INR",
-          "adult": null,
-          "child": null,
-          "is_free": null
-        },
-        "approx_visit_duration_minutes": null,
-        "contact_phone": null,
-        "official_website": null,
-        "ticket_booking_url": null,
-        "last_verified_on": null
-      },
-      "facilities": {
-        "parking": null,
-        "toilet": null,
-        "drinking_water": null,
-        "wheelchair_accessible": null,
-        "food_available": null
-      },
-      "nearby": {
-        "metro": [],
-        "brts": [],
-        "bus": [],
-        "railway": [],
-        "airport": [],
-        "hotel": [],
-        "restaurant": [],
-        "atm": [],
-        "shops": [],
-        "hospital": []
-      },
-      "source_urls": [
-        "https://gujarattourism.com/central-zone/ahmedabad/ahmedabad-world-heritage-city.html"
+      "brts": [
+        "दिल्ली दरवाजा BRTS - ~0.54 km पैदल"
       ],
-      "is_active": true,
-      "is_featured": false,
-      "sort_order": 15
+      "bus": [
+        "हठीसिंह नी वाडी AMTS बस स्टॉप - ~0.11 km पैदल",
+        "दिल्ली दरवाजा बस स्टॉप - ~0.58 km पैदल",
+        "गीता मंदिर GSRTC बस स्टेशन"
+      ],
+      "railway": [
+        "अहमदाबाद जंक्शन (कालूपुर, ADI) - ~2 km सीधी मानचित्र दूरी"
+      ],
+      "airport": [
+        "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD), अहमदाबाद"
+      ],
+      "hotel": [
+        "होटल जसराज (हठीसिंह नी वाडी के सामने, शाहिबाग रोड)"
+      ],
+      "restaurant": [
+        "हठीसिंह जैन भोजनशाला (मंदिर परिसर; भोजन की उपलब्धता जाँचें)",
+        "ललित पैलेस रेस्टोरेंट (धनलक्ष्मी चैंबर्स, शाहिबाग)",
+        "प्रेमवती मल्टी कुज़ीन रेस्टोरेंट (जैन कॉलोनी, शाहिबाग)"
+      ],
+      "atm": [
+        "पंजाब नेशनल बैंक ATM (हठीसिंह नी वाडी के सामने; सेवा जाँचें)"
+      ],
+      "shops": [
+        "माधुपुरा मार्केट (माधुपुरा)",
+        "गंज बाजार (माधुपुरा क्षेत्र)"
+      ],
+      "hospital": [
+        "BAPS योगीजी महाराज अस्पताल (शाहिबाग रोड)",
+        "राजस्थान अस्पताल (शाहिबाग रोड)"
+      ]
+    }
+  }
+},
+ 
+  {
+    "id": 9,
+    "slug": "sarkhej-roza",
+    "city": "Ahmedabad",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "area": "Makarba / Sarkhej",
+    "category": "heritage",
+    "tags": [
+      "sufi",
+      "heritage",
+      "architecture"
+    ],
+    "translations": {
+      "en": {
+        "name": "Sarkhej Roza",
+        "description": "Peaceful historic complex of tombs, mosque and water architecture.",
+        "history": "The tomb of Shaikh Ahmed Khattu Ganj Bakhsh, who died in 1445, was completed in 1451. Sultan Mahmud Begada expanded the complex with a reservoir and royal tombs.",
+        "highlights": [
+          "Sufi saint’s mausoleum",
+          "Royal tombs",
+          "Mosque courtyard",
+          "Historic stepped reservoir",
+          "Carved stone screens",
+          "Palace ruins"
+        ],
+        "how_to_reach": "Take the metro to Jivraj Park or APMC and continue by auto-rickshaw. AMTS services reach Sarkhej.",
+        "best_time_to_visit": "October to March; visit in the morning or late afternoon, subject to opening and access rules.",
+        "visitor_tips": "The committee lists contact hours of 9 AM–6 PM daily; confirm monument access before visiting. Dress modestly, remove shoes where requested, avoid prayer times and stay away from reservoir edges. Nearby listings are area-based, not verified walking distances; check directions before departure."
+      },
+      "gu": {
+        "name": "સરખેજ રોજા",
+        "description": "મકબરા, મસ્જિદ અને જળ સ્થાપત્ય ધરાવતું શાંત ઐતિહાસિક સંકુલ.",
+        "history": "1445માં અવસાન પામેલા શેખ અહમદ ખટ્ટુ ગંજ બક્ષનો મકબરો 1451માં પૂર્ણ થયો. સુલતાન મહમૂદ બેગડાએ તળાવ અને શાહી મકબરા બનાવી સંકુલનો વિસ્તાર કર્યો.",
+        "highlights": [
+          "સૂફી સંતનો મકબરો",
+          "શાહી મકબરા",
+          "મસ્જિદનું આંગણું",
+          "ઐતિહાસિક તળાવ",
+          "પથ્થરની જાળીઓ",
+          "મહેલના અવશેષો"
+        ],
+        "how_to_reach": "જીવરાજ પાર્ક અથવા APMC મેટ્રો સ્ટેશનથી રિક્ષા લો. સરખેજ સુધી AMTS બસ મળે છે.",
+        "best_time_to_visit": "ઓક્ટોબરથી માર્ચ; પ્રવેશના નિયમો અને સમય મુજબ સવારે અથવા સાંજ પહેલાં મુલાકાત લો.",
+        "visitor_tips": "સમિતિનો સંપર્ક સમય દરરોજ સવારે 9થી સાંજે 6 છે; સ્મારકનો પ્રવેશ સમય અગાઉ તપાસો. શાલીન વસ્ત્રો પહેરો, સૂચના મુજબ પગરખાં ઉતારો, નમાઝ દરમિયાન મુલાકાત ટાળો અને તળાવની ધારથી દૂર રહો. નજીકના સ્થળોની યાદી વિસ્તાર આધારિત છે; નીકળતાં પહેલાં માર્ગ તપાસો."
+      },
+      "hi": {
+        "name": "सरखेज रोज़ा",
+        "description": "मकबरों, मस्जिद और जल स्थापत्य वाला शांत ऐतिहासिक परिसर।",
+        "history": "1445 में दिवंगत शेख अहमद खट्टू गंज बख्श का मकबरा 1451 में पूरा हुआ। सुल्तान महमूद बेगड़ा ने जलाशय और शाही मकबरों से परिसर का विस्तार किया।",
+        "highlights": [
+          "सूफी संत का मकबरा",
+          "शाही मकबरे",
+          "मस्जिद का प्रांगण",
+          "ऐतिहासिक जलाशय",
+          "पत्थर की जालियाँ",
+          "महल के अवशेष"
+        ],
+        "how_to_reach": "जीवराज पार्क या APMC मेट्रो से ऑटो लें। सरखेज तक AMTS बसें चलती हैं।",
+        "best_time_to_visit": "अक्टूबर से मार्च; प्रवेश के नियम और समय के अनुसार सुबह या शाम से पहले जाएँ।",
+        "visitor_tips": "समिति का संपर्क समय प्रतिदिन सुबह 9 से शाम 6 है; स्मारक के प्रवेश समय की पुष्टि करें। शालीन कपड़े पहनें, निर्देशानुसार जूते उतारें, नमाज के समय से बचें और जलाशय के किनारों से दूर रहें। आसपास की सूची क्षेत्र आधारित है; निकलने से पहले मार्ग जाँचें।"
+      }
     },
+    "location": {
+      "address": "Sarkhej Roza, Makarba / Sarkhej, Ahmedabad, Gujarat, India",
+      "latitude": 22.99207,
+      "longitude": 72.50512,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sarkhej%20Roza%2C%20Makarba%20/%20Sarkhej%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+      "coordinates_verified": false,
+      "address_translations": {
+        "en": "Sarkhej Roza, Makarba / Sarkhej, Ahmedabad, Gujarat, India",
+        "gu": "સરખેજ રોજા, મકરબા / સરખેજ, અમદાવાદ, ગુજરાત, ભારત",
+        "hi": "सरखेज रोज़ा, मकरबा / सरखेज, अहमदाबाद, गुजरात, भारत"
+      }
+    },
+    "photos": {
+      "cover_photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Sarkhej_Roza_Mosque.jpg",
+      "gallery": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/eb/Sarkhej_Roza_Mosque.jpg"
+      ],
+      "image_credit": ""
+    },
+    "visitor_info": {
+      "opening_time": null,
+      "closing_time": null,
+      "weekly_closed_days": [],
+      "entry_fee": {
+        "currency": "INR",
+        "adult": "₹0",
+        "child": "₹0",
+        "is_free": true
+      },
+      "approx_visit_duration_minutes": 90,
+      "contact_phone": "+91-7016665203",
+      "official_website": "https://www.sarkhejroza.org/",
+      "ticket_booking_url": null,
+      "last_verified_on": "2026-12-03"
+    },
+    "facilities": {
+      "parking": null,
+      "toilet": null,
+      "drinking_water": null,
+      "wheelchair_accessible": null,
+      "food_available": null
+    },
+    "nearby": {
+      "metro": [
+        "Jivraj Park Metro Station - ~3.85 km (directory walking estimate)",
+        "APMC Metro Station"
+      ],
+      "brts": [],
+      "bus": [
+        "Sarkhej Gam AMTS stop",
+        "Sarkhej Bus Stand"
+      ],
+      "railway": [
+        "Sarkhej Railway Station (check train service)",
+        "Ahmedabad Junction"
+      ],
+      "airport": [
+        "Sardar Vallabhbhai Patel International Airport (AMD)"
+      ],
+      "hotel": [
+        "Hotel Royal, Sarkhej Makarba Road",
+        "Hotel Comfort, Sarkhej"
+      ],
+      "restaurant": [
+        "Iscon Gathiya, Makarba",
+        "Hotel Moti Mahal, SG Highway"
+      ],
+      "atm": [
+        "SBI ATM, Sarkhej Makarba Road"
+      ],
+      "shops": [
+        "Local shops along Sarkhej Makarba Road (area only)"
+      ],
+      "hospital": [
+        "Zahra Mediplus Hospital, Sarkhej Road",
+        "Faith Hospital, Makarba"
+      ]
+    },
+    "source_urls": [
+      
+    ],
+    "is_active": true,
+    "is_featured": false,
+    "sort_order": 9,
+    "nearby_translations": {
+      "gu": {
+        "metro": [
+          "જીવરાજ પાર્ક મેટ્રો સ્ટેશન - અંદાજે 3.85 km પગપાળા",
+          "APMC મેટ્રો સ્ટેશન"
+        ],
+        "brts": [],
+        "bus": [
+          "સરખેજ ગામ AMTS સ્ટોપ",
+          "સરખેજ બસ સ્ટેન્ડ"
+        ],
+        "railway": [
+          "સરખેજ રેલવે સ્ટેશન (ટ્રેન સેવા તપાસો)",
+          "અમદાવાદ જંક્શન"
+        ],
+        "airport": [
+          "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD)"
+        ],
+        "hotel": [
+          "હોટેલ રોયલ, સરખેજ મકરબા રોડ",
+          "હોટેલ કમ્ફર્ટ, સરખેજ"
+        ],
+        "restaurant": [
+          "ઇસ્કોન ગાંઠિયા, મકરબા",
+          "હોટેલ મોતી મહલ, એસજી હાઇવે"
+        ],
+        "atm": [
+          "SBI ATM, સરખેજ મકરબા રોડ"
+        ],
+        "shops": [
+          "સરખેજ મકરબા રોડ પર સ્થાનિક દુકાનો (વિસ્તાર માત્ર)"
+        ],
+        "hospital": [
+          "ઝહરા મેડિપ્લસ હોસ્પિટલ, સરખેજ રોડ",
+          "ફેઇથ હોસ્પિટલ, મકરબા"
+        ]
+      },
+      "hi": {
+        "metro": [
+          "जीवराज पार्क मेट्रो स्टेशन - लगभग 3.85 km पैदल",
+          "APMC मेट्रो स्टेशन"
+        ],
+        "brts": [],
+        "bus": [
+          "सरखेज गांव AMTS स्टॉप",
+          "सरखेज बस स्टैंड"
+        ],
+        "railway": [
+          "सरखेज रेलवे स्टेशन (ट्रेन सेवा जाँचें)",
+          "अहमदाबाद जंक्शन"
+        ],
+        "airport": [
+          "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD)"
+        ],
+        "hotel": [
+          "होटल रॉयल, सरखेज मकरबा रोड",
+          "होटल कम्फर्ट, सरखेज"
+        ],
+        "restaurant": [
+          "इस्कॉन गांठिया, मकरबा",
+          "होटल मोती महल, एसजी हाईवे"
+        ],
+        "atm": [
+          "SBI ATM, सरखेज मकरबा रोड"
+        ],
+        "shops": [
+          "सरखेज मकरबा रोड की स्थानीय दुकानें (केवल क्षेत्र)"
+        ],
+        "hospital": [
+          "जहरा मेडिप्लस अस्पताल, सरखेज रोड",
+          "फेथ अस्पताल, मकरबा"
+        ]
+      }
+    }
+  },
+  {
+    "id": 10,
+    "slug": "bhadra-fort",
+    "city": "Ahmedabad",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "area": "Bhadra / Old City",
+    "category": "fort",
+    "tags": [
+      "fort",
+      "heritage",
+      "old-city"
+    ],
+    "translations": {
+      "en": {
+        "name": "Bhadra Fort",
+        "description": "Historic fort precinct in the heart of old Ahmedabad, close to important gateways and markets.",
+        "history": "Ahmad Shah I founded the fort in 1411. The precinct served as a royal and administrative centre; AMC and ASI renovated it under the Bhadra Plaza project in 2014.",
+        "highlights": [
+          "Fort gateway",
+          "Clock tower",
+          "Bhadra Plaza",
+          "Bhadrakali Temple",
+          "Azam Khan Sarai",
+          "Nearby Teen Darwaza"
+        ],
+        "how_to_reach": "Use Gheekanta metro and walk or take an auto to Lal Darwaja. AMTS buses terminate at Lal Darwaja.",
+        "best_time_to_visit": "October to March; visit in the morning or late afternoon, subject to opening and access rules.",
+        "visitor_tips": "Allow 45–60 minutes. Expect busy markets; keep belongings secure. Only enter public areas and follow access restrictions. Market and monument hours differ. Nearby listings are area-based, not verified walking distances; check directions before departure."
+      },
+      "gu": {
+        "name": "ભદ્ર કિલ્લો",
+        "description": "જૂના અમદાવાદના મધ્યમાં આવેલું ઐતિહાસિક કિલ્લા ક્ષેત્ર, જે દરવાજા અને બજારોની નજીક છે.",
+        "history": "અહમદશાહ પ્રથમએ 1411માં કિલ્લાની સ્થાપના કરી. તે શાહી અને વહીવટી કેન્દ્ર હતું. 2014માં AMC અને ASI દ્વારા ભદ્ર પ્લાઝા યોજના હેઠળ નવીનીકરણ કરાયું.",
+        "highlights": [
+          "કિલ્લાનો દરવાજો",
+          "ઘડિયાળ ટાવર",
+          "ભદ્ર પ્લાઝા",
+          "ભદ્રકાળી મંદિર",
+          "આઝમ ખાન સરાઈ",
+          "નજીકનું ત્રણ દરવાજા"
+        ],
+        "how_to_reach": "ઘીકાંટા મેટ્રોથી ચાલીને અથવા રિક્ષાથી લાલ દરવાજા પહોંચો. લાલ દરવાજા સુધી AMTS બસ મળે છે.",
+        "best_time_to_visit": "ઓક્ટોબરથી માર્ચ; પ્રવેશના નિયમો અને સમય મુજબ સવારે અથવા સાંજ પહેલાં મુલાકાત લો.",
+        "visitor_tips": "45થી 60 મિનિટ રાખો. બજારમાં ભીડ હોય છે; સામાન સાચવો. માત્ર જાહેર વિસ્તારોમાં જ પ્રવેશો અને સૂચનાઓ પાળો. બજાર અને કિલ્લાનો સમય જુદો છે. નજીકના સ્થળોની યાદી વિસ્તાર આધારિત છે; નીકળતાં પહેલાં માર્ગ તપાસો."
+      },
+      "hi": {
+        "name": "भद्र किला",
+        "description": "पुराने अहमदाबाद के बीच स्थित ऐतिहासिक किले का क्षेत्र, जो द्वारों और बाजारों के पास है।",
+        "history": "अहमद शाह प्रथम ने 1411 में किले की स्थापना की। यह शाही और प्रशासनिक केंद्र रहा। 2014 में AMC और ASI ने भद्र प्लाजा परियोजना के तहत इसका नवीनीकरण किया।",
+        "highlights": [
+          "किले का द्वार",
+          "घड़ी टावर",
+          "भद्र प्लाजा",
+          "भद्रकाली मंदिर",
+          "आजम खान सराय",
+          "निकटवर्ती तीन दरवाजा"
+        ],
+        "how_to_reach": "घीकांटा मेट्रो से पैदल या ऑटो द्वारा लाल दरवाजा जाएँ। लाल दरवाजा तक AMTS बसें उपलब्ध हैं।",
+        "best_time_to_visit": "अक्टूबर से मार्च; प्रवेश के नियम और समय के अनुसार सुबह या शाम से पहले जाएँ।",
+        "visitor_tips": "45–60 मिनट रखें। बाजार में भीड़ हो सकती है; सामान सुरक्षित रखें। केवल सार्वजनिक क्षेत्रों में प्रवेश करें। बाजार और किले का समय अलग है। आसपास की सूची क्षेत्र आधारित है; निकलने से पहले मार्ग जाँचें।"
+      }
+    },
+    "location": {
+      "address": "Bhadra Fort, Bhadra / Old City, Ahmedabad, Gujarat, India",
+      "latitude": 23.02361,
+      "longitude": 72.58111,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bhadra%20Fort%2C%20Bhadra%20/%20Old%20City%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+      "coordinates_verified": false,
+      "address_translations": {
+        "en": "Bhadra Fort, Bhadra / Old City, Ahmedabad, Gujarat, India",
+        "gu": "ભદ્ર કિલ્લો, ભદ્ર / જૂનું શહેર, અમદાવાદ, ગુજરાત, ભારત",
+        "hi": "भद्र किला, भद्र / पुराना शहर, अहमदाबाद, गुजरात, भारत"
+      }
+    },
+    "photos": {
+      "cover_photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/BhadraFort.jpg",
+      "gallery": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/2f/BhadraFort.jpg"
+      ],
+      "image_credit": ""
+    },
+    "visitor_info": {
+      "opening_time": "8:00 AM",
+      "closing_time": "6:00 PM",
+      "weekly_closed_days": [],
+      "entry_fee": {
+        "currency": "INR",
+        "adult": "₹0",
+        "child": "₹0",
+        "is_free": true
+      },
+      "approx_visit_duration_minutes": 60,
+      "contact_phone": null,
+      "official_website": "https://heritage.ahmedabadcity.gov.in/details/78/heritage_site/tourism-details/en",
+      "ticket_booking_url": null,
+      "last_verified_on": "2026-12-03"
+    },
+    "facilities": {
+      "parking": null,
+      "toilet": null,
+      "drinking_water": null,
+      "wheelchair_accessible": null,
+      "food_available": null
+    },
+    "nearby": {
+      "metro": [
+        "Gheekanta Metro Station (Blue Line)",
+        "Shahpur Metro Station (Blue Line)"
+      ],
+      "brts": [
+        "Lokmanya Tilak Bag BRTS (near Lal Darwaja)"
+      ],
+      "bus": [
+        "Lal Darwaja AMTS Bus Terminus",
+        "Lal Darwaja Apna Bazar Bus Stop"
+      ],
+      "railway": [
+        "Gandhigram Railway Station",
+        "Ahmedabad Junction (ADI, Kalupur)"
+      ],
+      "airport": [
+        "Sardar Vallabhbhai Patel International Airport (AMD)"
+      ],
+      "hotel": [
+        "The House of MG",
+        "Hotel Good Night",
+        "Hotel Noble Inn (Hanuman Gali, Relief Road)"
+      ],
+      "restaurant": [
+        "Agashiye",
+        "The Green House (The House of MG)",
+        "Lucky Restaurant (Mirzapur Road)"
+      ],
+      "atm": [
+        "Central Bank of India ATM (Central Bank Building, Lal Darwaja)",
+        "Bank of Baroda ATM (Bhadra, opposite Dinbhai Tower)"
+      ],
+      "shops": [
+        "Lal Darwaja Market (Old City)",
+        "Ahmedabad Trunk (The House of MG)"
+      ],
+      "hospital": [
+        "Al-Ameen Charitable Hospital (Mirzapur)"
+      ]
+    },
+    "source_urls": [
+      
+    ],
+    "is_active": true,
+    "is_featured": false,
+    "sort_order": 10,
+    "nearby_translations": {
+      "gu": {
+        "metro": [
+          "ઘીકાંટા મેટ્રો સ્ટેશન (બ્લૂ લાઇન)",
+          "શાહપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન)"
+        ],
+        "brts": [
+          "લોકમાન્ય તિલક બાગ BRTS (લાલ દરવાજા પાસે)"
+        ],
+        "bus": [
+          "લાલ દરવાજા AMTS બસ ટર્મિનસ",
+          "લાલ દરવાજા અપના બજાર બસ સ્ટોપ"
+        ],
+        "railway": [
+          "ગાંધીગ્રામ રેલવે સ્ટેશન",
+          "અમદાવાદ જંક્શન (ADI, કાલુપુર)"
+        ],
+        "airport": [
+          "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD)"
+        ],
+        "hotel": [
+          "ધ હાઉસ ઓફ MG (મસ્જિદ સામે)",
+          "હોટેલ ગુડ નાઇટ (ભદ્ર રોડ, મસ્જિદ સામે)",
+          "હોટેલ નોબલ ઇન (હનુમાન ગલી, રિલીફ રોડ)"
+        ],
+        "restaurant": [
+          "અગાશિયે (ધ હાઉસ ઓફ MG, મસ્જિદ સામે)",
+          "ધ ગ્રીન હાઉસ (ધ હાઉસ ઓફ MG)",
+          "લકી રેસ્ટોરન્ટ (મિરઝાપુર રોડ)"
+        ],
+        "atm": [
+          "સેન્ટ્રલ બેંક ઓફ ઇન્ડિયા ATM (સેન્ટ્રલ બેંક બિલ્ડિંગ, લાલ દરવાજા)",
+          "બેંક ઓફ બરોડા ATM (ભદ્ર, દિનભાઈ ટાવર સામે)"
+        ],
+        "shops": [
+          "લાલ દરવાજા બજાર (જૂનું શહેર)",
+          "અમદાવાદ ટ્રંક (ધ હાઉસ ઓફ MG)"
+        ],
+        "hospital": [
+          "અલ-અમીન ચેરિટેબલ હોસ્પિટલ (મિરઝાપુર)"
+        ]
+      },
+      "hi": {
+        "metro": [
+          "घीकांटा मेट्रो स्टेशन (ब्लू लाइन)",
+          "शाहपुर मेट्रो स्टेशन (ब्लू लाइन)"
+        ],
+        "brts": [
+          "लोकमान्य तिलक बाग BRTS (लाल दरवाजा के पास)"
+        ],
+        "bus": [
+          "लाल दरवाजा AMTS बस टर्मिनस",
+          "लाल दरवाजा अपना बाजार बस स्टॉप"
+        ],
+        "railway": [
+          "गांधीग्राम रेलवे स्टेशन",
+          "अहमदाबाद जंक्शन (ADI, कालूपुर)"
+        ],
+        "airport": [
+          "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD)"
+        ],
+        "hotel": [
+          "द हाउस ऑफ एमजी",
+          "होटल गुड नाइट",
+          "होटल नोबल इन (हनुमान गली, रिलीफ रोड)"
+        ],
+        "restaurant": [
+          "अगाशिये",
+          "द ग्रीन हाउस (द हाउस ऑफ एमजी)",
+          "लकी रेस्टोरेंट (मिर्जापुर रोड)"
+        ],
+        "atm": [
+          "सेंट्रल बैंक ऑफ इंडिया ATM (सेंट्रल बैंक बिल्डिंग, लाल दरवाजा)",
+          "बैंक ऑफ बड़ौदा ATM (भद्र, दिनभाई टावर के सामने)"
+        ],
+        "shops": [
+          "लाल दरवाजा बाजार (पुराना शहर)",
+          "अहमदाबाद ट्रंक (द हाउस ऑफ एमजी)"
+        ],
+        "hospital": [
+          "अल-अमीन चैरिटेबल अस्पताल (मिर्जापुर)"
+        ]
+      }
+    }
+  },
+  {
+    "id": 11,
+    "slug": "jhulta-minara",
+    "city": "Ahmedabad",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "area": "Sarangpur",
+    "category": "heritage",
+    "tags": [
+      "heritage",
+      "architecture",
+      "photography"
+    ],
+    "translations": {
+      "en": {
+        "name": "Jhulta Minara (Shaking Minarets)",
+        "description": "Distinctive historic minarets admired for their design and long-standing local stories.",
+        "history": "The surviving gateway and minarets belong to Sidi Bashir Mosque. Its precise builder and date are disputed; one tradition attributes it to Malik Sarang in 1452.",
+        "highlights": [
+          "Twin stone minarets",
+          "Carved balconies",
+          "Surviving mosque gateway",
+          "Sultanate architecture"
+        ],
+        "how_to_reach": "Use Kalupur metro or Ahmedabad Junction, then follow pedestrian routes to the Sarangpur side.",
+        "best_time_to_visit": "October to March; visit in the morning or late afternoon, subject to opening and access rules.",
+        "visitor_tips": "View from permitted public areas only. Climbing or shaking the minarets is not permitted; confirm access at the entrance. Allow 20–30 minutes. Nearby listings are area-based, not verified walking distances; check directions before departure."
+      },
+      "gu": {
+        "name": "ઝૂલતા મિનારા",
+        "description": "અનોખી રચના અને લોકવાયકા માટે જાણીતા ઐતિહાસિક મિનારા.",
+        "history": "બાકી રહેલા દરવાજા અને મિનારા સીદી બશીર મસ્જિદના છે. ચોક્કસ નિર્માતા અને તારીખ અંગે મતભેદ છે; એક માન્યતા અનુસાર મલિક સારંગે 1452માં બનાવ્યા હતા.",
+        "highlights": [
+          "જોડિયા પથ્થરના મિનારા",
+          "કોતરણીવાળા ઝરૂખા",
+          "મસ્જિદનો બચેલો દરવાજો",
+          "સલ્તનત સ્થાપત્ય"
+        ],
+        "how_to_reach": "કાલુપુર મેટ્રો અથવા અમદાવાદ જંક્શનથી સારંગપુર તરફ જાહેર પગપાળા માર્ગ વાપરો.",
+        "best_time_to_visit": "ઓક્ટોબરથી માર્ચ; પ્રવેશના નિયમો અને સમય મુજબ સવારે અથવા સાંજ પહેલાં મુલાકાત લો.",
+        "visitor_tips": "માત્ર મંજૂર જાહેર વિસ્તારથી જુઓ. મિનારા ચઢવા કે હલાવવા નહીં; પ્રવેશ અંગે સ્થળ પર ખાતરી કરો. 20થી 30 મિનિટ રાખો. નજીકના સ્થળોની યાદી વિસ્તાર આધારિત છે; નીકળતાં પહેલાં માર્ગ તપાસો."
+      },
+      "hi": {
+        "name": "झूलते मीनार",
+        "description": "अनोखी बनावट और स्थानीय कथाओं के लिए प्रसिद्ध ऐतिहासिक मीनार।",
+        "history": "शेष द्वार और मीनारें सीदी बशीर मस्जिद की हैं। निर्माता और निर्माण तिथि विवादित हैं; एक मान्यता इन्हें 1452 में मलिक सारंग से जोड़ती है।",
+        "highlights": [
+          "जुड़वाँ पत्थर की मीनारें",
+          "नक्काशीदार झरोखे",
+          "मस्जिद का शेष द्वार",
+          "सल्तनत स्थापत्य"
+        ],
+        "how_to_reach": "कालूपुर मेट्रो या अहमदाबाद जंक्शन से सारंगपुर की ओर सार्वजनिक पैदल मार्ग लें।",
+        "best_time_to_visit": "अक्टूबर से मार्च; प्रवेश के नियम और समय के अनुसार सुबह या शाम से पहले जाएँ।",
+        "visitor_tips": "केवल अनुमत सार्वजनिक स्थान से देखें। मीनारों पर चढ़ना या उन्हें हिलाना मना है। प्रवेश की पुष्टि करें। 20–30 मिनट रखें। आसपास की सूची क्षेत्र आधारित है; निकलने से पहले मार्ग जाँचें।"
+      }
+    },
+    "location": {
+      "address": "Jhulta Minara (Shaking Minarets), Sarangpur, Ahmedabad, Gujarat, India",
+      "latitude": 23.0277,
+      "longitude": 72.6012,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jhulta%20Minara%20%28Shaking%20Minarets%29%2C%20Sarangpur%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+      "coordinates_verified": false,
+      "address_translations": {
+        "en": "Jhulta Minara (Shaking Minarets), Sarangpur, Ahmedabad, Gujarat, India",
+        "gu": "ઝૂલતા મિનારા, સારંગપુર, અમદાવાદ, ગુજરાત, ભારત",
+        "hi": "झूलते मीनार, सारंगपुर, अहमदाबाद, गुजरात, भारत"
+      }
+    },
+    "photos": {
+      "cover_photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Jhulta_Minar-Ahmedabad_Gujarat.jpg",
+      "gallery": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/56/Jhulta_Minar-Ahmedabad_Gujarat.jpg"
+      ],
+      "image_credit": ""
+    },
+    "visitor_info": {
+      "opening_time": "5:30 AM",
+      "closing_time": "9:00 PM",
+      "weekly_closed_days": [],
+      "entry_fee": {
+        "currency": "INR",
+        "adult": "₹0",
+        "child": "₹0",
+        "is_free": true
+      },
+      "approx_visit_duration_minutes": 30,
+      "contact_phone": null,
+      "official_website": "https://heritage.ahmedabadcity.gov.in/details/608/heritage_site/tourism-details/en",
+      "ticket_booking_url": null,
+      "last_verified_on": "2026-12-03"
+    },
+    "facilities": {
+      "parking": null,
+      "toilet": null,
+      "drinking_water": null,
+      "wheelchair_accessible": null,
+      "food_available": null
+    },
+    "nearby": {
+      "metro": [
+        "Kalupur Metro Station (Blue Line)"
+      ],
+      "brts": [
+        "Astodiya Darwaja BRTS",
+        "Geeta Mandir BRTS"
+      ],
+      "bus": [
+        "Lal Darwaja AMTS Bus Stand",
+        "Municipal Corporation Office AMTS Stop (Danapidth)",
+        "GSRTC Central Bus Stand (Geeta Mandir)"
+      ],
+      "railway": [
+        "Ahmedabad Junction (ADI - Kalupur)"
+      ],
+      "airport": [
+        "Sardar Vallabhbhai Patel International Airport (AMD), Ahmedabad"
+      ],
+      "hotel": [
+        "Deewanji ni Haveli (Sankdi Sheri)",
+        "Mangaldas ni Haveli II (Gangadhiya ni Pol)",
+        "Hotel Noble Inn (Relief Road)"
+      ],
+      "restaurant": [
+        "Manek Chowk Food Market",
+        "Krishna Fastfood Manekchowk",
+        "Pol Kholi (Gangadhiya ni Pol)"
+      ],
+      "atm": [
+        "Bank of Baroda ATM (Near Khadia Gate, Sarangpur)"
+      ],
+      "shops": [
+        "Fernandes Bridge Book Market",
+        "Ratanpol Market"
+      ],
+      "hospital": [
+        "Ankur Hospital (Riverwalk Complex, Raikhad)",
+        "Khadia Urban Health Centre (primary care, Desai ni Pol)"
+      ]
+    },
+    "source_urls": [
+      
+    ],
+    "is_active": true,
+    "is_featured": false,
+    "sort_order": 11,
+    "nearby_translations": {
+      "gu": {
+        "metro": [
+          "કાલુપુર મેટ્રો સ્ટેશન (બ્લુ લાઇન)"
+        ],
+        "brts": [
+          "આસ્ટોડિયા દરવાજા BRTS",
+          "ગીતા મંદિર BRTS"
+        ],
+        "bus": [
+          "લાલ દરવાજા AMTS બસ સ્ટેન્ડ",
+          "મ્યુનિસિપલ કોર્પોરેશન ઓફિસ AMTS સ્ટોપ (દાણાપીઠ)",
+          "GSRTC સેન્ટ્રલ બસ સ્ટેન્ડ (ગીતા મંદિર)"
+        ],
+        "railway": [
+          "અમદાવાદ જંક્શન (ADI - કાલુપુર)"
+        ],
+        "airport": [
+          "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD), અમદાવાદ"
+        ],
+        "hotel": [
+          "દીવાનજીની હવેલી (સાંકડી શેરી)",
+          "મંગળદાસની હવેલી II (ગંગાધિયાની પોળ)",
+          "હોટેલ નોબલ ઇન (રિલીફ રોડ)"
+        ],
+        "restaurant": [
+          "માણેકચોક ફૂડ માર્કેટ",
+          "કૃષ્ણા ફાસ્ટફૂડ માણેકચોક (જામા મસ્જિદ નજીક)",
+          "પોળ ખોલી (ગંગાધિયાની પોળ)"
+        ],
+        "atm": [
+          "બેંક ઓફ બરોડા ATM (ખાડિયા દરવાજા પાસે, સારંગપુર)"
+        ],
+        "shops": [
+          "ફર્નાન્ડિઝ બ્રિજ પુસ્તક બજાર",
+          "રતનપોળ બજાર"
+        ],
+        "hospital": [
+          "અંકુર હોસ્પિટલ (રિવરવોક કોમ્પ્લેક્સ, રાયખડ)",
+          "ખાડિયા અર્બન હેલ્થ સેન્ટર (પ્રાથમિક સારવાર, દેસાઈની પોળ)"
+        ]
+      },
+      "hi": {
+        "metro": [
+          "कालूपुर मेट्रो स्टेशन (ब्लू लाइन)"
+        ],
+        "brts": [
+          "आस्टोडिया दरवाजा BRTS",
+          "गीता मंदिर BRTS"
+        ],
+        "bus": [
+          "लाल दरवाजा AMTS बस स्टैंड",
+          "नगर निगम कार्यालय AMTS स्टॉप (दाणापीठ)",
+          "GSRTC केंद्रीय बस स्टैंड (गीता मंदिर)"
+        ],
+        "railway": [
+          "अहमदाबाद जंक्शन (ADI - कालूपुर)"
+        ],
+        "airport": [
+          "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD), अहमदाबाद"
+        ],
+        "hotel": [
+          "दीवानजी नी हवेली (सांकड़ी शेरी)",
+          "मंगलदास नी हवेली II (गंगाधिया नी पोल)",
+          "होटल नोबल इन (रिलीफ रोड)"
+        ],
+        "restaurant": [
+          "माणेक चौक फूड मार्केट",
+          "कृष्णा फास्टफूड माणेक चौक",
+          "पोल खोली (गंगाधिया नी पोल)"
+        ],
+        "atm": [
+          "बैंक ऑफ बड़ौदा ATM (खाडिया गेट के पास, सारंगपुर)"
+        ],
+        "shops": [
+          "फर्नांडिस ब्रिज पुस्तक बाजार",
+          "रतनपोल बाजार"
+        ],
+        "hospital": [
+          "अंकुर अस्पताल (रिवरवॉक कॉम्प्लेक्स, रायखड)",
+          "खाडिया शहरी स्वास्थ्य केंद्र (प्राथमिक देखभाल, देसाई नी पोल)"
+        ]
+      }
+    }
+  },
+  {
+    "id": 12,
+    "slug": "calico-museum-of-textiles",
+    "city": "Ahmedabad",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "area": "Shahibaug",
+    "category": "museum",
+    "tags": [
+      "museum",
+      "textiles",
+      "culture"
+    ],
+    "translations": {
+      "en": {
+        "name": "Calico Museum of Textiles",
+        "description": "Specialist museum presenting historic Indian textiles, weaving and design traditions.",
+        "history": "Founded in 1949, the museum preserves Indian textile traditions and is administered by the Sarabhai Foundation at The Retreat in Shahibaug.",
+        "highlights": [
+          "Historic textiles",
+          "Mughal and regional court fabrics",
+          "Embroidery and weaving",
+          "Chauk galleries",
+          "Haveli galleries",
+          "Religious art collections"
+        ],
+        "how_to_reach": "Take an auto or taxi to The Retreat, opposite Shahibaug underbridge. Use Shahibaug Underbridge bus stop.",
+        "best_time_to_visit": "October to March; choose an available booked guided tour.",
+        "visitor_tips": "Free guided tours only. Reserve in advance and arrive early. Morning tour 10:30 AM–12:30 PM; afternoon tour 2:45–5:30 PM. Under-10s are not admitted; ages 10–15 require an accompanying adult. Confirm available dates and photography/bag rules on the official site. Nearby listings are area-based, not verified walking distances; check directions before departure."
+      },
+      "gu": {
+        "name": "કેલિકો ટેક્સટાઇલ મ્યુઝિયમ",
+        "description": "ભારતીય ઐતિહાસિક વસ્ત્રો, વણાટ અને ડિઝાઇન પરંપરાઓ દર્શાવતું વિશેષ સંગ્રહાલય.",
+        "history": "1949માં સ્થાપિત આ સંગ્રહાલય ભારતીય વસ્ત્રપરંપરાનું સંરક્ષણ કરે છે. શાહીબાગમાં ધ રિટ્રીટ ખાતે સારાભાઈ ફાઉન્ડેશન તેનું સંચાલન કરે છે.",
+        "highlights": [
+          "ઐતિહાસિક વસ્ત્રો",
+          "મુઘલ અને પ્રાદેશિક દરબારી કાપડ",
+          "ભરતકામ અને વણાટ",
+          "ચોક ગેલેરી",
+          "હવેલી ગેલેરી",
+          "ધાર્મિક કલા સંગ્રહ"
+        ],
+        "how_to_reach": "શાહીબાગ અંડરબ્રિજ સામે ધ રિટ્રીટ સુધી રિક્ષા કે ટેક્સી લો. શાહીબાગ અંડરબ્રિજ બસ સ્ટોપ વાપરો.",
+        "best_time_to_visit": "ઓક્ટોબરથી માર્ચ; ઉપલબ્ધ માર્ગદર્શિત ટૂર અગાઉથી બુક કરો.",
+        "visitor_tips": "માત્ર મફત માર્ગદર્શિત મુલાકાત મળે છે. અગાઉથી બુકિંગ કરો અને વહેલા પહોંચો. સવારે 10:30થી 12:30 અને બપોરે 2:45થી સાંજે 5:30ની ટૂર છે. 10 વર્ષથી નાના બાળકોને પ્રવેશ નથી; 10થી 15 વર્ષના બાળકો સાથે વાલી જરૂરી છે. તારીખ અને ફોટોગ્રાફી તથા બેગના નિયમો સત્તાવાર સાઇટ પર તપાસો. નજીકના સ્થળોની યાદી વિસ્તાર આધારિત છે; નીકળતાં પહેલાં માર્ગ તપાસો."
+      },
+      "hi": {
+        "name": "कैलिको टेक्सटाइल संग्रहालय",
+        "description": "भारतीय ऐतिहासिक वस्त्र, बुनाई और डिजाइन परंपराओं को प्रदर्शित करने वाला विशेष संग्रहालय।",
+        "history": "1949 में स्थापित यह संग्रहालय भारतीय वस्त्र परंपराओं का संरक्षण करता है। शाहिबाग में द रिट्रीट स्थित संग्रहालय का संचालन साराभाई फाउंडेशन करता है।",
+        "highlights": [
+          "ऐतिहासिक वस्त्र",
+          "मुगल और क्षेत्रीय दरबारी वस्त्र",
+          "कढ़ाई और बुनाई",
+          "चौक गैलरी",
+          "हवेली गैलरी",
+          "धार्मिक कला संग्रह"
+        ],
+        "how_to_reach": "शाहिबाग अंडरब्रिज के सामने द रिट्रीट तक ऑटो या टैक्सी लें। शाहिबाग अंडरब्रिज बस स्टॉप का उपयोग करें।",
+        "best_time_to_visit": "अक्टूबर से मार्च; उपलब्ध निर्देशित भ्रमण पहले बुक करें।",
+        "visitor_tips": "केवल निःशुल्क निर्देशित भ्रमण। अग्रिम बुकिंग करें और जल्दी पहुँचें। सुबह 10:30–12:30 और दोपहर 2:45–शाम 5:30 की टूर हैं। 10 वर्ष से कम उम्र के बच्चों को प्रवेश नहीं; 10–15 वर्ष के बच्चों के साथ अभिभावक आवश्यक है। उपलब्ध तारीख और फोटो व बैग नियम आधिकारिक साइट पर जाँचें। आसपास की सूची क्षेत्र आधारित है; निकलने से पहले मार्ग जाँचें।"
+      }
+    },
+    "location": {
+      "address": "Calico Museum of Textiles, Shahibaug, Ahmedabad, Gujarat, India",
+      "latitude": 23.05418,
+      "longitude": 72.59248,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Calico%20Museum%20of%20Textiles%2C%20Shahibaug%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+      "coordinates_verified": false,
+      "address_translations": {
+        "en": "Calico Museum of Textiles, Shahibaug, Ahmedabad, Gujarat, India",
+        "gu": "કેલિકો ટેક્સટાઇલ મ્યુઝિયમ, શાહીબાગ, અમદાવાદ, ગુજરાત, ભારત",
+        "hi": "कैलिको टेक्सटाइल संग्रहालय, शाहिबाग, अहमदाबाद, गुजरात, भारत"
+      }
+    },
+    "photos": {
+      "cover_photo_url": null,
+      "gallery": [],
+      "image_credit": null
+    },
+    "visitor_info": {
+      "opening_time": "10:30 AM",
+      "closing_time": "5:30 PM",
+      "weekly_closed_days": [
+        "Wednesdays/बुधवार/બુધવારે"
+      ],
+      "entry_fee": {
+        "currency": "INR",
+        "adult": "₹0",
+        "child": "₹0 (age 10+ only)",
+        "is_free": true
+      },
+      "approx_visit_duration_minutes": 120,
+      "contact_phone": null,
+      "official_website": "https://calicomuseum.org/",
+      "ticket_booking_url": "https://calicomuseum.org/",
+      "last_verified_on": "2026-12-03"
+    },
+    "facilities": {
+      "parking": null,
+      "toilet": null,
+      "drinking_water": null,
+      "wheelchair_accessible": null,
+      "food_available": null
+    },
+    "nearby": {
+      "metro": [
+        "Shahpur Metro Station (Blue Line)",
+        "Kalupur Metro Station (Blue Line)",
+        "Old High Court Metro Station (Blue/Red Line interchange)"
+      ],
+      "brts": [
+        "Delhi Darwaja BRTS"
+      ],
+      "bus": [
+        "Shahibaug Underbridge Bus Stop - ~260 m (map estimate)"
+      ],
+      "railway": [
+        "Ahmedabad Junction (Kalupur, ADI)"
+      ],
+      "airport": [
+        "Sardar Vallabhbhai Patel International Airport (AMD), Ahmedabad"
+      ],
+      "hotel": [
+        "Hotel Jasraj (opposite Hathisingni Wadi, Shahibaug Road)"
+      ],
+      "restaurant": [
+        "Lalit Palace Restaurant (Dhanlaxmi Chambers, Shahibaug)",
+        "Premvati Multi Cuisine Restaurant (Jain Colony, Shahibaug)"
+      ],
+      "atm": [
+        "Punjab National Bank ATM (opposite Hathisingni Wadi; confirm service)"
+      ],
+      "shops": [
+        "Madhupura Market (Madhupura)",
+        "Ganj Bazar (Madhupura area)"
+      ],
+      "hospital": [
+        "BAPS Yogiji Maharaj Hospital (Shahibaug Road)",
+        "Rajasthan Hospitals (Shahibaug Road)",
+        "Civil Hospital, Asarwa"
+      ]
+    },
+    "source_urls": [
+    ],
+    "is_active": true,
+    "is_featured": false,
+    "sort_order": 12,
+    "nearby_translations": {
+      "gu": {
+        "metro": [
+          "શાહપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન)",
+          "કાલુપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન)",
+          "ઓલ્ડ હાઇકોર્ટ મેટ્રો સ્ટેશન (બ્લૂ/રેડ લાઇન ઇન્ટરચેન્જ)"
+        ],
+        "brts": [
+          "દિલ્હી દરવાજા BRTS"
+        ],
+        "bus": [
+          "શાહીબાગ અંડરબ્રિજ બસ સ્ટોપ - અંદાજે 260 મીટર"
+        ],
+        "railway": [
+          "અમદાવાદ જંક્શન (કાલુપુર, ADI)"
+        ],
+        "airport": [
+          "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD), અમદાવાદ"
+        ],
+        "hotel": [
+          "હોટેલ જસરાજ (હઠીસિંહની વાડી સામે, શાહીબાગ રોડ)"
+        ],
+        "restaurant": [
+          "લલિત પેલેસ રેસ્ટોરન્ટ (ધનલક્ષ્મી ચેમ્બર્સ, શાહીબાગ)",
+          "પ્રેમવતી મલ્ટી ક્વિઝીન રેસ્ટોરન્ટ (જૈન કોલોની, શાહીબાગ)"
+        ],
+        "atm": [
+          "પંજાબ નેશનલ બેંક ATM (હઠીસિંહની વાડી સામે; સેવા તપાસો)"
+        ],
+        "shops": [
+          "માધુપુરા માર્કેટ (માધુપુરા)",
+          "ગંજ બજાર (માધુપુરા વિસ્તાર)"
+        ],
+        "hospital": [
+          "BAPS યોગીજી મહારાજ હોસ્પિટલ (શાહીબાગ રોડ)",
+          "રાજસ્થાન હોસ્પિટલ (શાહીબાગ રોડ)",
+          "સિવિલ હોસ્પિટલ, અસારવા"
+        ]
+      },
+      "hi": {
+        "metro": [
+          "शाहपुर मेट्रो स्टेशन (ब्लू लाइन)",
+          "कालूपुर मेट्रो स्टेशन (ब्लू लाइन)",
+          "ओल्ड हाई कोर्ट मेट्रो स्टेशन (ब्लू/रेड लाइन इंटरचेंज)"
+        ],
+        "brts": [
+          "दिल्ली दरवाजा BRTS"
+        ],
+        "bus": [
+          "शाहिबाग अंडरब्रिज बस स्टॉप - लगभग 260 मीटर"
+        ],
+        "railway": [
+          "अहमदाबाद जंक्शन (कालूपुर, ADI)"
+        ],
+        "airport": [
+          "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD), अहमदाबाद"
+        ],
+        "hotel": [
+          "होटल जसराज (हठीसिंह नी वाडी के सामने, शाहिबाग रोड)"
+        ],
+        "restaurant": [
+          "ललित पैलेस रेस्टोरेंट (धनलक्ष्मी चैंबर्स, शाहिबाग)",
+          "प्रेमवती मल्टी कुज़ीन रेस्टोरेंट (जैन कॉलोनी, शाहिबाग)"
+        ],
+        "atm": [
+          "पंजाब नेशनल बैंक ATM (हठीसिंह नी वाडी के सामने; सेवा जाँचें)"
+        ],
+        "shops": [
+          "माधुपुरा मार्केट (माधुपुरा)",
+          "गंज बाजार (माधुपुरा क्षेत्र)"
+        ],
+        "hospital": [
+          "BAPS योगीजी महाराज अस्पताल (शाहिबाग रोड)",
+          "राजस्थान अस्पताल (शाहिबाग रोड)",
+          "सिविल अस्पताल, असरवा"
+        ]
+      }
+    }
+  },
+  {
+    "id": 13,
+    "slug": "sardar-patel-national-memorial",
+    "city": "Ahmedabad",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "area": "Shahibaug",
+    "category": "museum",
+    "tags": [
+      "museum",
+      "history",
+      "patel"
+    ],
+    "translations": {
+      "en": {
+        "name": "Sardar Vallabhbhai Patel National Memorial",
+        "description": "Museum and memorial exploring the life and legacy of Sardar Vallabhbhai Patel.",
+        "history": "The memorial was founded on 7 March 1980 in the historic Shahibaug Palace, also known as Moti Shahi Mahal, associated with Shah Jahan and Rabindranath Tagore.",
+        "highlights": [
+          "Moti Shahi Mahal",
+          "Patel’s personal belongings",
+          "Freedom movement exhibits",
+          "Integration of princely states",
+          "Historical photographs",
+          "Tagore room"
+        ],
+        "how_to_reach": "Take an auto to Gandhi-Sardar Smruti Chowk opposite Circuit House, Shahibaug. The Shahibaug Underbridge bus stop serves the area.",
+        "best_time_to_visit": "October to March; visit in the morning or late afternoon, subject to opening and access rules.",
+        "visitor_tips": "AMC lists free entry but museum directories list ₹20 adult and ₹10 child. Confirm the current fee by phone. Closed Monday. Allow 90 minutes; check any special show separately. Nearby listings are area-based, not verified walking distances; check directions before departure."
+      },
+      "gu": {
+        "name": "સરદાર વલ્લભભાઈ પટેલ રાષ્ટ્રીય સ્મારક",
+        "description": "સરદાર વલ્લભભાઈ પટેલના જીવન અને વારસા અંગે જાણકારી આપતું સંગ્રહાલય અને સ્મારક.",
+        "history": "7 માર્ચ 1980ના રોજ ઐતિહાસિક શાહીબાગ મહેલમાં સ્મારકની સ્થાપના થઈ. મોતી શાહી મહેલ તરીકે ઓળખાતું આ સ્થળ શાહજહાં અને રવીન્દ્રનાથ ટાગોર સાથે જોડાયેલું છે.",
+        "highlights": [
+          "મોતી શાહી મહેલ",
+          "સરદાર પટેલની વ્યક્તિગત વસ્તુઓ",
+          "સ્વાતંત્ર્ય ચળવળના પ્રદર્શનો",
+          "દેશી રજવાડાંનું એકીકરણ",
+          "ઐતિહાસિક તસવીરો",
+          "ટાગોરનો ઓરડો"
+        ],
+        "how_to_reach": "શાહીબાગ સર્કિટ હાઉસ સામે ગાંધી-સરદાર સ્મૃતિ ચોક સુધી રિક્ષા લો. શાહીબાગ અંડરબ્રિજ બસ સ્ટોપ આ વિસ્તારમાં છે.",
+        "best_time_to_visit": "ઓક્ટોબરથી માર્ચ; પ્રવેશના નિયમો અને સમય મુજબ સવારે અથવા સાંજ પહેલાં મુલાકાત લો.",
+        "visitor_tips": "AMC મફત પ્રવેશ દર્શાવે છે પરંતુ મ્યુઝિયમ ડિરેક્ટરીમાં પુખ્ત માટે ₹20 અને બાળક માટે ₹10 છે. હાલની ફી ફોનથી તપાસો. સોમવારે બંધ. 90 મિનિટ રાખો; વિશેષ શોની માહિતી અલગ તપાસો. નજીકના સ્થળોની યાદી વિસ્તાર આધારિત છે; નીકળતાં પહેલાં માર્ગ તપાસો."
+      },
+      "hi": {
+        "name": "सरदार वल्लभभाई पटेल राष्ट्रीय स्मारक",
+        "description": "सरदार वल्लभभाई पटेल के जीवन और विरासत की जानकारी देने वाला संग्रहालय और स्मारक।",
+        "history": "7 मार्च 1980 को ऐतिहासिक शाहिबाग महल में स्मारक स्थापित हुआ। मोती शाही महल नामक यह स्थान शाहजहाँ और रवींद्रनाथ टैगोर से जुड़ा है।",
+        "highlights": [
+          "मोती शाही महल",
+          "पटेल की व्यक्तिगत वस्तुएँ",
+          "स्वतंत्रता आंदोलन प्रदर्शनी",
+          "रियासतों का एकीकरण",
+          "ऐतिहासिक तस्वीरें",
+          "टैगोर कक्ष"
+        ],
+        "how_to_reach": "शाहिबाग सर्किट हाउस के सामने गांधी-सरदार स्मृति चौक तक ऑटो लें। शाहिबाग अंडरब्रिज बस स्टॉप इस क्षेत्र में है।",
+        "best_time_to_visit": "अक्टूबर से मार्च; प्रवेश के नियम और समय के अनुसार सुबह या शाम से पहले जाएँ।",
+        "visitor_tips": "AMC निःशुल्क प्रवेश बताता है लेकिन संग्रहालय निर्देशिका में वयस्क ₹20 और बच्चे ₹10 हैं। वर्तमान शुल्क फोन से पूछें। सोमवार बंद। 90 मिनट रखें; विशेष शो की अलग जानकारी लें। आसपास की सूची क्षेत्र आधारित है; निकलने से पहले मार्ग जाँचें।"
+      }
+    },
+    "location": {
+      "address": "Sardar Vallabhbhai Patel National Memorial, Shahibaug, Ahmedabad, Gujarat, India",
+      "latitude": 23.06134,
+      "longitude": 72.5912,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sardar%20Vallabhbhai%20Patel%20National%20Memorial%2C%20Shahibaug%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+      "coordinates_verified": false,
+      "address_translations": {
+        "en": "Sardar Vallabhbhai Patel National Memorial, Shahibaug, Ahmedabad, Gujarat, India",
+        "gu": "સરદાર વલ્લભભાઈ પટેલ રાષ્ટ્રીય સ્મારક, શાહીબાગ, અમદાવાદ, ગુજરાત, ભારત",
+        "hi": "सरदार वल्लभभाई पटेल राष्ट्रीय स्मारक, शाहिबाग, अहमदाबाद, गुजरात, भारत"
+      }
+    },
+    "photos": {
+      "cover_photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Sardar_Patel_Museum.JPG",
+      "gallery": [
+        "https://upload.wikimedia.org/wikipedia/commons/d/d3/Sardar_Patel_Museum.JPG"
+      ],
+      "image_credit": "Jeniel Kansara / Wikimedia Commons / CC BY-SA 3.0 / https://creativecommons.org/licenses/by-sa/3.0/ / https://commons.wikimedia.org/wiki/File:Sardar_Patel_Museum.JPG / unmodified"
+    },
+    "visitor_info": {
+      "opening_time": "9:30 AM",
+      "closing_time": "5:00 PM",
+      "weekly_closed_days": [
+        "Mondays/सोमवार/સોમવારે"
+      ],
+      "entry_fee": {
+        "currency": "INR",
+        "adult": null,
+        "child": null,
+        "is_free": null
+      },
+      "approx_visit_duration_minutes": 90,
+      "contact_phone": "079-22867027",
+      "official_website": "https://heritage.ahmedabadcity.gov.in/details/127/heritage_site/tourism-details/en",
+      "ticket_booking_url": null,
+      "last_verified_on": "2026-12-03"
+    },
+    "facilities": {
+      "parking": null,
+      "toilet": null,
+      "drinking_water": null,
+      "wheelchair_accessible": null,
+      "food_available": null
+    },
+    "nearby": {
+      "metro": [
+        "Shahpur Metro Station (Blue Line)",
+        "Kalupur Metro Station (Blue Line)",
+        "Old High Court Metro Station (Blue/Red Line interchange)"
+      ],
+      "brts": [
+        "Delhi Darwaja BRTS"
+      ],
+      "bus": [
+        "Shahibaug Underbridge Bus Stop"
+      ],
+      "railway": [
+        "Ahmedabad Junction (Kalupur, ADI)"
+      ],
+      "airport": [
+        "Sardar Vallabhbhai Patel International Airport (AMD), Ahmedabad"
+      ],
+      "hotel": [
+        "Hotel Jasraj (opposite Hathisingni Wadi, Shahibaug Road)"
+      ],
+      "restaurant": [
+        "Lalit Palace Restaurant (Dhanlaxmi Chambers, Shahibaug)",
+        "Premvati Multi Cuisine Restaurant (Jain Colony, Shahibaug)"
+      ],
+      "atm": [
+        "Punjab National Bank ATM (opposite Hathisingni Wadi; confirm service)"
+      ],
+      "shops": [
+        "Madhupura Market (Madhupura)",
+        "Ganj Bazar (Madhupura area)"
+      ],
+      "hospital": [
+        "BAPS Yogiji Maharaj Hospital (Shahibaug Road)",
+        "Rajasthan Hospitals (Shahibaug Road)",
+        "Civil Hospital, Asarwa"
+      ]
+    },
+    "source_urls": [
+     
+    ],
+    "is_active": true,
+    "is_featured": false,
+    "sort_order": 13,
+    "nearby_translations": {
+      "gu": {
+        "metro": [
+          "શાહપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન)",
+          "કાલુપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન)",
+          "ઓલ્ડ હાઇકોર્ટ મેટ્રો સ્ટેશન (બ્લૂ/રેડ લાઇન ઇન્ટરચેન્જ)"
+        ],
+        "brts": [
+          "દિલ્હી દરવાજા BRTS"
+        ],
+        "bus": [
+          "શાહીબાગ અંડરબ્રિજ બસ સ્ટોપ"
+        ],
+        "railway": [
+          "અમદાવાદ જંક્શન (કાલુપુર, ADI)"
+        ],
+        "airport": [
+          "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD), અમદાવાદ"
+        ],
+        "hotel": [
+          "હોટેલ જસરાજ (હઠીસિંહની વાડી સામે, શાહીબાગ રોડ)"
+        ],
+        "restaurant": [
+          "લલિત પેલેસ રેસ્ટોરન્ટ (ધનલક્ષ્મી ચેમ્બર્સ, શાહીબાગ)",
+          "પ્રેમવતી મલ્ટી ક્વિઝીન રેસ્ટોરન્ટ (જૈન કોલોની, શાહીબાગ)"
+        ],
+        "atm": [
+          "પંજાબ નેશનલ બેંક ATM (હઠીસિંહની વાડી સામે; સેવા તપાસો)"
+        ],
+        "shops": [
+          "માધુપુરા માર્કેટ (માધુપુરા)",
+          "ગંજ બજાર (માધુપુરા વિસ્તાર)"
+        ],
+        "hospital": [
+          "BAPS યોગીજી મહારાજ હોસ્પિટલ (શાહીબાગ રોડ)",
+          "રાજસ્થાન હોસ્પિટલ (શાહીબાગ રોડ)",
+          "સિવિલ હોસ્પિટલ, અસારવા"
+        ]
+      },
+      "hi": {
+        "metro": [
+          "शाहपुर मेट्रो स्टेशन (ब्लू लाइन)",
+          "कालूपुर मेट्रो स्टेशन (ब्लू लाइन)",
+          "ओल्ड हाई कोर्ट मेट्रो स्टेशन (ब्लू/रेड लाइन इंटरचेंज)"
+        ],
+        "brts": [
+          "दिल्ली दरवाजा BRTS"
+        ],
+        "bus": [
+          "शाहिबाग अंडरब्रिज बस स्टॉप"
+        ],
+        "railway": [
+          "अहमदाबाद जंक्शन (कालूपुर, ADI)"
+        ],
+        "airport": [
+          "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD), अहमदाबाद"
+        ],
+        "hotel": [
+          "होटल जसराज (हठीसिंह नी वाडी के सामने, शाहिबाग रोड)"
+        ],
+        "restaurant": [
+          "ललित पैलेस रेस्टोरेंट (धनलक्ष्मी चैंबर्स, शाहिबाग)",
+          "प्रेमवती मल्टी कुज़ीन रेस्टोरेंट (जैन कॉलोनी, शाहिबाग)"
+        ],
+        "atm": [
+          "पंजाब नेशनल बैंक ATM (हठीसिंह नी वाडी के सामने; सेवा जाँचें)"
+        ],
+        "shops": [
+          "माधुपुरा मार्केट (माधुपुरा)",
+          "गंज बाजार (माधुपुरा क्षेत्र)"
+        ],
+        "hospital": [
+          "BAPS योगीजी महाराज अस्पताल (शाहिबाग रोड)",
+          "राजस्थान अस्पताल (शाहिबाग रोड)",
+          "सिविल अस्पताल, असरवा"
+        ]
+      }
+    }
+  },
+  {
+    "id": 14,
+    "slug": "kamla-nehru-zoological-garden",
+    "city": "Ahmedabad",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "area": "Kankaria",
+    "category": "zoo",
+    "tags": [
+      "animals",
+      "family",
+      "kids"
+    ],
+    "translations": {
+      "en": {
+        "name": "Kamla Nehru Zoological Garden",
+        "description": "Family-friendly zoological garden beside the Kankaria Lake precinct.",
+        "history": "The municipal zoo is a long-established wildlife education and recreation attraction beside Kankaria Lake, associated with naturalist Reuben David.",
+        "highlights": [
+          "Mammal exhibits",
+          "Bird exhibits",
+          "Reptile exhibits",
+          "Wildlife education",
+          "Kankaria Lake surroundings"
+        ],
+        "how_to_reach": "Use Kankaria East metro and continue by auto. Kankaria BRTS and Maninagar railway station serve the area.",
+        "best_time_to_visit": "October to February; morning visits are cooler. Avoid Mondays.",
+        "visitor_tips": "Closed Mondays. March–October 9 AM–6:15 PM; November–February 9 AM–5:30 PM. Published zoo fees: ₹20 adult, ₹10 ages 3–12; up to age 3 free (confirm boundary age at counter). Lake entry and other attractions may cost extra. Do not feed or disturb animals; stay behind barriers. Nearby listings are area-based, not verified walking distances; check directions before departure."
+      },
+      "gu": {
+        "name": "કમલા નેહરુ પ્રાણીસંગ્રહાલય",
+        "description": "કાંકરિયા તળાવની બાજુમાં આવેલું પરિવાર માટે અનુકૂળ પ્રાણીસંગ્રહાલય.",
+        "history": "કાંકરિયા તળાવ પાસેનું નગરપાલિકાનું પ્રાણીસંગ્રહાલય વન્યજીવ શિક્ષણ અને મનોરંજનનું જૂનું કેન્દ્ર છે. તે પ્રકૃતિવિદ રૂબેન ડેવિડ સાથે જોડાયેલું છે.",
+        "highlights": [
+          "સસ્તન પ્રાણીઓ",
+          "પક્ષીઓ",
+          "સરીસૃપો",
+          "વન્યજીવ શિક્ષણ",
+          "કાંકરિયા તળાવનો વિસ્તાર"
+        ],
+        "how_to_reach": "કાંકરિયા ઈસ્ટ મેટ્રોથી રિક્ષા લો. કાંકરિયા BRTS અને મણિનગર રેલવે સ્ટેશનથી પણ પહોંચી શકાય છે.",
+        "best_time_to_visit": "ઓક્ટોબરથી ફેબ્રુઆરી; સવારની મુલાકાત વધુ અનુકૂળ. સોમવાર ટાળો.",
+        "visitor_tips": "સોમવારે બંધ. માર્ચથી ઓક્ટોબર સવારે 9થી સાંજે 6:15; નવેમ્બરથી ફેબ્રુઆરી સવારે 9થી સાંજે 5:30. પ્રકાશિત ફી પુખ્ત ₹20, 3થી 12 વર્ષ ₹10; 3 વર્ષ સુધી મફત (ચોક્કસ વયમર્યાદા કાઉન્ટર પર તપાસો). તળાવ અને અન્ય આકર્ષણની અલગ ફી હોઈ શકે. પ્રાણીઓને ખવડાવશો નહીં કે હેરાન કરશો નહીં; અવરોધની પાછળ રહો. નજીકના સ્થળોની યાદી વિસ્તાર આધારિત છે; નીકળતાં પહેલાં માર્ગ તપાસો."
+      },
+      "hi": {
+        "name": "कमला नेहरू प्राणी उद्यान",
+        "description": "कांकरिया झील के पास स्थित परिवार के अनुकूल प्राणी उद्यान।",
+        "history": "कांकरिया झील के पास नगर निगम का यह पुराना प्राणी उद्यान वन्यजीव शिक्षा और मनोरंजन का केंद्र है। यह प्रकृतिविद रूबेन डेविड से जुड़ा है।",
+        "highlights": [
+          "स्तनधारी जीव",
+          "पक्षी",
+          "सरीसृप",
+          "वन्यजीव शिक्षा",
+          "कांकरिया झील परिसर"
+        ],
+        "how_to_reach": "कांकरिया ईस्ट मेट्रो से ऑटो लें। कांकरिया BRTS और मणिनगर रेलवे स्टेशन से भी पहुँच सकते हैं।",
+        "best_time_to_visit": "अक्टूबर से फरवरी; सुबह जाना अधिक आरामदायक है। सोमवार से बचें।",
+        "visitor_tips": "सोमवार बंद। मार्च–अक्टूबर सुबह 9 से शाम 6:15; नवंबर–फरवरी सुबह 9 से शाम 5:30। प्रकाशित शुल्क वयस्क ₹20, 3–12 वर्ष ₹10; 3 वर्ष तक मुफ्त (आयु सीमा काउंटर पर पूछें)। झील और अन्य आकर्षण का शुल्क अलग हो सकता है। पशुओं को भोजन न दें या परेशान न करें; बाड़ के पीछे रहें। आसपास की सूची क्षेत्र आधारित है; निकलने से पहले मार्ग जाँचें।"
+      }
+    },
+    "location": {
+      "address": "Kamla Nehru Zoological Garden, Kankaria, Ahmedabad, Gujarat, India",
+      "latitude": 23.00758,
+      "longitude": 72.60443,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kamla%20Nehru%20Zoological%20Garden%2C%20Kankaria%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+      "coordinates_verified": false,
+      "address_translations": {
+        "en": "Kamla Nehru Zoological Garden, Kankaria, Ahmedabad, Gujarat, India",
+        "gu": "કમલા નેહરુ પ્રાણીસંગ્રહાલય, કાંકરિયા, અમદાવાદ, ગુજરાત, ભારત",
+        "hi": "कमला नेहरू प्राणी उद्यान, कांकरिया, अहमदाबाद, गुजरात, भारत"
+      }
+    },
+    "photos": {
+      "cover_photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Zoo_of_Ahmedabad%2C_India_%284052654150%29.jpg",
+      "gallery": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/77/Zoo_of_Ahmedabad%2C_India_%284052654150%29.jpg"
+      ],
+      "image_credit": "Emmanuel DYAN / Wikimedia Commons / CC BY 2.0 / https://creativecommons.org/licenses/by/2.0/ / https://commons.wikimedia.org/wiki/File:Zoo_of_Ahmedabad%2C_India_%284052654150%29.jpg / unmodified"
+    },
+    "visitor_info": {
+      "opening_time": "9:00 AM",
+      "closing_time": "5:30 PM",
+      "weekly_closed_days": [
+        "Mondays/सोमवार/સોમવારે"
+      ],
+      "entry_fee": {
+        "currency": "INR",
+        "adult": "₹20",
+        "child": "₹10",
+        "is_free": false
+      },
+      "approx_visit_duration_minutes": 180,
+      "contact_phone": "+91-79-25463115",
+      "official_website": "https://www.ahmedabadzoo.in/",
+      "ticket_booking_url": null,
+      "last_verified_on": "2026-12-03"
+    },
+    "facilities": {
+      "parking": null,
+      "toilet": null,
+      "drinking_water": null,
+      "wheelchair_accessible": null,
+      "food_available": null
+    },
+    "nearby": {
+      "metro": [
+        "Kankaria East Metro Station (Blue Line)",
+        "Apparel Park Metro Station (Blue Line)",
+        "Kalupur Metro Station (Blue Line)"
+      ],
+      "brts": [
+        "Kankariya Lake BRTS Station",
+        "Maninagar Railway Station BRTS"
+      ],
+      "bus": [
+        "Vyayam Shala Bus Stop",
+        "The Arena (Abad Dairy) Bus Stop",
+        "Pushpkunj Chowk Bus Stop"
+      ],
+      "railway": [
+        "Maninagar Railway Station (MAN)",
+        "Ahmedabad Junction (Kalupur - ADI)"
+      ],
+      "airport": [
+        "Sardar Vallabhbhai Patel International Airport (AMD)"
+      ],
+      "hotel": [
+        "Hotel Pleasant Lake (near Gate 1)",
+        "Hotel Lake Point (near Gate 5)",
+        "Hotel G Express (near Gate 5)"
+      ],
+      "restaurant": [
+        "Purohit Restaurant and Banquet (Pushpkunj Road)",
+        "Ashish Restaurant (opposite Apsara Cinema)",
+        "Hariom BhajiPav (Balvatika Food Court)"
+      ],
+      "atm": [
+        "ICICI Bank ATM (Gate 2, directory listing)",
+        "Union Bank of India ATM (Jagabhai Park, LG Hospital Road)"
+      ],
+      "shops": [
+        "10 Acres Shopping Mall (Dayanand Road, Kankaria)"
+      ],
+      "hospital": [
+        "Siddhi Vinayak Hospital (near Balvatika)",
+        "Dhabkar Superspeciality Hospital (Kankaria Road)",
+        "Kankaria Multispeciality Hospital (Gordhanwadi Cross Road)"
+      ]
+    },
+    "source_urls": [
+    ],
+    "is_active": true,
+    "is_featured": false,
+    "sort_order": 14,
+    "nearby_translations": {
+      "gu": {
+        "metro": [
+          "કાંકરિયા પૂર્વ મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - સીધું અંતર ~1.2 km",
+          "એપરલ પાર્ક મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - સીધું અંતર ~1.8 km",
+          "કાલુપુર મેટ્રો સ્ટેશન (બ્લૂ લાઇન) - સીધું અંતર ~2.1 km"
+        ],
+        "brts": [
+          "કાંકરિયા તળાવ BRTS સ્ટેશન",
+          "મણિનગર રેલવે સ્ટેશન BRTS"
+        ],
+        "bus": [
+          "વ્યાયામશાળા બસ સ્ટોપ",
+          "ધ એરેના (આબાદ ડેરી) બસ સ્ટોપ",
+          "પુષ્પકુંજ ચોક બસ સ્ટોપ"
+        ],
+        "railway": [
+          "મણિનગર રેલવે સ્ટેશન (MAN) - અંદાજે ~2 km",
+          "અમદાવાદ જંક્શન (કાલુપુર - ADI) - અંદાજે ~3 km"
+        ],
+        "airport": [
+          "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD) - અંદાજે ~11 km"
+        ],
+        "hotel": [
+          "હોટેલ પ્લેઝન્ટ લેક (ગેટ 1 પાસે)",
+          "હોટેલ લેક પોઇન્ટ (ગેટ 5 પાસે)",
+          "હોટેલ જી એક્સપ્રેસ (ગેટ 5 પાસે)"
+        ],
+        "restaurant": [
+          "પુરોહિત રેસ્ટોરન્ટ એન્ડ બેન્ક્વેટ (પુષ્પકુંજ રોડ)",
+          "આશિષ રેસ્ટોરન્ટ (અપ્સરા સિનેમા સામે)",
+          "હરિઓમ ભાજીપાવ (બાલવાટિકા ફૂડ કોર્ટ)"
+        ],
+        "atm": [
+          "ICICI બેંક ATM (ગેટ 2, ડિરેક્ટરી મુજબ)",
+          "યુનિયન બેંક ઓફ ઇન્ડિયા ATM (જગાભાઈ પાર્ક, LG હોસ્પિટલ રોડ)"
+        ],
+        "shops": [
+          "10 એકર્સ શોપિંગ મોલ (દયાનંદ રોડ, કાંકરિયા)"
+        ],
+        "hospital": [
+          "સિદ્ધિ વિનાયક હોસ્પિટલ (બાલવાટિકા પાસે)",
+          "ધબકાર સુપરસ્પેશિયાલિટી હોસ્પિટલ (કાંકરિયા રોડ)",
+          "કાંકરિયા મલ્ટિસ્પેશિયાલિટી હોસ્પિટલ (ગોરધનવાડી ચાર રસ્તા)"
+        ]
+      },
+      "hi": {
+        "metro": [
+          "कांकरिया ईस्ट मेट्रो स्टेशन (ब्लू लाइन) - सीधी दूरी ~1.2 km",
+          "अपैरल पार्क मेट्रो स्टेशन (ब्लू लाइन) - सीधी दूरी ~1.8 km",
+          "कालूपुर मेट्रो स्टेशन (ब्लू लाइन) - सीधी दूरी ~2.1 km"
+        ],
+        "brts": [
+          "कांकरिया झील BRTS स्टेशन",
+          "मणिनगर रेलवे स्टेशन BRTS"
+        ],
+        "bus": [
+          "व्यायामशाला बस स्टॉप",
+          "द एरेना (आबाद डेयरी) बस स्टॉप",
+          "पुष्पकुंज चौक बस स्टॉप"
+        ],
+        "railway": [
+          "मणिनगर रेलवे स्टेशन (MAN) - लगभग ~2 km",
+          "अहमदाबाद जंक्शन (कालूपुर - ADI) - लगभग ~3 km"
+        ],
+        "airport": [
+          "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD) - लगभग ~11 km"
+        ],
+        "hotel": [
+          "होटल प्लेजेंट लेक (गेट 1 के पास)",
+          "होटल लेक पॉइंट (गेट 5 के पास)",
+          "होटल जी एक्सप्रेस (गेट 5 के पास)"
+        ],
+        "restaurant": [
+          "पुरोहित रेस्टोरेंट एंड बैंक्वेट (पुष्पकुंज रोड)",
+          "आशीष रेस्टोरेंट (अप्सरा सिनेमा के सामने)",
+          "हरिओम भाजीपाव (बालवाटिका फूड कोर्ट)"
+        ],
+        "atm": [
+          "ICICI बैंक ATM (गेट 2, निर्देशिका के अनुसार)",
+          "यूनियन बैंक ऑफ इंडिया ATM (जगाभाई पार्क, LG अस्पताल रोड)"
+        ],
+        "shops": [
+          "10 एकर्स शॉपिंग मॉल (दयानंद रोड, कांकरिया)"
+        ],
+        "hospital": [
+          "सिद्धि विनायक अस्पताल (बालवाटिका के पास)",
+          "धबकार सुपरस्पेशियलिटी अस्पताल (कांकरिया रोड)",
+          "कांकरिया मल्टीस्पेशियलिटी अस्पताल (गोरधनवाड़ी चौराहा)"
+        ]
+      }
+    }
+  },
+  {
+    "id": 15,
+    "slug": "swaminarayan-temple-kalupur",
+    "city": "Ahmedabad",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "area": "Kalupur",
+    "category": "temple",
+    "tags": [
+      "temple",
+      "heritage",
+      "architecture"
+    ],
+    "translations": {
+      "en": {
+        "name": "Shree Swaminarayan Mandir Kalupur",
+        "description": "Historic temple in Ahmedabad’s old city, known for colorful woodwork and devotional spaces.",
+        "history": "The first Swaminarayan temple was established in 1822 under Sahajanand Swami. It is the headquarters of the NarNarayan Dev Gadi.",
+        "highlights": [
+          "NarNarayan shrine",
+          "Colourful carved woodwork",
+          "Traditional gateways",
+          "Temple courtyards",
+          "Daily aarti",
+          "Heritage walk starting point"
+        ],
+        "how_to_reach": "Take Gheekanta or Kalupur metro and proceed by foot or auto to Swaminarayan Mandir Road. Ahmedabad Junction is in Kalupur.",
+        "best_time_to_visit": "October to March; visit in the morning or late afternoon, subject to opening and access rules.",
+        "visitor_tips": "Temple website lists 5 AM–noon and 3 PM–8:30 PM; midday closure applies. Aarti times include 5:30 AM, 8:05 AM, 10:30 AM, 6:45 PM and 8:30 PM. Dress modestly, remove footwear and follow photography and darshan rules. Nearby listings are area-based, not verified walking distances; check directions before departure."
+      },
+      "gu": {
+        "name": "શ્રી સ્વામિનારાયણ મંદિર કાલુપુર",
+        "description": "જૂના અમદાવાદનું ઐતિહાસિક મંદિર, રંગીન કાષ્ઠકલા અને ભક્તિપૂર્ણ વાતાવરણ માટે જાણીતું.",
+        "history": "સહજાનંદ સ્વામીના માર્ગદર્શન હેઠળ 1822માં પ્રથમ સ્વામિનારાયણ મંદિરની સ્થાપના થઈ. તે નરનારાયણ દેવ ગાદીનું મુખ્ય મથક છે.",
+        "highlights": [
+          "નરનારાયણ દેવનું મંદિર",
+          "રંગીન કાષ્ઠકલા",
+          "પરંપરાગત દરવાજા",
+          "મંદિરનું આંગણું",
+          "દૈનિક આરતી",
+          "હેરિટેજ વોકનું પ્રારંભસ્થળ"
+        ],
+        "how_to_reach": "ઘીકાંટા કે કાલુપુર મેટ્રોથી સ્વામિનારાયણ મંદિર રોડ સુધી ચાલીને અથવા રિક્ષાથી જાઓ. અમદાવાદ જંક્શન કાલુપુરમાં છે.",
+        "best_time_to_visit": "ઓક્ટોબરથી માર્ચ; પ્રવેશના નિયમો અને સમય મુજબ સવારે અથવા સાંજ પહેલાં મુલાકાત લો.",
+        "visitor_tips": "મંદિરની સાઇટ મુજબ સવારે 5થી બપોરે 12 અને બપોરે 3થી રાત્રે 8:30 ખુલ્લું છે; વચ્ચે બંધ રહે છે. આરતી સવારે 5:30, 8:05, 10:30 અને સાંજે 6:45, રાત્રે 8:30 છે. શાલીન વસ્ત્રો પહેરો, પગરખાં ઉતારો અને ફોટોગ્રાફી તથા દર્શનના નિયમો પાળો. નજીકના સ્થળોની યાદી વિસ્તાર આધારિત છે; નીકળતાં પહેલાં માર્ગ તપાસો."
+      },
+      "hi": {
+        "name": "श्री स्वामीनारायण मंदिर कालूपुर",
+        "description": "पुराने अहमदाबाद का ऐतिहासिक मंदिर, रंगीन लकड़ी की कारीगरी और भक्तिमय वातावरण के लिए प्रसिद्ध।",
+        "history": "सहजानंद स्वामी के मार्गदर्शन में 1822 में पहला स्वामीनारायण मंदिर स्थापित हुआ। यह नरनारायण देव गादी का मुख्यालय है।",
+        "highlights": [
+          "नरनारायण देव मंदिर",
+          "रंगीन काष्ठ कला",
+          "पारंपरिक द्वार",
+          "मंदिर प्रांगण",
+          "दैनिक आरती",
+          "विरासत भ्रमण का प्रारंभ स्थल"
+        ],
+        "how_to_reach": "घीकांटा या कालूपुर मेट्रो से स्वामीनारायण मंदिर रोड तक पैदल या ऑटो से जाएँ। अहमदाबाद जंक्शन कालूपुर में है।",
+        "best_time_to_visit": "अक्टूबर से मार्च; प्रवेश के नियम और समय के अनुसार सुबह या शाम से पहले जाएँ।",
+        "visitor_tips": "मंदिर वेबसाइट के अनुसार सुबह 5–दोपहर 12 और दोपहर 3–रात 8:30 तक खुलता है; बीच में बंद रहता है। आरती सुबह 5:30, 8:05, 10:30, शाम 6:45 और रात 8:30 बजे है। शालीन वस्त्र पहनें, जूते उतारें और फोटो व दर्शन नियमों का पालन करें। आसपास की सूची क्षेत्र आधारित है; निकलने से पहले मार्ग जाँचें।"
+      }
+    },
+    "location": {
+      "address": "Shree Swaminarayan Mandir Kalupur, Kalupur, Ahmedabad, Gujarat, India",
+      "latitude": 23.03,
+      "longitude": 72.591,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Shree%20Swaminarayan%20Mandir%20Kalupur%2C%20Kalupur%2C%20Ahmedabad%2C%20Gujarat%2C%20India",
+      "coordinates_verified": false,
+      "address_translations": {
+        "en": "Shree Swaminarayan Mandir Kalupur, Kalupur, Ahmedabad, Gujarat, India",
+        "gu": "શ્રી સ્વામિનારાયણ મંદિર કાલુપુર, કાલુપુર, અમદાવાદ, ગુજરાત, ભારત",
+        "hi": "श्री स्वामीनारायण मंदिर कालूपुर, कालूपुर, अहमदाबाद, गुजरात, भारत"
+      }
+    },
+    "photos": {
+      "cover_photo_url": "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/swaminarayan-temple-kalupur4.jpg",
+      "gallery": [
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/swaminarayan-temple-kalupur4.jpg",
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/swaminarayan-temple-kalupur1.jpg",
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/swaminarayan-temple-kalupur2.jpg",
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/swaminarayan-temple-kalupur3.jpg",
+        "https://raw.githubusercontent.com/govindoza461/ahmedabad-gandhinagar-metro/refs/heads/main/public/swaminarayan-temple-kalupur5.jpg",
+      ],
+      "image_credit": ""
+    },
+    "visitor_info": {
+      "opening_time": "5:00 AM",
+      "closing_time": "8:30 PM",
+      "weekly_closed_days": [],
+      "entry_fee": {
+        "currency": "INR",
+        "adult": "₹0",
+        "child": "₹0",
+        "is_free": true
+      },
+      "approx_visit_duration_minutes": 45,
+      "contact_phone": "+91-79-22132170",
+      "official_website": "https://www.swaminarayan.in/",
+      "ticket_booking_url": null,
+      "last_verified_on": "2026-12-03"
+    },
+    "facilities": {
+      "parking": null,
+      "toilet": null,
+      "drinking_water": null,
+      "wheelchair_accessible": null,
+      "food_available": null
+    },
+    "nearby": {
+      "metro": [
+        "Gheekanta Metro Station (Blue Line)",
+        "Kalupur Metro Station (Blue Line)"
+      ],
+      "brts": [
+        "Astodiya Darwaja BRTS",
+        "Geeta Mandir BRTS"
+      ],
+      "bus": [
+        "Lal Darwaja AMTS Bus Stand",
+        "Municipal Corporation Office AMTS Stop (Danapidth)",
+        "GSRTC Central Bus Stand (Geeta Mandir)"
+      ],
+      "railway": [
+        "Ahmedabad Junction (ADI - Kalupur)"
+      ],
+      "airport": [
+        "Sardar Vallabhbhai Patel International Airport (AMD), Ahmedabad"
+      ],
+      "hotel": [
+        "Deewanji ni Haveli (Sankdi Sheri)",
+        "Mangaldas ni Haveli II (Gangadhiya ni Pol)",
+        "Hotel Noble Inn (Relief Road)"
+      ],
+      "restaurant": [
+        "Manek Chowk Food Market",
+        "Krishna Fastfood Manekchowk",
+        "Pol Kholi (Gangadhiya ni Pol)"
+      ],
+      "atm": [
+        "Bank of Baroda ATM (Near Khadia Gate, Sarangpur)"
+      ],
+      "shops": [
+        "Fernandes Bridge Book Market",
+        "Ratanpol Market"
+      ],
+      "hospital": [
+        "Ankur Hospital (Riverwalk Complex, Raikhad)",
+        "Khadia Urban Health Centre (primary care, Desai ni Pol)"
+      ]
+    },
+    "source_urls": [
+    ],
+    "is_active": true,
+    "is_featured": false,
+    "sort_order": 15,
+    "nearby_translations": {
+      "gu": {
+        "metro": [
+          "ઘીકાંટા મેટ્રો સ્ટેશન (બ્લુ લાઇન)",
+          "કાલુપુર મેટ્રો સ્ટેશન (બ્લू લાઇન)"
+        ],
+        "brts": [
+          "આસ્ટોડિયા દરવાજા BRTS",
+          "ગીતા મંદિર BRTS"
+        ],
+        "bus": [
+          "લાલ દરવાજા AMTS બસ સ્ટેન્ડ",
+          "મ્યુનિસિપલ કોર્પોરેશન ઓફિસ AMTS સ્ટોપ (દાણાપીઠ)",
+          "GSRTC સેન્ટ્રલ બસ સ્ટેન્ડ (ગીતા મંદિર)"
+        ],
+        "railway": [
+          "અમદાવાદ જંક્શન (ADI - કાલુપુર)"
+        ],
+        "airport": [
+          "સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ (AMD), અમદાવાદ"
+        ],
+        "hotel": [
+          "દીવાનજીની હવેલી (સાંકડી શેરી)",
+          "મંગળદાસની હવેલી II (ગંગાધિયાની પોળ)",
+          "હોટેલ નોબલ ઇન (રિલીફ રોડ)"
+        ],
+        "restaurant": [
+          "માણેકચોક ફૂડ માર્કેટ",
+          "કૃષ્ણા ફાસ્ટફૂડ માણેકચોક (જામા મસ્જિદ નજીક)",
+          "પોળ ખોલી (ગંગાધિયાની પોળ)"
+        ],
+        "atm": [
+          "બેંક ઓફ બરોડા ATM (ખાડિયા દરવાજા પાસે, સારંગપુર)"
+        ],
+        "shops": [
+          "ફર્નાન્ડિઝ બ્રિજ પુસ્તક બજાર",
+          "રતનપોળ બજાર"
+        ],
+        "hospital": [
+          "અંકુર હોસ્પિટલ (રિવરવોક કોમ્પ્લેક્સ, રાયખડ)",
+          "ખાડિયા અર્બન હેલ્થ સેન્ટર (પ્રાથમિક સારવાર, દેસાઈની પોળ)"
+        ]
+      },
+      "hi": {
+        "metro": [
+          "घीकांटा मेट्रो स्टेशन (ब्लू लाइन)",
+          "कालूपुर मेट्रो स्टेशन (ब्लू लाइन)"
+        ],
+        "brts": [
+          "आस्टोडिया दरवाजा BRTS",
+          "गीता मंदिर BRTS"
+        ],
+        "bus": [
+          "लाल दरवाजा AMTS बस स्टैंड",
+          "नगर निगम कार्यालय AMTS स्टॉप (दाणापीठ)",
+          "GSRTC केंद्रीय बस स्टैंड (गीता मंदिर)"
+        ],
+        "railway": [
+          "अहमदाबाद जंक्शन (ADI - कालूपुर)"
+        ],
+        "airport": [
+          "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय हवाई अड्डा (AMD), अहमदाबाद"
+        ],
+        "hotel": [
+          "दीवानजी नी हवेली (सांकड़ी शेरी)",
+          "मंगलदास नी हवेली II (गंगाधिया नी पोल)",
+          "होटल नोबल इन (रिलीफ रोड)"
+        ],
+        "restaurant": [
+          "माणेक चौक फूड मार्केट",
+          "कृष्णा फास्टफूड माणेक चौक",
+          "पोल खोली (गंगाधिया नी पोल)"
+        ],
+        "atm": [
+          "बैंक ऑफ बड़ौदा ATM (खाडिया गेट के पास, सारंगपुर)"
+        ],
+        "shops": [
+          "फर्नांडिस ब्रिज पुस्तक बाजार",
+          "रतनपोल बाजार"
+        ],
+        "hospital": [
+          "अंकुर अस्पताल (रिवरवॉक कॉम्प्लेक्स, रायखड)",
+          "खाडिया शहरी स्वास्थ्य केंद्र (प्राथमिक देखभाल, देसाई नी पोल)"
+        ]
+      }
+    }
+  },
     {
       "id": 16,
       "slug": "akshardham-gandhinagar",
